@@ -2,20 +2,20 @@
 status: permanent
 type: summary
 area: education
-related: ["[[Lezione 1 - Logica delle Proposizioni e dei Predicati]]", "[[Lezione 2 - Teoria Assiomatica degli Insiemi]]", "[[Lezione 3 - Relazioni e Funzioni I]]", "[[Lezione 4 - Funzioni II Proprieta e Invertibilita]]", "[[Lezione 5 - i Numeri Reali e Assioma di Completezza]]", "[[Lezione 6 - Valore Assoluto e Numeri Naturali]]", "[[Lezione 7 - Insiemi Numerici N Z e Q]]", "[[Lezione 8 - Densita Sommatorie e Teorema del Binomio]]", "[[Lezione 9 - Funzioni Reali ed Estremi]]", "[[Lezione 10 - Funzioni Reali II e Funzioni Elementari I]]", "[[Lezione 11 - Funzioni Reali Elementari II]]", "[[Lezione 12 - Limiti I Retta Reale Ampliata e Definizione]]", "[[Lezione 13 - Limiti II Restrizioni Limiti Laterali e Successioni]]", "[[Lezione 14 - Limiti di Successioni e Proprieta Locali]]", "[[Lezione 15 - Proprieta dei Limiti]]", "[[Lezione 17 - Limiti delle Funzioni Composte e Confronto Locale]]", "[[Lezione 18 - Gerarchie di Infiniti e Infinitesimi e Continuita I]]", "[[Lezione 19 - Funzioni Continue e Punti di Discontinuita]]", "[[Lezione 20 - Continuita delle Funzioni Monotone e Limiti Notevoli]]", "[[Lezione 21 - Teoremi di Bolzano e Proprieta Topologiche per Successioni]]", "[[Lezione 22 - Valori Intermedi Punti Fissi e Teorema di Bolzano-Weierstrass]]", "[[Lezione 23 - Insiemi Compatti Teorema di Weierstrass e Successioni per Ricorrenza]]", "[[Lezione 24 - Serie Numeriche I Definizioni Proprieta e Serie Geometrica]]", "[[Lezione 25 - Serie Numeriche II Serie Resto e Criteri di Confronto]]", "[[Lezione 26 - Serie Numeriche III Criteri della Radice e del Rapporto e Condensazione di Cauchy]]", "[[Lezione 27 - Serie Numeriche IV Criterio di Leibniz Convergenza Assoluta e Serie Esponenziale]]", "[[Dimostrazioni]]", "[[University]]"]
+related: ["[[Lezione 1 - Logica delle Proposizioni e dei Predicati]]", "[[Lezione 2 - Teoria Assiomatica degli Insiemi]]", "[[Lezione 3 - Relazioni e Funzioni I]]", "[[Lezione 4 - Funzioni II Proprieta e Invertibilita]]", "[[Lezione 5 - i Numeri Reali e Assioma di Completezza]]", "[[Lezione 6 - Valore Assoluto e Numeri Naturali]]", "[[Lezione 7 - Insiemi Numerici N Z e Q]]", "[[Lezione 8 - Densita Sommatorie e Teorema del Binomio]]", "[[Lezione 9 - Funzioni Reali ed Estremi]]", "[[Lezione 10 - Funzioni Reali II e Funzioni Elementari I]]", "[[Lezione 11 - Funzioni Reali Elementari II]]", "[[Lezione 12 - Limiti I Retta Reale Ampliata e Definizione]]", "[[Lezione 13 - Limiti II Restrizioni Limiti Laterali e Successioni]]", "[[Lezione 14 - Limiti di Successioni e Proprieta Locali]]", "[[Lezione 15 - Proprieta dei Limiti]]", "[[Lezione 17 - Limiti delle Funzioni Composte e Confronto Locale]]", "[[Lezione 18 - Gerarchie di Infiniti e Infinitesimi e Continuita I]]", "[[Lezione 19 - Funzioni Continue e Punti di Discontinuita]]", "[[Lezione 20 - Continuita delle Funzioni Monotone e Limiti Notevoli]]", "[[Lezione 21 - Teoremi di Bolzano e Proprieta Topologiche per Successioni]]", "[[Lezione 22 - Valori Intermedi Punti Fissi e Teorema di Bolzano-Weierstrass]]", "[[Lezione 23 - Insiemi Compatti Teorema di Weierstrass e Successioni per Ricorrenza]]", "[[Lezione 24 - Serie Numeriche I Definizioni Proprieta e Serie Geometrica]]", "[[Lezione 25 - Serie Numeriche II Serie Resto e Criteri di Confronto]]", "[[Lezione 26 - Serie Numeriche III Criteri della Radice e del Rapporto e Condensazione di Cauchy]]", "[[Lezione 27 - Serie Numeriche IV Criterio di Leibniz Convergenza Assoluta e Serie Esponenziale]]", "[[Lezione 28 - La Derivata I Definizione Proprieta e Derivate Elementari I]]", "[[Lezione 29 - La Derivata II Regole di Derivazione e Derivate Elementari II]]", "[[Lezione 30 - Teoremi di Fermat Rolle e Lagrange e Accrescimenti Finiti]]", "[[Lezione 31 - Conseguenze del Teorema di Lagrange Monotonia Estremi Locali e Criterio di Derivabilita]]", "[[Dimostrazioni]]", "[[University]]"]
 aliases: ["Assiomi, proposizioni ecc...", "Assiomi, Proposizioni ecc...", "Assiomi Proposizioni Definizioni", "Assiomi, proposizioni ecc...."]
-source: ["Lezione 1.pdf", "Lezione 2.pdf", "Lezione 3.pdf", "Lezione 4.pdf", "Lezione 5.pdf", "Lezione 6.pdf", "Lezione 7.pdf", "Lezione 8.pdf", "Lezione 9.pdf", "Lezione 10.pdf", "Lezione 11.pdf", "Lezione 12.pdf", "Lezione 13.pdf", "Lezione 14.pdf", "Lezione 15.pdf", "Lezione 17.pdf", "Lezione 18.pdf", "Lezione 19.pdf", "Lezione 20.pdf", "Lezione 21.pdf", "Lezione 22.pdf", "Lezione 23.pdf", "Lezione 24.pdf", "Lezione 25.pdf", "Lezione 26.pdf", "Lezione 27.pdf"]
+source: ["Lezione 1.pdf", "Lezione 2.pdf", "Lezione 3.pdf", "Lezione 4.pdf", "Lezione 5.pdf", "Lezione 6.pdf", "Lezione 7.pdf", "Lezione 8.pdf", "Lezione 9.pdf", "Lezione 10.pdf", "Lezione 11.pdf", "Lezione 12.pdf", "Lezione 13.pdf", "Lezione 14.pdf", "Lezione 15.pdf", "Lezione 17.pdf", "Lezione 18.pdf", "Lezione 19.pdf", "Lezione 20.pdf", "Lezione 21.pdf", "Lezione 22.pdf", "Lezione 23.pdf", "Lezione 24.pdf", "Lezione 25.pdf", "Lezione 26.pdf", "Lezione 27.pdf", "Lezione 28.pdf", "Lezione 29.pdf", "Lezione 30.pdf", "Lezione 31.pdf"]
 title: "Assiomi, Proposizioni, Definizioni e Teoremi"
 date: '2026-10-15'
-updated: '2026-11-08T01:15'
+updated: '2026-11-24T09:45'
 tags: [education/university, education/matematica, education/teoria]
-summary: "Repertorio sistematico di tutti gli assiomi, definizioni, proposizioni, teoremi, lemmi e corollari trattati nel corso di Fondamenti di Matematica dalla Lezione 1 alla Lezione 27."
+summary: "Repertorio sistematico di tutti gli assiomi, definizioni, proposizioni, teoremi, lemmi e corollari trattati nel corso di Fondamenti di Matematica dalla Lezione 1 alla Lezione 31."
 ---
 [[Home MOC|Home]] / [[Education & Learning]] / [[University]] / [[Assiomi, proposizioni ecc...]]
 
 # Assiomi, Proposizioni, Definizioni e Teoremi
 
-Quadro teorico integrale dei concetti primitivi, degli assiomi fondativi, delle definizioni formali, dei teoremi, delle proposizioni, dei lemmi e dei corollari svolti nelle Lezioni da 1 a 27 del corso di Fondamenti di Matematica.
+Quadro teorico integrale dei concetti primitivi, degli assiomi fondativi, delle definizioni formali, dei teoremi, delle proposizioni, dei lemmi e dei corollari svolti nelle Lezioni da 1 a 31 del corso di Fondamenti di Matematica.
 
 ---
 
@@ -933,3 +933,103 @@ $$0 < e - \sum_{k=0}^n \frac{1}{k!} < \frac{1}{n \cdot n!}$$
   2. $\exp(x) > 0$ e $\exp(-x) = 1/\exp(x)$;
   3. $\exp(1) = e$;
   4. $\exp$ è strettamente crescente, con $\lim_{x \to +\infty} \exp(x) = +\infty$ e $\lim_{x \to -\infty} \exp(x) = 0$.
+
+---
+
+## Lezione 28: La Derivata (Parte I) - Definizione, Proprietà e Derivate Elementari I
+
+### Definizioni
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Definizione 2.1 (Rapporto Incrementale e Derivata):</b></font></mark> Sia $A \subset \mathbb{R}$, $f: A \to \mathbb{R}$ e $x_0 \in A$ punto di accumulazione di $A$. Posto $A_{x_0} = A \setminus \{x_0\}$, la funzione $x \mapsto \frac{f(x) - f(x_0)}{x - x_0}$ si chiama **rapporto incrementale** di $f$ relativo a $x_0$. La funzione $f$ si dice **derivabile in $x_0$** se esiste finito $\ell \in \mathbb{R}$ tale che:
+$$\lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h} = \ell$$
+  Tale limite $\ell$ è la **derivata di $f$ in $x_0$** ($f'(x_0)$, $Df(x_0)$, $\frac{df}{dx}(x_0)$, $\dot{f}(x_0)$). Se il limite esiste ma è $\pm\infty$, $f$ non è derivabile in $x_0$ ma si dice *dotata di derivata* in $x_0$. La funzione $x \in A' \mapsto f'(x)$ definita sull'insieme $A'$ dei punti di accumulazione in cui $f$ è derivabile si chiama **funzione derivata** di $f$.
+- <mark style="background:rgba(181, 113, 255, 0.36)"><font color="#9a54c1"><b>Definizione (Retta Tangente - Osservazione 2.4):</b></font></mark> Se $f$ è derivabile in $x_0$, la retta limite delle secanti per $P_0 = (x_0, f(x_0))$ è la **retta tangente** al grafico di $f$ in $P_0$, di coefficiente angolare $f'(x_0)$ ed equazione:
+$$y = f(x_0) + f'(x_0)(x - x_0)$$
+
+### Proposizioni e Derivate Elementari (Parte I)
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Proposizione 2.6 (Derivabilità Implica Continuità):</b></font></mark> Sia $A \subset \mathbb{R}$, $f: A \to \mathbb{R}$ e $x_0 \in A$ punto di accumulazione di $A$. Allora:
+$$f \text{ è derivabile in } x_0 \implies f \text{ è continua in } x_0$$
+  *(Il viceversa non vale, né vale se $f'(x_0) = \pm\infty$.)*
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Derivate Elementari Fondamentali (Parte I):</b></font></mark>
+  - **Costante e affine:** $Dc = 0$, $D(ax + b) = a$.
+  - **Derivata 1 (Potenza intera):** per ogni $n \in \mathbb{N}$ con $n \ge 1$ e $x \in \mathbb{R}$, $Dx^n = n x^{n-1}$.
+  - **Derivata 2 (Potenza reale):** per ogni $\alpha \in \mathbb{R}$ e $x \in \mathbb{R}_+^*$ (e anche in $x = 0$ se $\alpha \ge 1$), $Dx^\alpha = \alpha x^{\alpha - 1}$.
+  - **Derivata 3 (Seno):** per ogni $x \in \mathbb{R}$, $D\sin x = \cos x$.
+  - **Derivata 4 (Coseno):** per ogni $x \in \mathbb{R}$, $D\cos x = -\sin x$.
+  - **Derivata 5 (Esponenziale):** per ogni $a > 0$ e $x \in \mathbb{R}$, $Da^x = a^x \log a$; in particolare $De^x = e^x$.
+  - **Derivata 6 (Logaritmo):** per ogni $x > 0$, $D\log x = \frac{1}{x}$.
+
+---
+
+## Lezione 29: La Derivata (Parte II) - Regole di Derivazione e Derivate Elementari II
+
+### Teoremi e Corollari
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.1 (Algebra delle Derivate):</b></font></mark> Sia $A \subset \mathbb{R}$, $x_0 \in A$ di accumulazione per $A$, e $f, g: A \to \mathbb{R}$ derivabili in $x_0$. Allora:
+  - **(i) Linearità:** $\forall \alpha, \beta \in \mathbb{R}$, $(\alpha f + \beta g)'(x_0) = \alpha f'(x_0) + \beta g'(x_0)$;
+  - **(ii) Prodotto:** $(fg)'(x_0) = f'(x_0)g(x_0) + f(x_0)g'(x_0)$;
+  - **(iii) Quoziente:** se $g(x) \neq 0$ su $A$, $\left(\frac{f}{g}\right)'(x_0) = \frac{f'(x_0)g(x_0) - f(x_0)g'(x_0)}{[g(x_0)]^2}$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.4 (Derivazione delle Funzioni Composte - Regola della Catena):</b></font></mark> Siano $f: A \to \mathbb{R}$ e $g: B \to \mathbb{R}$ con $f(A) \subset B$. Se $x_0 \in A$ è di accumulazione per $A$ con $f$ derivabile in $x_0$, e $f(x_0)$ è di accumulazione per $B$ con $g$ derivabile in $f(x_0)$, allora $g \circ f$ è derivabile in $x_0$ e:
+$$(g \circ f)'(x_0) = g'(f(x_0)) f'(x_0)$$
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.7 (Derivazione delle Funzioni Inverse):</b></font></mark> Sia $f: A \to \mathbb{R}$ iniettiva, $x_0 \in A$ di accumulazione per $A$, e $g = f^{-1}: f(A) \to \mathbb{R}$. Se $f$ è derivabile in $x_0$ con $f'(x_0) \neq 0$ e $g$ è continua in $y_0 = f(x_0)$, allora $g$ è derivabile in $y_0$ e:
+$$g'(y_0) = \frac{1}{f'(x_0)} = \frac{1}{f'(g(y_0))}$$
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Corollario 1.8 (Derivazione delle Inverse su Intervalli):</b></font></mark> Sia $I \subset \mathbb{R}$ un intervallo e $f: I \to \mathbb{R}$ continua e iniettiva. Se $f$ è derivabile in $x_0 \in I$ con $f'(x_0) \neq 0$, allora $g = f^{-1}: f(I) \to \mathbb{R}$ è derivabile in $y_0 = f(x_0)$ e $g'(y_0) = \frac{1}{f'(x_0)}$.
+
+### Derivate Elementari (Parte II)
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Derivate Elementari Fondamentali (Parte II):</b></font></mark>
+  - **Derivata 7:** $D\tan x = \frac{1}{\cos^2 x} = 1 + \tan^2 x$ e $D\cot x = -\frac{1}{\sin^2 x}$.
+  - **Derivata 8:** $D\sinh x = \cosh x$ e $D\cosh x = \sinh x$.
+  - **Derivata 9:** $D\tanh x = \frac{1}{\cosh^2 x} = 1 - \tanh^2 x$.
+  - **Derivata 10:** per $x > 0$ e $n \in \mathbb{N}^*$, $D\sqrt[n]{x} = \frac{1}{n\sqrt[n]{x^{n-1}}} = \frac{1}{n}x^{\frac{1}{n} - 1}$.
+  - **Derivata 11:** per $x \in ]-1, 1[$, $D\arcsin x = \frac{1}{\sqrt{1 - x^2}}$ e $D\arccos x = -\frac{1}{\sqrt{1 - x^2}}$; per $x \in \mathbb{R}$, $D\arctan x = \frac{1}{1 + x^2}$.
+
+---
+
+## Lezione 30: Teoremi di Fermat, Rolle e Lagrange
+
+### Definizioni
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Definizione 1.1 (Derivata Sinistra e Destra):</b></font></mark> Sia $x_0 \in A$ di accumulazione a sinistra (risp. a destra) per $A$. Se esiste finito $\lim_{x \to x_0^-} \frac{f(x) - f(x_0)}{x - x_0}$ (risp. per $x \to x_0^+$), esso si chiama **derivata sinistra** $f'_-(x_0)$ (risp. **derivata destra** $f'_+(x_0)$) di $f$ in $x_0$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Definizione 1.4 (Punto Angoloso e Punto di Cuspide):</b></font></mark> Sia $x_0 \in A$ di accumulazione bilatero con $f$ continua in $x_0$ ed esistenti (finite o infinite) $f'_-(x_0)$ e $f'_+(x_0)$:
+  - $x_0$ è un **punto angoloso** se $f'_-(x_0) \neq f'_+(x_0)$ e le due derivate non sono entrambe infinite;
+  - $x_0$ è un **punto di cuspide** se $f'_-(x_0) = +\infty, f'_+(x_0) = -\infty$ oppure $f'_-(x_0) = -\infty, f'_+(x_0) = +\infty$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Definizione 2.1 (Estremi Locali e Punti Critici):</b></font></mark> Sia $f: A \to \mathbb{R}$ e $x_0 \in A$ di accumulazione per $A$:
+  - $x_0$ è **punto di minimo locale** (risp. **massimo locale**) se esiste un intorno $U$ di $x_0$ tale che $\forall x \in U \cap A_{x_0}$, $f(x_0) \le f(x)$ (risp. $f(x) \le f(x_0)$); è *proprio* se vale la disuguaglianza stretta;
+  - $x_0$ è **punto critico (o stazionario)** se $f$ è derivabile in $x_0$ e $f'(x_0) = 0$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Definizione 2.3 (Interno, Esterno e Frontiera):</b></font></mark> Dato $A \subset \mathbb{R}$ e $x_0 \in \mathbb{R}$:
+  - $x_0$ è **interno** ad $A$ ($x_0 \in \mathring{A}$) se esiste un intorno $U$ di $x_0$ con $U \subset A$;
+  - $x_0$ è **esterno** ad $A$ se esiste un intorno $U$ di $x_0$ con $U \subset \complement A$;
+  - $x_0$ è **di frontiera** di $A$ se per ogni intorno $U$ di $x_0$ si ha $U \cap A \neq \emptyset$ e $U \cap \complement A \neq \emptyset$ (la frontiera è $\overline{A} \setminus \mathring{A}$).
+
+### Teoremi, Proposizioni e Corollari
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Proposizione 1.6 (Continuità Laterale da Derivabilità Laterale):</b></font></mark> Se $f$ è derivabile a sinistra (risp. a destra) in $x_0$, allora $f$ è continua a sinistra (risp. a destra) in $x_0$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 2.6 (Regola di Fermat):</b></font></mark> Sia $f: A \to \mathbb{R}$ derivabile in $x_0 \in \mathring{A}$. Allora:
+$$x_0 \text{ è punto di minimo o massimo locale per } f \implies f'(x_0) = 0$$
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 2.8 (Teorema di Rolle):</b></font></mark> Sia $f: [a, b] \to \mathbb{R}$ continua in $[a, b]$ e derivabile in $]a, b[$. Se $f(a) = f(b)$, allora esiste $c \in ]a, b[$ tale che $f'(c) = 0$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 2.10 (Teorema di Lagrange o del Valor Medio):</b></font></mark> Sia $f: [a, b] \to \mathbb{R}$ continua su $[a, b]$ e derivabile su $]a, b[$. Allora esiste $c \in ]a, b[$ tale che:
+$$\frac{f(b) - f(a)}{b - a} = f'(c)$$
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 3.1 (Teorema degli Accrescimenti Finiti):</b></font></mark> Sia $I \subset \mathbb{R}$ un intervallo, $f: I \to \mathbb{R}$ continua in $I$ e derivabile in $\mathring{I}$, e $L \in \mathbb{R}_+$. Sono equivalenti:
+  - **(i)** $f$ è Lipschitziana su $I$ con costante $L$: $\forall x, y \in I, \; |f(x) - f(y)| \le L |x - y|$;
+  - **(ii)** $\forall x \in \mathring{I}, \; |f'(x)| \le L$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Corollario 3.4 (Caratterizzazione delle Funzioni Costanti):</b></font></mark> Sia $f$ continua su un intervallo $I$ e derivabile in $\mathring{I}$. Allora:
+$$f \text{ è costante su } I \iff \forall x \in \mathring{I} : f'(x) = 0$$
+
+---
+
+## Lezione 31: Conseguenze del Teorema di Lagrange
+
+### Definizioni
+- <mark style="background:rgba(181, 113, 255, 0.36)"><font color="#9a54c1"><b>Definizione (Intervallo Proprio - Osservazione 1.3):</b></font></mark> Un intervallo di $\mathbb{R}$ si dice **proprio** se i suoi estremi sono distinti. Un insieme $A \subset \mathbb{R}$ ha interno vuoto ($\mathring{A} = \emptyset$) se e solo se non contiene intervalli propri.
+
+### Teoremi e Proposizioni
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.1 (Criteri di Monotonia):</b></font></mark> Sia $f: I \to \mathbb{R}$ continua su un intervallo $I$ e derivabile in $\mathring{I}$. Allora:
+  - **(i)** $\forall x \in \mathring{I} : f'(x) \ge 0 \iff f$ è crescente in $I$;
+  - **(ii)** $\forall x \in \mathring{I} : f'(x) \le 0 \iff f$ è decrescente in $I$;
+  - **(iii)** $\forall x \in \mathring{I} : f'(x) > 0 \implies f$ è strettamente crescente in $I$;
+  - **(iv)** $\forall x \in \mathring{I} : f'(x) < 0 \implies f$ è strettamente decrescente in $I$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.4 (Caratterizzazione della Stretta Monotonia):</b></font></mark> Sia $I \subset \mathbb{R}$ un intervallo e $f: I \to \mathbb{R}$ continua in $I$ e derivabile in $\mathring{I}$. Allora $f$ è strettamente crescente (risp. decrescente) in $I$ se e solo se:
+  - **a)** $\forall x \in \mathring{I} : f'(x) \ge 0$ (risp. $f'(x) \le 0$);
+  - **b)** l'insieme $\{x \in \mathring{I} \mid f'(x) = 0\}$ non contiene intervalli propri (ha interno vuoto).
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.7 (Criterio per Estremi Locali):</b></font></mark> Sia $f: A \to \mathbb{R}$ continua e $x_0 \in \mathring{A}$. Se esiste un intorno $U \subset A$ di $x_0$ tale che $f$ è derivabile in $U_{x_0}$ e per ogni $x \in U_{x_0}$ si ha $f'(x) > 0$ per $x < x_0$ e $f'(x) < 0$ per $x > x_0$ (risp. $f'(x) < 0$ per $x < x_0$ e $f'(x) > 0$ per $x > x_0$), allora $x_0$ è punto di **massimo** (risp. **minimo**) **locale proprio** per $f$.
+- <mark style="background:rgba(255, 193, 69, 0.32)"><font color="#cc8800"><b>Teorema 1.11 (Criterio di Derivabilità):</b></font></mark> Sia $I \subset \mathbb{R}$ un intervallo di estremi $a, b \in \overline{\mathbb{R}}$ ($a < b$), $x_0 \in I$, e $f: I \to \mathbb{R}$ continua in $I$ e derivabile in $I_{x_0}$. Allora:
+  - **(i)** se $x_0 > a$ e $\lim_{x \to x_0^-} f'(x) = \ell \in \overline{\mathbb{R}}$, allora $f'_-(x_0) = \ell$;
+  - **(ii)** se $x_0 < b$ e $\lim_{x \to x_0^+} f'(x) = \ell \in \overline{\mathbb{R}}$, allora $f'_+(x_0) = \ell$.
+  In particolare, se $\lim_{x \to x_0} f'(x) = \ell \in \mathbb{R}$, allora $f$ è derivabile in $x_0$ e $f'(x_0) = \ell$.
+- <mark style="background:rgba(181, 113, 255, 0.36)"><font color="#9a54c1"><b>Corollario (Discontinuità della Derivata - Osservazione 1.12):</b></font></mark> Una funzione derivata $f'$ può presentare esclusivamente discontinuità di **seconda specie** (mai discontinuità eliminabili né di salto).

@@ -2,20 +2,20 @@
 status: permanent
 type: summary
 area: education
-related: ["[[Lezione 1 - Logica delle Proposizioni e dei Predicati]]", "[[Lezione 2 - Teoria Assiomatica degli Insiemi]]", "[[Lezione 3 - Relazioni e Funzioni I]]", "[[Lezione 4 - Funzioni II Proprieta e Invertibilita]]", "[[Lezione 5 - i Numeri Reali e Assioma di Completezza]]", "[[Lezione 6 - Valore Assoluto e Numeri Naturali]]", "[[Lezione 7 - Insiemi Numerici N Z e Q]]", "[[Lezione 8 - Densita Sommatorie e Teorema del Binomio]]", "[[Lezione 9 - Funzioni Reali ed Estremi]]", "[[Lezione 10 - Funzioni Reali II e Funzioni Elementari I]]", "[[Lezione 11 - Funzioni Reali Elementari II]]", "[[Lezione 12 - Limiti I Retta Reale Ampliata e Definizione]]", "[[Lezione 13 - Limiti II Restrizioni Limiti Laterali e Successioni]]", "[[Lezione 14 - Limiti di Successioni e Proprieta Locali]]", "[[Lezione 15 - Proprieta dei Limiti]]", "[[Lezione 17 - Limiti delle Funzioni Composte e Confronto Locale]]", "[[Lezione 18 - Gerarchie di Infiniti e Infinitesimi e Continuita I]]", "[[Lezione 19 - Funzioni Continue e Punti di Discontinuita]]", "[[Lezione 20 - Continuita delle Funzioni Monotone e Limiti Notevoli]]", "[[Lezione 21 - Teoremi di Bolzano e Proprieta Topologiche per Successioni]]", "[[Lezione 22 - Valori Intermedi Punti Fissi e Teorema di Bolzano-Weierstrass]]", "[[Lezione 23 - Insiemi Compatti Teorema di Weierstrass e Successioni per Ricorrenza]]", "[[Lezione 24 - Serie Numeriche I Definizioni Proprieta e Serie Geometrica]]", "[[Lezione 25 - Serie Numeriche II Serie Resto e Criteri di Confronto]]", "[[Lezione 26 - Serie Numeriche III Criteri della Radice e del Rapporto e Condensazione di Cauchy]]", "[[Lezione 27 - Serie Numeriche IV Criterio di Leibniz Convergenza Assoluta e Serie Esponenziale]]", "[[Assiomi, proposizioni ecc...]]", "[[University]]"]
-aliases: ["Dimostrazioni", "Dimostrazioni Fondamenti di Matematica", "Raccolta Dimostrazioni Lezioni 1-20"]
-source: ["Lezione 1.pdf", "Lezione 2.pdf", "Lezione 3.pdf", "Lezione 4.pdf", "Lezione 5.pdf", "Lezione 6.pdf", "Lezione 7.pdf", "Lezione 8.pdf", "Lezione 9.pdf", "Lezione 10.pdf", "Lezione 11.pdf", "Lezione 12.pdf", "Lezione 13.pdf", "Lezione 14.pdf", "Lezione 15.pdf", "Lezione 17.pdf", "Lezione 18.pdf", "Lezione 19.pdf", "Lezione 20.pdf", "Lezione 21.pdf", "Lezione 22.pdf", "Lezione 23.pdf", "Lezione 24.pdf", "Lezione 25.pdf", "Lezione 26.pdf", "Lezione 27.pdf"]
+related: ["[[Lezione 1 - Logica delle Proposizioni e dei Predicati]]", "[[Lezione 2 - Teoria Assiomatica degli Insiemi]]", "[[Lezione 3 - Relazioni e Funzioni I]]", "[[Lezione 4 - Funzioni II Proprieta e Invertibilita]]", "[[Lezione 5 - i Numeri Reali e Assioma di Completezza]]", "[[Lezione 6 - Valore Assoluto e Numeri Naturali]]", "[[Lezione 7 - Insiemi Numerici N Z e Q]]", "[[Lezione 8 - Densita Sommatorie e Teorema del Binomio]]", "[[Lezione 9 - Funzioni Reali ed Estremi]]", "[[Lezione 10 - Funzioni Reali II e Funzioni Elementari I]]", "[[Lezione 11 - Funzioni Reali Elementari II]]", "[[Lezione 12 - Limiti I Retta Reale Ampliata e Definizione]]", "[[Lezione 13 - Limiti II Restrizioni Limiti Laterali e Successioni]]", "[[Lezione 14 - Limiti di Successioni e Proprieta Locali]]", "[[Lezione 15 - Proprieta dei Limiti]]", "[[Lezione 17 - Limiti delle Funzioni Composte e Confronto Locale]]", "[[Lezione 18 - Gerarchie di Infiniti e Infinitesimi e Continuita I]]", "[[Lezione 19 - Funzioni Continue e Punti di Discontinuita]]", "[[Lezione 20 - Continuita delle Funzioni Monotone e Limiti Notevoli]]", "[[Lezione 21 - Teoremi di Bolzano e Proprieta Topologiche per Successioni]]", "[[Lezione 22 - Valori Intermedi Punti Fissi e Teorema di Bolzano-Weierstrass]]", "[[Lezione 23 - Insiemi Compatti Teorema di Weierstrass e Successioni per Ricorrenza]]", "[[Lezione 24 - Serie Numeriche I Definizioni Proprieta e Serie Geometrica]]", "[[Lezione 25 - Serie Numeriche II Serie Resto e Criteri di Confronto]]", "[[Lezione 26 - Serie Numeriche III Criteri della Radice e del Rapporto e Condensazione di Cauchy]]", "[[Lezione 27 - Serie Numeriche IV Criterio di Leibniz Convergenza Assoluta e Serie Esponenziale]]", "[[Lezione 28 - La Derivata I Definizione Proprieta e Derivate Elementari I]]", "[[Lezione 29 - La Derivata II Regole di Derivazione e Derivate Elementari II]]", "[[Lezione 30 - Teoremi di Fermat Rolle e Lagrange e Accrescimenti Finiti]]", "[[Lezione 31 - Conseguenze del Teorema di Lagrange Monotonia Estremi Locali e Criterio di Derivabilita]]", "[[Assiomi, proposizioni ecc...]]", "[[University]]"]
+aliases: ["Dimostrazioni", "Dimostrazioni Fondamenti di Matematica", "Raccolta Dimostrazioni Lezioni 1-31"]
+source: ["Lezione 1.pdf", "Lezione 2.pdf", "Lezione 3.pdf", "Lezione 4.pdf", "Lezione 5.pdf", "Lezione 6.pdf", "Lezione 7.pdf", "Lezione 8.pdf", "Lezione 9.pdf", "Lezione 10.pdf", "Lezione 11.pdf", "Lezione 12.pdf", "Lezione 13.pdf", "Lezione 14.pdf", "Lezione 15.pdf", "Lezione 17.pdf", "Lezione 18.pdf", "Lezione 19.pdf", "Lezione 20.pdf", "Lezione 21.pdf", "Lezione 22.pdf", "Lezione 23.pdf", "Lezione 24.pdf", "Lezione 25.pdf", "Lezione 26.pdf", "Lezione 27.pdf", "Lezione 28.pdf", "Lezione 29.pdf", "Lezione 30.pdf", "Lezione 31.pdf"]
 title: "Dimostrazioni"
 date: '2026-10-15'
-updated: '2026-11-08T01:15'
+updated: '2026-11-24T09:45'
 tags: [education/university, education/matematica, education/dimostrazioni]
-summary: "Compendio integrale e rigoroso di tutte le dimostrazioni matematiche svolte nel corso di Fondamenti di Matematica dalla Lezione 1 alla Lezione 27."
+summary: "Compendio integrale e rigoroso di tutte le dimostrazioni matematiche svolte nel corso di Fondamenti di Matematica dalla Lezione 1 alla Lezione 31."
 ---
 [[Home MOC|Home]] / [[Education & Learning]] / [[University]] / [[Dimostrazioni]]
 
 # Dimostrazioni
 
-Raccolta esaustiva di tutte le dimostrazioni analitiche e algebriche svolte nelle Lezioni da 1 a 27 del corso di Fondamenti di Matematica, articolate con passaggi logico-deduttivi formali, esplicitazione delle ipotesi e verifica delle tesi.
+Raccolta esaustiva di tutte le dimostrazioni analitiche e algebriche svolte nelle Lezioni da 1 a 31 del corso di Fondamenti di Matematica, articolate con passaggi logico-deduttivi formali, esplicitazione delle ipotesi e verifica delle tesi.
 
 ---
 
@@ -2390,5 +2390,386 @@ Sostituendo nell'espressione di $c_n$:
 $$c_n = \frac{(x + y)^n}{n!}$$
 Ne consegue:
 $$\exp(x) \exp(y) = \sum_{n=0}^{+\infty} \frac{(x + y)^n}{n!} = \exp(x + y)$$
+
+$$\blacksquare$$
+
+---
+
+## Lezione 28: La Derivata (Parte I) - Definizione, Proprietà e Derivate Elementari I
+
+### Proposizione 2.6: La Derivabilità Implica la Continuità
+>[!important] Enunciato
+>Sia $A \subset \mathbb{R}$, $f: A \to \mathbb{R}$ e $x_0 \in A$ punto di accumulazione di $A$. Allora:
+>$$f \text{ è derivabile in } x_0 \implies f \text{ è continua in } x_0$$
+
+**Dimostrazione:**
+Per ogni $x \in A_{x_0} = A \setminus \{x_0\}$ vale l'identità algebrica:
+$$f(x) = f(x_0) + \frac{f(x) - f(x_0)}{x - x_0} (x - x_0)$$
+Poiché $f$ è derivabile in $x_0$, esistono finiti entrambi i limiti:
+$$\lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} = f'(x_0) \in \mathbb{R}, \qquad \lim_{x \to x_0} (x - x_0) = 0$$
+Applicando il teorema sul limite del prodotto e della somma:
+$$\lim_{x \to x_0} f(x) = f(x_0) + f'(x_0) \cdot 0 = f(x_0)$$
+Ciò prova che $f$ è continua in $x_0$.
+
+$$\blacksquare$$
+
+### Derivata 1: Derivata della Funzione Potenza Intera $x^n$
+>[!important] Enunciato
+>Sia $n \in \mathbb{N}$ con $n \ge 1$. La funzione $p_n: \mathbb{R} \to \mathbb{R}$, $p_n(x) = x^n$, è derivabile in ogni $x \in \mathbb{R}$ e vale:
+>$$Dx^n = n x^{n-1}$$
+
+**Dimostrazione:**
+Fissato $x \in \mathbb{R}$ e $h \neq 0$, espandiamo $(x + h)^n$ con la formula del binomio di Newton nel rapporto incrementale:
+$$\frac{(x + h)^n - x^n}{h} = \frac{\binom{n}{0}x^n + \binom{n}{1}x^{n-1}h + \binom{n}{2}x^{n-2}h^2 + \dots + \binom{n}{n-1}x h^{n-1} + \binom{n}{n}h^n - x^n}{h}$$
+Semplificando $x^n$ e dividendo termine a termine per $h$:
+$$\frac{(x + h)^n - x^n}{h} = n x^{n-1} + \binom{n}{2}x^{n-2}h + \dots + \binom{n}{n-1}x h^{n-2} + \binom{n}{n}h^{n-1}$$
+Tale espressione è un polinomio $P(h)$ di grado $n - 1$ nella variabile $h$, quindi è continuo in $h = 0$. Ne segue:
+$$\lim_{h \to 0} \frac{(x + h)^n - x^n}{h} = P(0) = n x^{n-1}$$
+
+$$\blacksquare$$
+
+### Derivata 2: Derivata della Funzione Potenza Reale $x^\alpha$
+>[!important] Enunciato
+>Sia $\alpha \in \mathbb{R}$ e $f(x) = x^\alpha$ (definita in $\mathbb{R}_+$ se $\alpha \ge 0$ e in $\mathbb{R}_+^*$ se $\alpha < 0$). Per ogni $x \in \mathbb{R}_+^*$ (e anche in $x = 0$ se $\alpha \ge 1$) vale:
+>$$Dx^\alpha = \alpha x^{\alpha - 1}$$
+
+**Dimostrazione:**
+Sia $x \in \mathbb{R}_+^*$. Scriviamo il rapporto incrementale mettendo in evidenza $x^\alpha$:
+$$\frac{(x + h)^\alpha - x^\alpha}{h} = x^\alpha \frac{\left(1 + \frac{h}{x}\right)^\alpha - 1}{h} = x^{\alpha - 1} \frac{\left(1 + \frac{h}{x}\right)^\alpha - 1}{\frac{h}{x}} = x^{\alpha - 1} \left. \frac{(1 + y)^\alpha - 1}{y} \right|_{y = \frac{h}{x}}$$
+Per $h \to 0$ si ha $y = h/x \to 0$. Ricordando il limite notevole $\lim_{y \to 0} \frac{(1 + y)^\alpha - 1}{y} = \alpha$, otteniamo:
+$$\lim_{h \to 0} \frac{f(x + h) - f(x)}{h} = \alpha x^{\alpha - 1}$$
+Per $\alpha > 0$, verifichiamo la derivabilità in $x = 0$:
+$$\frac{f(x) - f(0)}{x - 0} = \frac{x^\alpha}{x} = x^{\alpha - 1} \xrightarrow{x \to 0^+} \begin{cases} 0 & \text{se } \alpha > 1 \\ 1 & \text{se } \alpha = 1 \\ +\infty & \text{se } 0 < \alpha < 1 \end{cases}$$
+Dunque per $\alpha \ge 1$ la formula $Dx^\alpha = \alpha x^{\alpha - 1}$ vale anche in $x = 0$.
+
+$$\blacksquare$$
+
+### Derivata 3: Derivata della Funzione Seno
+>[!important] Enunciato
+>La funzione $\sin: \mathbb{R} \to \mathbb{R}$ è derivabile in ogni $x \in \mathbb{R}$ e vale:
+>$$D\sin x = \cos x$$
+
+**Dimostrazione:**
+Fissato $x \in \mathbb{R}$, applichiamo la formula di addizione $\sin(x + h) = \sin x \cos h + \cos x \sin h$ al rapporto incrementale:
+$$\frac{\sin(x + h) - \sin x}{h} = \frac{\sin x \cos h + \cos x \sin h - \sin x}{h} = \sin x \cdot \frac{\cos h - 1}{h} + \cos x \cdot \frac{\sin h}{h}$$
+Riscriviamo il primo addendo come $\sin x \cdot \frac{\cos h - 1}{h^2} \cdot h$. Passando al limite per $h \to 0$ e usando i limiti notevoli $\lim_{h \to 0} \frac{\cos h - 1}{h^2} = -\frac{1}{2}$ e $\lim_{h \to 0} \frac{\sin h}{h} = 1$:
+$$\lim_{h \to 0} \frac{\sin(x + h) - \sin x}{h} = \sin x \cdot \left(-\frac{1}{2}\right) \cdot 0 + \cos x \cdot 1 = \cos x$$
+
+$$\blacksquare$$
+
+### Derivata 4: Derivata della Funzione Coseno
+>[!important] Enunciato
+>La funzione $\cos: \mathbb{R} \to \mathbb{R}$ è derivabile in ogni $x \in \mathbb{R}$ e vale:
+>$$D\cos x = -\sin x$$
+
+**Dimostrazione:**
+Fissato $x \in \mathbb{R}$, applichiamo la formula di addizione $\cos(x + h) = \cos x \cos h - \sin x \sin h$ al rapporto incrementale:
+$$\frac{\cos(x + h) - \cos x}{h} = \frac{\cos x \cos h - \sin x \sin h - \cos x}{h} = \cos x \cdot \frac{\cos h - 1}{h^2} \cdot h - \sin x \cdot \frac{\sin h}{h}$$
+Passando al limite per $h \to 0$ mediante gli stessi limiti notevoli:
+$$\lim_{h \to 0} \frac{\cos(x + h) - \cos x}{h} = \cos x \cdot \left(-\frac{1}{2}\right) \cdot 0 - \sin x \cdot 1 = -\sin x$$
+
+$$\blacksquare$$
+
+### Derivata 5: Derivata della Funzione Esponenziale $a^x$
+>[!important] Enunciato
+>Sia $a > 0$. Per ogni $x \in \mathbb{R}$ vale:
+>$$Da^x = a^x \log a \qquad (\text{e in particolare } De^x = e^x)$$
+
+**Dimostrazione:**
+Fissato $x \in \mathbb{R}$, il rapporto incrementale è:
+$$\frac{a^{x + h} - a^x}{h} = \frac{a^x a^h - a^x}{h} = a^x \frac{a^h - 1}{h}$$
+Passando al limite per $h \to 0$ e sfruttando il limite notevole $\lim_{h \to 0} \frac{a^h - 1}{h} = \log a$:
+$$\lim_{h \to 0} \frac{a^{x + h} - a^x}{h} = a^x \log a$$
+Per $a = e$, essendo $\log e = 1$, segue immediatamente $De^x = e^x$.
+
+$$\blacksquare$$
+
+### Derivata 6: Derivata della Funzione Logaritmo Naturale
+>[!important] Enunciato
+>Per ogni $x > 0$ vale:
+>$$D\log x = \frac{1}{x}$$
+
+**Dimostrazione:**
+Fissato $x > 0$ e $h \neq 0$ con $x + h > 0$, applicando le proprietà del logaritmo:
+$$\frac{\log(x + h) - \log x}{h} = \frac{\log\left(\frac{x + h}{x}\right)}{h} = \frac{\log\left(1 + \frac{h}{x}\right)}{h} = \frac{1}{x} \cdot \frac{\log\left(1 + \frac{h}{x}\right)}{\frac{h}{x}} = \frac{1}{x} \left. \frac{\log(1 + y)}{y} \right|_{y = \frac{h}{x}}$$
+Poiché per $h \to 0$ si ha $y = h/x \to 0$, dal limite notevole $\lim_{y \to 0} \frac{\log(1 + y)}{y} = 1$ discende:
+$$\lim_{h \to 0} \frac{\log(x + h) - \log x}{h} = \frac{1}{x} \cdot 1 = \frac{1}{x}$$
+
+$$\blacksquare$$
+
+---
+
+## Lezione 29: La Derivata (Parte II) - Regole di Derivazione e Derivate Elementari II
+
+### Teorema 1.1: Algebra delle Derivate
+>[!important] Enunciato
+>Sia $A \subset \mathbb{R}$, $x_0 \in A$ di accumulazione per $A$, e $f, g: A \to \mathbb{R}$ derivabili in $x_0$. Allora:
+>1. $(\alpha f + \beta g)'(x_0) = \alpha f'(x_0) + \beta g'(x_0)$ per ogni $\alpha, \beta \in \mathbb{R}$;
+>2. $(fg)'(x_0) = f'(x_0)g(x_0) + f(x_0)g'(x_0)$;
+>3. se $g(x) \neq 0$ per ogni $x \in A$, $\left(\frac{f}{g}\right)'(x_0) = \frac{f'(x_0)g(x_0) - f(x_0)g'(x_0)}{[g(x_0)]^2}$.
+
+**Dimostrazione:**
+**(i) Combinazione lineare:** Per ogni $x \in A_{x_0}$:
+$$\frac{(\alpha f + \beta g)(x) - (\alpha f + \beta g)(x_0)}{x - x_0} = \alpha \frac{f(x) - f(x_0)}{x - x_0} + \beta \frac{g(x) - g(x_0)}{x - x_0}$$
+Passando al limite per $x \to x_0$ per linearità del limite si ottiene $\alpha f'(x_0) + \beta g'(x_0)$.
+
+**(ii) Prodotto:** Aggiungendo e sottraendo $f(x_0)g(x)$ al numeratore del rapporto incrementale, per ogni $x \in A_{x_0}$:
+$$\frac{(fg)(x) - (fg)(x_0)}{x - x_0} = \frac{f(x)g(x) - f(x_0)g(x) + f(x_0)g(x) - f(x_0)g(x_0)}{x - x_0} = \frac{f(x) - f(x_0)}{x - x_0} g(x) + f(x_0) \frac{g(x) - g(x_0)}{x - x_0}$$
+Poiché $g$ è derivabile in $x_0$, essa è anche continua in $x_0$ ($\lim_{x \to x_0} g(x) = g(x_0)$). Passando al limite per $x \to x_0$ segue:
+$$(fg)'(x_0) = f'(x_0)g(x_0) + f(x_0)g'(x_0)$$
+
+**(iii) Quoziente:** Trattiamo prima il caso $f \equiv 1$. Per ogni $x \in A_{x_0}$:
+$$\frac{(1/g)(x) - (1/g)(x_0)}{x - x_0} = \frac{1}{x - x_0} \left(\frac{1}{g(x)} - \frac{1}{g(x_0)}\right) = \frac{-1}{g(x)g(x_0)} \cdot \frac{g(x) - g(x_0)}{x - x_0}$$
+Per continuità di $g$ in $x_0$ e derivabilità di $g$ in $x_0$, passando al limite per $x \to x_0$:
+$$\left(\frac{1}{g}\right)'(x_0) = -\frac{g'(x_0)}{[g(x_0)]^2}$$
+Per il caso generale basta scrivere $f/g = f \cdot (1/g)$ e applicare (ii) e la formula del reciproco:
+$$\left(\frac{f}{g}\right)'(x_0) = f'(x_0)\frac{1}{g(x_0)} + f(x_0)\left(-\frac{g'(x_0)}{[g(x_0)]^2}\right) = \frac{f'(x_0)g(x_0) - f(x_0)g'(x_0)}{[g(x_0)]^2}$$
+
+$$\blacksquare$$
+
+### Teorema 1.4: Derivazione delle Funzioni Composte (Regola della Catena)
+>[!important] Enunciato
+>Siano $f: A \to \mathbb{R}$ e $g: B \to \mathbb{R}$ con $f(A) \subset B$. Se $x_0 \in A$ è di accumulazione per $A$ con $f$ derivabile in $x_0$, e $f(x_0)$ è di accumulazione per $B$ con $g$ derivabile in $f(x_0)$, allora $g \circ f$ è derivabile in $x_0$ e:
+>$$(g \circ f)'(x_0) = g'(f(x_0)) f'(x_0)$$
+
+**Dimostrazione:**
+Definiamo il prolungamento continuo $\Phi: B \to \mathbb{R}$ del rapporto incrementale di $g$ nel punto $f(x_0)$:
+$$\Phi(y) = \begin{cases} \dfrac{g(y) - g(f(x_0))}{y - f(x_0)} & \text{se } y \neq f(x_0) \\[8pt] g'(f(x_0)) & \text{se } y = f(x_0) \end{cases}$$
+Per definizione di derivata di $g$ in $f(x_0)$, $\Phi$ è continua in $f(x_0)$. Inoltre per ogni $x \in A_{x_0}$ vale l'identità:
+$$\frac{(g \circ f)(x) - (g \circ f)(x_0)}{x - x_0} = \Phi(f(x)) \cdot \frac{f(x) - f(x_0)}{x - x_0}$$
+Infatti, se $f(x) \neq f(x_0)$ i fattori $f(x) - f(x_0)$ si semplificano, mentre se $f(x) = f(x_0)$ entrambi i membri valgono $0$.
+Poiché $f$ è derivabile in $x_0$, essa è continua in $x_0$; essendo $\Phi$ continua in $f(x_0)$, la composta $\Phi \circ f$ è continua in $x_0$, dunque $\lim_{x \to x_0} \Phi(f(x)) = \Phi(f(x_0)) = g'(f(x_0))$. Passando al limite per $x \to x_0$:
+$$\lim_{x \to x_0} \frac{(g \circ f)(x) - (g \circ f)(x_0)}{x - x_0} = \Phi(f(x_0)) \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} = g'(f(x_0)) f'(x_0)$$
+
+$$\blacksquare$$
+
+### Teorema 1.7: Derivazione delle Funzioni Inverse
+>[!important] Enunciato
+>Sia $f: A \to \mathbb{R}$ iniettiva, $x_0 \in A$ di accumulazione per $A$, e $g = f^{-1}: f(A) \to \mathbb{R}$. Supponiamo che $f$ sia derivabile in $x_0$ con $f'(x_0) \neq 0$ e che $g$ sia continua in $y_0 = f(x_0)$. Allora $g$ è derivabile in $y_0$ e:
+>$$g'(y_0) = \frac{1}{f'(x_0)}$$
+
+**Dimostrazione:**
+Osserviamo che per ogni $y \in f(A) \setminus \{y_0\}$, posto $x = g(y)$ (dunque $y = f(x)$ e $x_0 = g(y_0)$, con $x \neq x_0$ per iniettività di $g$), il rapporto incrementale di $g$ in $y_0$ si riscrive come:
+$$\frac{g(y) - g(y_0)}{y - y_0} = \left. \frac{x - x_0}{f(x) - f(x_0)} \right|_{x = g(y)}$$
+Poiché $g$ è continua in $y_0$, $\lim_{y \to y_0} g(y) = g(y_0) = x_0$, e $g(y) \neq x_0$ per $y \neq y_0$. Inoltre, essendo $f'(x_0) \neq 0$:
+$$\lim_{x \to x_0} \frac{x - x_0}{f(x) - f(x_0)} = \frac{1}{f'(x_0)}$$
+Applicando il teorema sui limiti delle funzioni composte si conclude:
+$$\lim_{y \to y_0} \frac{g(y) - g(y_0)}{y - y_0} = \frac{1}{f'(x_0)}$$
+
+$$\blacksquare$$
+
+### Derivata 7: Derivate di Tangente e Cotangente
+>[!important] Enunciato
+>Nei rispettivi domini valgono:
+>$$D\tan x = \frac{1}{\cos^2 x} = 1 + \tan^2 x, \qquad D\cot x = -\frac{1}{\sin^2 x}$$
+
+**Dimostrazione:**
+Applicando la regola di derivazione del quoziente (Teorema 1.1(iii)):
+$$D\tan x = D\left(\frac{\sin x}{\cos x}\right) = \frac{\cos x \cos x - \sin x (-\sin x)}{\cos^2 x} = \frac{\cos^2 x + \sin^2 x}{\cos^2 x} = \frac{1}{\cos^2 x} = 1 + \tan^2 x$$
+Analogamente per la cotangente:
+$$D\cot x = D\left(\frac{\cos x}{\sin x}\right) = \frac{(-\sin x)\sin x - \cos x \cos x}{\sin^2 x} = -\frac{\cos^2 x + \sin^2 x}{\sin^2 x} = -\frac{1}{\sin^2 x}$$
+
+$$\blacksquare$$
+
+### Derivata 8 e 9: Derivate delle Funzioni Iperboliche ($\sinh$, $\cosh$, $\tanh$)
+>[!important] Enunciato
+>Per ogni $x \in \mathbb{R}$ valgono:
+>$$D\sinh x = \cosh x, \qquad D\cosh x = \sinh x, \qquad D\tanh x = \frac{1}{\cosh^2 x} = 1 - \tanh^2 x$$
+
+**Dimostrazione:**
+Per la regola della catena si ha $D[e^{-x}] = e^{-x} D[-x] = -e^{-x}$. Usando le definizioni $\sinh x = \frac{e^x - e^{-x}}{2}$ e $\cosh x = \frac{e^x + e^{-x}}{2}$ e la linearità della derivata:
+$$D\sinh x = \frac{1}{2}\left(D[e^x] - D[e^{-x}]\right) = \frac{e^x + e^{-x}}{2} = \cosh x$$
+$$D\cosh x = \frac{1}{2}\left(D[e^x] + D[e^{-x}]\right) = \frac{e^x - e^{-x}}{2} = \sinh x$$
+Infine, applicando la regola del quoziente e l'identità iperbolica $\cosh^2 x - \sinh^2 x = 1$:
+$$D\tanh x = D\left(\frac{\sinh x}{\cosh x}\right) = \frac{\cosh^2 x - \sinh^2 x}{\cosh^2 x} = \frac{1}{\cosh^2 x} = 1 - \tanh^2 x$$
+
+$$\blacksquare$$
+
+### Derivata 10: Derivata della Radice $n$-esima
+>[!important] Enunciato
+>Per ogni $n \in \mathbb{N}^*$ e ogni $x > 0$ vale:
+>$$D\sqrt[n]{x} = \frac{1}{n\sqrt[n]{x^{n-1}}} = \frac{1}{n} x^{\frac{1}{n} - 1}$$
+
+**Dimostrazione:**
+La funzione $p_n: \mathbb{R}_+ \to \mathbb{R}_+$ definita da $p_n(t) = t^n$ è continua, strettamente crescente (quindi iniettiva) con inversa $\sqrt[n]{\cdot}$, ed è derivabile con $p'_n(t) = n t^{n-1} \neq 0$ per $t > 0$. Per il Corollario 1.8, $\sqrt[n]{\cdot}$ è derivabile in ogni $x > 0$ e:
+$$D\sqrt[n]{x} = \left.\frac{1}{p'_n(t)}\right|_{t = \sqrt[n]{x}} = \left.\frac{1}{n t^{n-1}}\right|_{t = \sqrt[n]{x}} = \frac{1}{n (\sqrt[n]{x})^{n-1}} = \frac{1}{n\sqrt[n]{x^{n-1}}}$$
+
+$$\blacksquare$$
+
+### Derivata 11: Derivate delle Funzioni Trigonometriche Inverse ($\arcsin$, $\arccos$, $\arctan$)
+>[!important] Enunciato
+>Valgono le formule:
+>$$D\arcsin x = \frac{1}{\sqrt{1 - x^2}} \quad (x \in ]-1, 1[), \qquad D\arccos x = -\frac{1}{\sqrt{1 - x^2}} \quad (x \in ]-1, 1[), \qquad D\arctan x = \frac{1}{1 + x^2} \quad (x \in \mathbb{R})$$
+
+**Dimostrazione:**
+1. **$\arcsin x$:** È l'inversa di $\sin\big|_{[-\pi/2, \pi/2]}$. Per $t \in ]-\pi/2, \pi/2[$ si ha $D\sin t = \cos t > 0$ e $\cos t = \sqrt{1 - \sin^2 t}$. Per il Corollario 1.8, per ogni $x \in ]-1, 1[$:
+$$D\arcsin x = \frac{1}{\cos(\arcsin x)} = \frac{1}{\sqrt{1 - \sin^2(\arcsin x)}} = \frac{1}{\sqrt{1 - x^2}}$$
+2. **$\arccos x$:** È l'inversa di $\cos\big|_{[0, \pi]}$. Per $t \in ]0, \pi[$ si ha $D\cos t = -\sin t < 0$ e $\sin t = \sqrt{1 - \cos^2 t}$. Per il Corollario 1.8, per ogni $x \in ]-1, 1[$:
+$$D\arccos x = \frac{1}{-\sin(\arccos x)} = -\frac{1}{\sqrt{1 - \cos^2(\arccos x)}} = -\frac{1}{\sqrt{1 - x^2}}$$
+3. **$\arctan x$:** È l'inversa di $\tan\big|_{]-\pi/2, \pi/2[}$. Poiché $D\tan t = 1 + \tan^2 t > 0$ su $]-\pi/2, \pi/2[$, per il Corollario 1.8 e per ogni $x \in \mathbb{R}$:
+$$D\arctan x = \frac{1}{(D\tan)(\arctan x)} = \frac{1}{1 + \tan^2(\arctan x)} = \frac{1}{1 + x^2}$$
+
+$$\blacksquare$$
+
+---
+
+## Lezione 30: Teoremi di Fermat, Rolle e Lagrange
+
+### Proposizione 1.6: Derivabilità Laterale Implica Continuità Laterale
+>[!important] Enunciato
+>Se $f: A \to \mathbb{R}$ è derivabile a sinistra (risp. a destra) in $x_0$, allora $f$ è continua a sinistra (risp. a destra) in $x_0$, cioè $f(x_0^-) = f(x_0)$ (risp. $f(x_0^+) = f(x_0)$).
+
+**Dimostrazione:**
+Per il caso sinistro (il destro è analogo), per ogni $x \in A_{x_0}^- = \{x \in A \mid x < x_0\}$ vale:
+$$f(x) = f(x_0) + \frac{f(x) - f(x_0)}{x - x_0}(x - x_0)$$
+Passando al limite per $x \to x_0^-$ si ottiene:
+$$\lim_{x \to x_0^-} f(x) = f(x_0) + f'_-(x_0) \cdot 0 = f(x_0)$$
+
+$$\blacksquare$$
+
+### Teorema 2.6: Regola di Fermat
+>[!important] Enunciato
+>Sia $f: A \to \mathbb{R}$ derivabile in un punto $x_0$ interno ad $A$ ($x_0 \in \mathring{A}$). Allora:
+>$$x_0 \text{ è un punto di minimo o massimo locale per } f \implies f'(x_0) = 0$$
+
+**Dimostrazione:**
+Supponiamo per fissare le idee che $x_0$ sia punto di minimo locale (il caso di massimo locale è del tutto simmetrico). Esiste allora un intorno $U$ di $x_0$ tale che $f(x) - f(x_0) \ge 0$ per ogni $x \in U \cap A_{x_0}$.
+Considerando il segno del denominatore $x - x_0$, per ogni $x \in U \cap A_{x_0}$ si ha:
+$$\frac{f(x) - f(x_0)}{x - x_0} \begin{cases} \le 0 & \text{se } x < x_0 \\ \ge 0 & \text{se } x > x_0 \end{cases}$$
+Poiché $x_0$ è interno ad $A$, esso è di accumulazione sia a sinistra sia a destra per $A$; essendo inoltre $f$ derivabile in $x_0$, i limiti sinistro e destro del rapporto incrementale coincidono con $f'(x_0)$. Applicando il teorema di prolungamento delle disuguaglianze:
+$$f'(x_0) = \lim_{x \to x_0^-} \frac{f(x) - f(x_0)}{x - x_0} \le 0, \qquad f'(x_0) = \lim_{x \to x_0^+} \frac{f(x) - f(x_0)}{x - x_0} \ge 0$$
+Da $f'(x_0) \le 0$ e $f'(x_0) \ge 0$ segue necessariamente $f'(x_0) = 0$.
+
+$$\blacksquare$$
+
+### Teorema 2.8: Teorema di Rolle
+>[!important] Enunciato
+>Sia $f: [a, b] \to \mathbb{R}$ continua in $[a, b]$ e derivabile in $]a, b[$. Se $f(a) = f(b)$, allora esiste $c \in ]a, b[$ tale che $f'(c) = 0$.
+
+**Dimostrazione:**
+Poiché $f$ è continua sul compatto $[a, b]$, per il teorema di Weierstrass esistono un punto di minimo assoluto $x_1 \in [a, b]$ e un punto di massimo assoluto $x_2 \in [a, b]$ tali che:
+$$\forall x \in [a, b] : f(x_1) \le f(x) \le f(x_2)$$
+Si distinguono due casi:
+1. **$x_1, x_2 \in \{a, b\}$:** poiché per ipotesi $f(a) = f(b)$, risulta $f(x_1) = f(x_2)$ e quindi $f$ è costante su $[a, b]$. Allora $f'(c) = 0$ per ogni $c \in ]a, b[$.
+2. **Almeno uno tra $x_1$ e $x_2$ appartiene a $]a, b[$:** tale punto è un estremo (assoluto, quindi anche locale) interno all'intervallo e in esso $f$ è derivabile. Per la regola di Fermat (Teorema 2.6), la derivata in quel punto è nulla.
+
+In entrambi i casi esiste $c \in ]a, b[$ tale che $f'(c) = 0$.
+
+$$\blacksquare$$
+
+### Teorema 2.10: Teorema di Lagrange (o del Valor Medio)
+>[!important] Enunciato
+>Sia $f: [a, b] \to \mathbb{R}$ continua su $[a, b]$ e derivabile su $]a, b[$. Allora esiste $c \in ]a, b[$ tale che:
+>$$\frac{f(b) - f(a)}{b - a} = f'(c)$$
+
+**Dimostrazione:**
+Consideriamo la funzione affine che rappresenta la secante passante per $(a, f(a))$ e $(b, f(b))$:
+$$\ell(x) = f(a) + \frac{f(b) - f(a)}{b - a}(x - a)$$
+Si verifica immediatamente che $\ell(a) = f(a)$, $\ell(b) = f(b)$ e che $\ell$ è derivabile su $[a, b]$ con $\ell'(x) = \frac{f(b) - f(a)}{b - a}$.
+Definiamo la funzione ausiliaria $g: [a, b] \to \mathbb{R}$ come $g(x) = f(x) - \ell(x)$. Essa è continua su $[a, b]$ e derivabile su $]a, b[$ (differenza di funzioni continue/derivabili) e verifica:
+$$g(a) = f(a) - \ell(a) = 0, \qquad g(b) = f(b) - \ell(b) = 0$$
+Poiché $g(a) = g(b)$, per il Teorema di Rolle (Teorema 2.8) esiste $c \in ]a, b[$ tale che:
+$$0 = g'(c) = f'(c) - \ell'(c) = f'(c) - \frac{f(b) - f(a)}{b - a}$$
+da cui $f'(c) = \frac{f(b) - f(a)}{b - a}$.
+
+$$\blacksquare$$
+
+### Teorema 3.1: Teorema degli Accrescimenti Finiti
+>[!important] Enunciato
+>Sia $I \subset \mathbb{R}$ un intervallo, $f: I \to \mathbb{R}$ continua in $I$ e derivabile in $\mathring{I}$, e sia $L \in \mathbb{R}_+$. Sono equivalenti:
+>- **(i)** $\forall x, y \in I : |f(x) - f(y)| \le L |x - y|$ ($f$ è $L$-Lipschitziana su $I$);
+>- **(ii)** $\forall x \in \mathring{I} : |f'(x)| \le L$.
+
+**Dimostrazione:**
+- **(i) $\implies$ (ii):** Sia $x \in \mathring{I}$. Per ogni $y \in I \setminus \{x\}$ vale:
+$$\left|\frac{f(y) - f(x)}{y - x}\right| = \frac{|f(y) - f(x)|}{|y - x|} \le L$$
+Passando al limite per $y \to x$, per il teorema di prolungamento delle disuguaglianze segue $|f'(x)| \le L$.
+- **(ii) $\implies$ (i):** Per simmetria basta provare la disuguaglianza per $x, y \in I$ con $x < y$. La restrizione $f\big|_{[x, y]}$ è continua su $[x, y]$ e derivabile su $]x, y[ \subset \mathring{I}$. Per il Teorema di Lagrange esiste $c \in ]x, y[ \subset \mathring{I}$ tale che:
+$$\frac{f(y) - f(x)}{y - x} = f'(c)$$
+Prendendo il valore assoluto e usando (ii):
+$$\frac{|f(x) - f(y)|}{|x - y|} = |f'(c)| \le L \implies |f(x) - f(y)| \le L |x - y|$$
+
+$$\blacksquare$$
+
+### Corollario 3.4: Caratterizzazione delle Funzioni Costanti su un Intervallo
+>[!important] Enunciato
+>Sia $f: I \to \mathbb{R}$ continua su un intervallo $I$ e derivabile in $\mathring{I}$. Allora:
+>$$f \text{ è costante su } I \iff \forall x \in \mathring{I} : f'(x) = 0$$
+
+**Dimostrazione:**
+L'implicazione ($\implies$) segue direttamente dalla definizione di derivata (una funzione costante ha rapporto incrementale identicamente nullo).
+Per l'implicazione ($\Longleftarrow$) presentiamo due prove equivalenti:
+- **Prima dimostrazione (dal Teorema 3.1):** Applicando il Teorema 3.1 con $L = 0$, si ottiene $|f(x) - f(y)| \le 0$ per ogni $x, y \in I$, dunque $f(x) = f(y)$. Fissato $x_0 \in I$, risulta $f(x) = f(x_0)$ per ogni $x \in I$.
+- **Seconda dimostrazione (diretta da Lagrange):** Siano $x, y \in I$ con $x < y$. Applicando il Teorema di Lagrange a $f\big|_{[x, y]}$, esiste $c \in ]x, y[ \subset \mathring{I}$ tale che:
+$$\frac{f(y) - f(x)}{y - x} = f'(c) = 0 \implies f(x) = f(y)$$
+Dunque $f$ è costante su $I$.
+
+$$\blacksquare$$
+
+---
+
+## Lezione 31: Conseguenze del Teorema di Lagrange
+
+### Teorema 1.1: Criteri di Monotonia
+>[!important] Enunciato
+>Sia $f: I \to \mathbb{R}$ continua in un intervallo $I$ e derivabile in $\mathring{I}$. Valgono:
+>- **(i)** $\forall x \in \mathring{I} : f'(x) \ge 0 \iff f$ è crescente in $I$;
+>- **(ii)** $\forall x \in \mathring{I} : f'(x) \le 0 \iff f$ è decrescente in $I$;
+>- **(iii)** $\forall x \in \mathring{I} : f'(x) > 0 \implies f$ è strettamente crescente in $I$;
+>- **(iv)** $\forall x \in \mathring{I} : f'(x) < 0 \implies f$ è strettamente decrescente in $I$.
+
+**Dimostrazione:**
+- **Implicazioni ($\implies$):** Siano $x, y \in I$ con $x < y$. Poiché $f\big|_{[x, y]}$ è continua su $[x, y]$ e derivabile su $]x, y[ \subset \mathring{I}$, per il Teorema di Lagrange esiste $c \in ]x, y[$ tale che:
+$$\frac{f(y) - f(x)}{y - x} = f'(c)$$
+Essendo $y - x > 0$, il segno di $f(y) - f(x)$ coincide con quello di $f'(c)$:
+  - se $f'(c) \ge 0$, allora $f(x) \le f(y)$ ($f$ crescente);
+  - se $f'(c) \le 0$, allora $f(x) \ge f(y)$ ($f$ decrescente);
+  - se $f'(c) > 0$ (risp. $< 0$), allora $f(x) < f(y)$ (risp. $f(x) > f(y)$), cioè stretta monotonia.
+- **Implicazioni ($\Longleftarrow$) per (i) e (ii):** Fissato $x \in \mathring{I}$, per ogni $y \in I \setminus \{x\}$ il rapporto incrementale $\frac{f(y) - f(x)}{y - x}$ è $\ge 0$ se $f$ è crescente, oppure $\le 0$ se $f$ è decrescente. Passando al limite per $y \to x$, per il teorema di prolungamento delle disuguaglianze segue $f'(x) \ge 0$ (risp. $f'(x) \le 0$).
+
+$$\blacksquare$$
+
+### Teorema 1.4: Caratterizzazione della Stretta Monotonia
+>[!important] Enunciato
+>Sia $I \subset \mathbb{R}$ un intervallo e $f: I \to \mathbb{R}$ continua in $I$ e derivabile in $\mathring{I}$. Allora $f$ è strettamente crescente (risp. decrescente) in $I$ se e solo se:
+>- **a)** $\forall x \in \mathring{I} : f'(x) \ge 0$ (risp. $f'(x) \le 0$);
+>- **b)** l'insieme $\{x \in \mathring{I} \mid f'(x) = 0\}$ non contiene intervalli propri.
+
+**Dimostrazione:**
+Trattiamo il caso crescente (il decrescente è analogo).
+- **($\Longleftarrow$):** Da a) e dal Teorema 1.1 segue che $f$ è crescente in $I$. Se per assurdo $f$ non fosse strettamente crescente, esisterebbero $x_1 < x_2$ in $I$ tali che $f(x_1) = f(x_2)$. Per la monotonia crescente di $f$, per ogni $x \in [x_1, x_2]$ varrebbe $f(x_1) \le f(x) \le f(x_2) = f(x_1)$, ossia $f$ sarebbe costante su $[x_1, x_2]$. Di conseguenza $f'(x) = 0$ su tutto l'intervallo proprio $]x_1, x_2[ \subset \mathring{I}$, in contraddizione con b). Dunque $f$ è strettamente crescente.
+- **($\implies$):** Se $f$ è strettamente crescente, in particolare è crescente e quindi vale a) per il Teorema 1.1. Se per assurdo b) fosse falsa, esisterebbe un intervallo proprio $J \subset \mathring{I}$ su cui $f'(x) = 0$; per il Corollario 3.4 della Lezione 30, $f$ sarebbe costante su $J$, in contraddizione con la stretta crescenza. Dunque vale anche b).
+
+$$\blacksquare$$
+
+### Teorema 1.7: Criterio del Segno della Derivata Prima per Estremi Locali
+>[!important] Enunciato
+>Sia $f: A \to \mathbb{R}$ continua e $x_0 \in \mathring{A}$. Supponiamo che esista un intorno $U \subset A$ di $x_0$ tale che $f$ sia derivabile in $U_{x_0}$ e:
+>$$\forall x \in U_{x_0} : \begin{cases} x < x_0 \implies f'(x) > 0 & (\text{risp. } f'(x) < 0) \\ x > x_0 \implies f'(x) < 0 & (\text{risp. } f'(x) > 0) \end{cases}$$
+>Allora $x_0$ è punto di massimo (risp. minimo) locale proprio per $f$.
+
+**Dimostrazione:**
+Senza perdita di generalità prendiamo un intorno simmetrico $U = ]x_0 - \delta, x_0 + \delta[ \subset A$. Per ipotesi $f$ è continua su $]x_0 - \delta, x_0]$ e su $[x_0, x_0 + \delta[$ ed è derivabile nei rispettivi interni. Applicando i criteri di monotonia (Teorema 1.1(iii)-(iv)):
+- su $]x_0 - \delta, x_0]$, $f$ è strettamente crescente (risp. decrescente), quindi $\forall x \in ]x_0 - \delta, x_0[$ si ha $f(x) < f(x_0)$ (risp. $f(x) > f(x_0)$);
+- su $[x_0, x_0 + \delta[$, $f$ è strettamente decrescente (risp. crescente), quindi $\forall x \in ]x_0, x_0 + \delta[$ si ha $f(x) < f(x_0)$ (risp. $f(x) > f(x_0)$).
+
+Ne segue che per ogni $x \in U \setminus \{x_0\}$ vale $f(x) < f(x_0)$ (risp. $f(x) > f(x_0)$), ovvero $x_0$ è punto di massimo (risp. minimo) locale proprio per $f$.
+
+$$\blacksquare$$
+
+### Teorema 1.11: Criterio di Derivabilità
+>[!important] Enunciato
+>Sia $I \subset \mathbb{R}$ un intervallo di estremi $a, b \in \overline{\mathbb{R}}$ ($a < b$), $x_0 \in I$, e $f: I \to \mathbb{R}$ continua in $I$ e derivabile in $I_{x_0}$. Allora:
+>- **(i)** se $x_0 > a$ e $\lim_{x \to x_0^-} f'(x) = \ell \in \overline{\mathbb{R}}$, allora $f'_-(x_0) = \ell$;
+>- **(ii)** se $x_0 < b$ e $\lim_{x \to x_0^+} f'(x) = \ell \in \overline{\mathbb{R}}$, allora $f'_+(x_0) = \ell$.
+>In particolare, se $\lim_{x \to x_0} f'(x) = \ell \in \mathbb{R}$, allora $f$ è derivabile in $x_0$ e $f'(x_0) = \ell$.
+
+**Dimostrazione:**
+Proviamo il punto (i) (il punto (ii) si dimostra in modo del tutto analogo). Supponiamo $x_0 > a$ e $\lim_{x \to x_0^-} f'(x) = \ell \in \overline{\mathbb{R}}$. Dobbiamo provare che:
+$$\lim_{x \to x_0^-} \frac{f(x) - f(x_0)}{x - x_0} = \ell$$
+Sia $x \in I_{x_0}^- = \{t \in I \mid t < x_0\}$. Allora $[x, x_0] \subset I$, $f$ è continua su $[x, x_0]$ e derivabile su $]x, x_0[ \subset I_{x_0}$. Per il Teorema di Lagrange esiste un punto $c(x) \in ]x, x_0[$ tale che:
+$$\frac{f(x) - f(x_0)}{x - x_0} = f'(c(x))$$
+Resta così definita una funzione $c: I_{x_0}^- \to I_{x_0}^-$ tale che $x < c(x) < x_0$ per ogni $x \in I_{x_0}^-$. Per il teorema dei carabinieri si ha $\lim_{x \to x_0^-} c(x) = x_0$ (con $c(x) < x_0$). Poiché per ipotesi $\lim_{t \to x_0^-} f'(t) = \ell$, dal teorema sui limiti delle funzioni composte discende:
+$$\lim_{x \to x_0^-} \frac{f(x) - f(x_0)}{x - x_0} = \lim_{x \to x_0^-} f'(c(x)) = \ell$$
 
 $$\blacksquare$$
