@@ -1,17 +1,24 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
+    "pdf": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/pdf/SKILL.md",
+      "computedHash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200"
+    },
     "rendercv": {
       "source": "rendercv/rendercv-skill",
       "sourceType": "github",
       "skillPath": "skills/rendercv/SKILL.md",
-      "computedHash": "67dc790a46f6a5f44fa7a00ffc38096288064913731fda597d090236b70afdfc"
+      "computedHash": "cd3a84c191bc45de1684166afbca87c2027163cc3549a765d97bb2bcc8acc132"
     },
     "typst": {
       "source": "lucifer1004/claude-skill-typst",
       "sourceType": "github",
       "skillPath": "skills/typst/SKILL.md",
-      "computedHash": "cf925df2024136fab29660bd34976dc98d25fe010fc45a098692c741bdcdd3fa"
+      "computedHash": "a755485877daadb6a4bbfa4c19522edd14c76de568e5caf5575dbc92bb43a285"
     }
   }
 }
