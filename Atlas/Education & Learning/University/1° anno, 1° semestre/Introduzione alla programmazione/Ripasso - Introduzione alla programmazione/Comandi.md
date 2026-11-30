@@ -2,14 +2,14 @@
 status: permanent
 type: reference
 area: education
-related: ["[[Lezione 1 - Introduzione a Python ed Espressioni Numeriche]]", "[[Lezione 2 - Variabili Assegnazione Input e Output]]", "[[Lezione 3 - Stringhe Metodi e Slicing]]", "[[Lezione 4 - Ciclo For Sequenze e Variabili Accumulatore]]", "[[Lezione 5 - Condizioni e Istruzione If]]", "[[Lezione 6 - Funzioni Parametri Scope ed Esercizi Algoritmici]]", "[[Lezione 7 - Ciclo While Iterazioni Indefinite e Sentinella]]", "[[Lezione 8.1 - Istruzioni Break e Continue nei Cicli]]", "[[Lezione 8.2 - Tipologie ed Individuazione degli Errori]]", "[[Lezione 9 - Liste Sequenze Mutabili e Operazioni]]", "[[Lezione 10 - Modello di Memoria Stack Heap e Oggetti Mutabili]]", "[[Teoria di programmazione]]", "[[University]]"]
-aliases: ["Comandi", "Comandi Python", "Prontuario Sintassi Lezioni 1-10"]
-source: ["Lezione 1 - Introduzione.ipynb", "Lezione 2 - Variabili.ipynb", "Lezione 3 - Stringhe.ipynb", "Lezione 4 - Ciclo 'for'.ipynb", "Lezione 5 - Commandi if.ipynb", "Lezione 6 - Funzioni.ipynb", "Lezione 7 - Ciclo 'while'.ipynb", "Lezione 8.1 - Break and Continue.ipynb", "Lezione 8.2 - Error Correction.ipynb", "Lezione 9 - Liste.ipynb", "Lezione 10 - Memoria Notebook.ipynb"]
+related: ["[[Lezione 1 - Introduzione a Python ed Espressioni Numeriche]]", "[[Lezione 2 - Variabili Assegnazione Input e Output]]", "[[Lezione 3 - Stringhe Metodi e Slicing]]", "[[Lezione 4 - Ciclo For Sequenze e Variabili Accumulatore]]", "[[Lezione 5 - Condizioni e Istruzione If]]", "[[Lezione 6 - Funzioni Parametri Scope ed Esercizi Algoritmici]]", "[[Lezione 7 - Ciclo While Iterazioni Indefinite e Sentinella]]", "[[Lezione 8.1 - Istruzioni Break e Continue nei Cicli]]", "[[Lezione 8.2 - Tipologie ed Individuazione degli Errori]]", "[[Lezione 9 - Liste Sequenze Mutabili e Operazioni]]", "[[Lezione 10 - Modello di Memoria Stack Heap e Oggetti Mutabili]]", "[[Lezione 11 - Tuple Argomenti Variabili e Insiemi]]", "[[Lezione 12 - File di Testo Lettura Scrittura e Formato CSV]]", "[[Lezione 13 - Dizionari Coppie Chiave Valore e Strutture Complesse]]", "[[Teoria di programmazione]]", "[[University]]"]
+aliases: ["Comandi", "Comandi Python", "Prontuario Sintassi Lezioni 1-13"]
+source: ["Lezione 1 - Introduzione.ipynb", "Lezione 2 - Variabili.ipynb", "Lezione 3 - Stringhe.ipynb", "Lezione 4 - Ciclo 'for'.ipynb", "Lezione 5 - Commandi if.ipynb", "Lezione 6 - Funzioni.ipynb", "Lezione 7 - Ciclo 'while'.ipynb", "Lezione 8.1 - Break and Continue.ipynb", "Lezione 8.2 - Error Correction.ipynb", "Lezione 9 - Liste.ipynb", "Lezione 10 - Memoria Notebook.ipynb", "Lezione 11 - Tuple_Insiemi.ipynb", "Lezione 12 - File.ipynb", "Lezione 13 - Dizionari.ipynb"]
 title: "Comandi"
 date: '2026-10-15'
-updated: '2026-11-09T19:30'
+updated: '2026-11-30T14:51'
 tags: [education/university, education/programmazione, education/comandi]
-summary: "Prontuario del codice, della sintassi e dei comandi Python utilizzati nelle lezioni da 1 a 10 senza commenti esplicativi."
+summary: "Prontuario del codice, della sintassi e dei comandi Python utilizzati nelle lezioni da 1 a 13 senza commenti esplicativi."
 ---
 
 [[Home MOC|Home]] / [[Education & Learning]] / [[University]] / [[Comandi]]
@@ -1480,5 +1480,904 @@ def merge(l1, l2):
     while j < n2:
         ris.append(l2[j])
         j += 1
+    return ris
+```
+
+---
+
+## Lezione 11
+
+```python
+coordinatePunto = (10, -3, 4)
+print(coordinatePunto)
+coordinatePunto = 20, 1, 12
+print(coordinatePunto)
+print(coordinatePunto[1])
+```
+
+```python
+tuple()
+tuple(iterabile)
+t.count(x)
+t.index(x)
+```
+
+```python
+t1 = ('a', 10, 'b', 20)
+print(len(t1))
+print(t1[1])
+print(t1[:2])
+```
+
+```python
+l = ['a', 20, 'b', 40]
+t2 = tuple(l)
+print(t1 + t2)
+x = (t1 + t2).count('a')
+print(x)
+```
+
+```python
+t = (3,)
+print(len(t))
+```
+
+```python
+prezzo, quantita = 19.95, 12
+(prezzo, quantita) = (19.95, 12)
+print((prezzo, quantita))
+print(prezzo)
+```
+
+```python
+def leggiData():
+    print("Inserisci una data")
+    giorno = int(input("inserisci il giorno: "))
+    mese = int(input("inserisci il mese: "))
+    anno = int(input("inserisci l'anno: "))
+    return giorno, mese, anno
+
+g, m, a = leggiData()
+print(g)
+print(m)
+print(a)
+```
+
+```python
+def somma(*valori):
+    totale = 0
+    for elemento in valori:
+        totale = totale + elemento
+    return totale
+```
+
+```python
+insieme0 = set('palla')
+insieme1 = {1, 2, 'palla'}
+insieme2 = set()
+insieme3 = set('casa')
+insieme4 = set([1, 2, 3, 3, 2])
+print(insieme0, insieme1, insieme2, insieme3, insieme4)
+print({1, 2, 3} == {3, 1, 2})
+```
+
+```python
+insieme1.add(7)
+insieme1.add('palla')
+insieme3.discard('a')
+insieme3.discard('x')
+
+for e in insieme1:
+    print(e)
+
+print('a' in insieme1)
+print(7 in insieme1)
+```
+
+```python
+A | B
+A.union(B)
+A & B
+A.intersection(B)
+A - B
+A.difference(B)
+A ^ B
+A.symmetric_difference(B)
+A <= B
+A.issubset(B)
+A >= B
+A.issuperset(B)
+```
+
+```python
+insieme1 = {1, 2, 3}
+insieme2 = {3, 'a', 'b'}
+print('Unione:', insieme1 | insieme2)
+print('Intersezione:', insieme1 & insieme2)
+print('Differenza:', insieme1 - insieme2)
+print('Differenza simmetrica:', insieme1 ^ insieme2)
+print('Contenimento ?:', insieme1 <= insieme2)
+```
+
+```python
+def creaInsieme(s):
+    insieme = set(s)
+    lista = list(insieme)
+    print("lista:", lista)
+    lista.sort()
+    return lista
+```
+
+```python
+def unisci(l1, l2):
+    ris = []
+    for i in range(min(len(l1), len(l2))):
+        ris.append((l1[i], l2[i]))
+    return ris
+```
+
+```python
+def divisoriComuni(l):
+    if len(l) == 0:
+        return set()
+    comuni = set()
+    for d in range(1, l[0] + 1):
+        if l[0] % d == 0:
+            comuni.add(d)
+    for n in l[1:]:
+        div_n = set()
+        for d in range(1, n + 1):
+            if n % d == 0:
+                div_n.add(d)
+        comuni = comuni & div_n
+    return comuni
+```
+
+---
+
+## Lezione 12
+
+```python
+f = open("Esempio.txt", encoding="UTF-8")
+f = open("Esempio.txt", "r", encoding="UTF-8")
+fout = open("prova.txt", "w", encoding="UTF-8")
+fout = open("prova.txt", "a", encoding="UTF-8")
+f.close()
+```
+
+```python
+open("prova.txt", encoding="UTF-8")
+open("dati/prova.txt", encoding="UTF-8")
+open("/Users/user/Desktop/dati/prova.txt", encoding="UTF-8")
+```
+
+```python
+f = open("Esempio.txt", encoding="UTF-8")
+s = f.read()
+f.close()
+print(s)
+
+f = open("Esempio.txt", encoding="UTF-8")
+s = f.read(10)
+f.close()
+```
+
+```python
+f = open("Esempio.txt", encoding="UTF-8")
+l = f.readlines()
+f.close()
+print("l=", l)
+```
+
+```python
+f = open("Esempio.txt", encoding="UTF-8")
+riga = f.readline()
+while len(riga) > 0:
+    print(riga, end='')
+    riga = f.readline()
+f.close()
+```
+
+```python
+f = open("Esempio.txt", encoding="UTF-8")
+for elem in f:
+    print(len(elem), elem, end='')
+f.close()
+```
+
+```python
+def stampa(x):
+    for elem in x:
+        print(elem)
+
+stampa('abcdefg')
+stampa([1, 3, 5, 7, 'abc'])
+stampa(range(1, 10, 2))
+f = open("Esempio.txt", encoding="UTF-8")
+stampa(f)
+f.close()
+```
+
+```python
+def contaCarattere(nomeFile, c):
+    f = open(nomeFile, encoding="UTF-8")
+    s = f.read()
+    f.close()
+    return s.count(c)
+
+def contaCarattereMinMaiu(nomeFile, c):
+    f = open(nomeFile, encoding="UTF-8")
+    s = f.read()
+    minuscolo = c.lower()
+    maiuscolo = c.upper()
+    f.close()
+    return s.count(minuscolo), s.count(maiuscolo)
+```
+
+```python
+s.split()
+s.split(',')
+s.strip()
+riga.strip().split(",")
+```
+
+```python
+print(' pallone    palla\tpippo\npelle\n\n\ncasa'.split())
+print(''.split())
+print('1  2'.split())
+print('1,,2'.split(','))
+print(",".split(','))
+print(" ".split())
+print("".split(','))
+print("".split())
+print("ciao mamma".split(','))
+```
+
+```python
+def creaListaParoleNoDoppioni(nomeFile):
+    f = open(nomeFile, encoding="UTF-8")
+    s = f.read()
+    f.close()
+    sv = s.split()
+    ris = []
+    for elem in sv:
+        if elem not in ris:
+            ris.append(elem)
+    ris.sort()
+    return ris
+```
+
+```python
+def inutili(s, utili):
+    ris = ''
+    for c in s:
+        c = c.lower()
+        if c not in utili and c not in ris:
+            ris = ris + c
+    return ris
+
+def creaListaParoleNoDoppioni2(nomeFile):
+    f = open(nomeFile, encoding="UTF-8")
+    s = f.read()
+    f.close()
+    utili = 'abcdefghijklmnopqrstuvwxyzàèéìòù \n0123456789'
+    togli = inutili(s, utili)
+    for c in togli:
+        s = s.replace(c, ' ')
+    sv = s.split()
+    ris = []
+    for elem in sv:
+        elem = elem.lower()
+        if elem not in ris:
+            ris.append(elem)
+    ris.sort()
+    return ris
+```
+
+```python
+def stampaCaratteri(nomeFile_in, N):
+    fin = open(nomeFile_in, "r", encoding="UTF-8")
+    c = fin.read(N)
+    while c != "":
+        print(c)
+        if '@' in c:
+            fin.close()
+            return
+        c = fin.read(N)
+    fin.close()
+```
+
+```python
+fout.write(s)
+print(s, end='', file=fout)
+print(file=fout)
+```
+
+```python
+fin = open("Esempio.txt", "r", encoding="UTF-8")
+fout = open("Copia_Esempio.txt", "w", encoding="UTF-8")
+print(file=fout)
+for riga in fin:
+    print(riga, end="", file=fout)
+fin.close()
+fout.close()
+```
+
+```python
+fin = open("Esempio.txt", "r", encoding="UTF-8")
+fout = open("Copia_Esempio.txt", "a", encoding="UTF-8")
+print(file=fout)
+for riga in fin:
+    print(riga, end="", file=fout)
+fin.close()
+fout.close()
+```
+
+```python
+with open('prova.txt', 'w', encoding="UTF-8") as file:
+    file.write('Buongiorno !')
+```
+
+```python
+fin = open("Esempio.txt", "r", encoding="UTF-8")
+with open("Copia_Esempio.txt", "w", encoding="UTF-8") as fout:
+    s = fin.read()
+    fout.write(s)
+fin.close()
+```
+
+```python
+fin = open("Esempio.txt", "r", encoding="UTF-8")
+fout = open("Copia_Esempio_righe_piene.txt", "w", encoding="UTF-8")
+for riga in fin:
+    if len(riga.strip()) > 0:
+        print(riga, end="", file=fout)
+fin.close()
+fout.close()
+```
+
+```python
+def filtra(file_in, file_out, parola):
+    fin = open(file_in, "r", encoding="UTF-8")
+    fout = open(file_out, "w", encoding="UTF-8")
+    for riga in fin:
+        if parola in riga:
+            print(riga, file=fout)
+    fin.close()
+    fout.close()
+```
+
+```python
+f = open("I_Malavoglia.txt", encoding="utf-8")
+s = f.read()
+f.close()
+for elem in '.,;:!?<>"-«»()\'':
+    s = s.replace(elem, " ")
+l = s.split()
+parole = []
+for elem in l:
+    if elem not in parole:
+        parole.append(elem)
+parole.sort()
+fout = open('parole.txt', 'w', encoding='utf-8')
+for elem in parole:
+    numero = l.count(elem)
+    print(elem, numero, file=fout)
+fout.close()
+```
+
+```python
+def aggiungiParoleFile(file_out, s):
+    fout = open(file_out, "a", encoding="UTF-8")
+    parole = s.split()
+    for parola in parole:
+        print(parola, file=fout)
+    fout.close()
+```
+
+```python
+def creaListaDati(nomeFile):
+    f = open(nomeFile, encoding="UTF-8")
+    sv = []
+    for elem in f:
+        elem = elem.strip().split(",")
+        sv.append(elem)
+    f.close()
+    return sv
+```
+
+```python
+def statistichePartite(nomeFile, giocatore):
+    fin = open(nomeFile, "r", encoding="UTF-8")
+    riga = fin.readline()
+    nomi = riga.strip().split(",")
+    nome = nomi[giocatore]
+    riga = fin.readline()
+    dati = riga.strip().split(",")
+    partite = 0
+    vinte = 0
+    perse = 0
+    pareggiate = 0
+    while len(riga) > 0:
+        if len(dati) == 3:
+            partite += 1
+            for i in range(len(dati)):
+                dati[i] = int(dati[i])
+            if min(dati) == max(dati):
+                pareggiate += 1
+            elif dati[giocatore] == min(dati):
+                perse += 1
+            elif dati[giocatore] == max(dati):
+                vinte += 1
+        riga = fin.readline()
+        dati = riga.strip().split(",")
+    fin.close()
+    return nome, partite, vinte, perse, pareggiate
+```
+
+```python
+def statistichePartiteTutti(nomeFile):
+    fin = open(nomeFile, "r", encoding="UTF-8")
+    riga = fin.readline()
+    nomi = riga.strip().split(",")
+    fin.close()
+    giocatori = len(nomi)
+    risultati = [[] for i in range(giocatori)]
+    for giocatore in range(giocatori):
+        nome = nomi[giocatore]
+        vinte = 0
+        perse = 0
+        pareggiate = 0
+        fin = open(nomeFile, "r", encoding="UTF-8")
+        fin.readline()
+        riga = fin.readline()
+        dati = riga.strip().split(",")
+        while len(riga) > 0:
+            if len(dati) == giocatori:
+                for i in range(len(dati)):
+                    dati[i] = int(dati[i])
+                if min(dati) == max(dati):
+                    pareggiate += 1
+                elif dati[giocatore] == min(dati):
+                    perse += 1
+                elif dati[giocatore] == max(dati):
+                    vinte += 1
+            riga = fin.readline()
+            dati = riga.strip().split(",")
+        risultati[giocatore] = [nome, vinte, perse, pareggiate]
+        fin.close()
+    vittorie = []
+    for elem in risultati:
+        vittorie.append(elem[1])
+    vmax = max(vittorie)
+    return risultati, vmax
+```
+
+```python
+def sommaPaghe(nomeFile, nome):
+    f = open(nomeFile, 'r', encoding="UTF-8")
+    riga = f.readline()
+    nomi = riga.strip().split(',')
+    numero = len(nomi)
+    if nome not in nomi:
+        f.close()
+        return 0
+    pos = nomi.index(nome)
+    totale = 0
+    for riga in f:
+        stipendio = riga.strip().split(',')
+        if len(stipendio) == numero:
+            totale = totale + int(stipendio[pos])
+    f.close()
+    return totale
+```
+
+```python
+def semprePiuAlto(nomeFile):
+    fin = open(nomeFile, "r", encoding="UTF-8")
+    semprealto = ""
+    nomi = fin.readline().strip()
+    if len(nomi) == 0:
+        fin.close()
+        return "file vuoto"
+    nomi = nomi.split(",")
+    riga = fin.readline().strip().split(",")
+    while len(riga) == len(nomi):
+        for i in range(len(riga)):
+            riga[i] = float(riga[i])
+        for i in range(len(riga)):
+            if riga[i] == max(riga):
+                if semprealto == "":
+                    semprealto = nomi[i]
+                elif semprealto != nomi[i]:
+                    fin.close()
+                    return "non c'è uno sempre più alto"
+        riga = fin.readline().strip().split(",")
+    fin.close()
+    return semprealto
+```
+
+```python
+def stringaMaxFreq(nomeFile, l):
+    f = open(nomeFile, "r", encoding="UTF-8")
+    testo = f.read().lower()
+    f.close()
+    ordinata = sorted(l, key=str.lower)
+    ris = ordinata[0]
+    max_occ = testo.count(ordinata[0].lower())
+    for parola in ordinata[1:]:
+        occ = testo.count(parola.lower())
+        if occ > max_occ:
+            max_occ = occ
+            ris = parola
+    return ris
+```
+
+```python
+def copiaRigheFiltro(file_in, file_out, l):
+    fin = open(file_in, "r", encoding="UTF-8")
+    fout = open(file_out, "w", encoding="UTF-8")
+    for riga in fin:
+        trovate = 0
+        for s in l:
+            if s in riga:
+                trovate += 1
+        if trovate >= 2:
+            fout.write(riga)
+    fin.close()
+    fout.close()
+```
+
+```python
+def creaListaRighe(nomeFile, c, n):
+    fin = open(nomeFile, "r", encoding="UTF-8")
+    ris = []
+    num_riga = 0
+    for riga in fin:
+        num_riga += 1
+        if riga.count(c) >= n:
+            ris.append(num_riga)
+    fin.close()
+    return ris
+```
+
+```python
+def creaListaParole(nomeFile, c):
+    fin = open(nomeFile, "r", encoding="UTF-8")
+    testo = fin.read()
+    fin.close()
+    ris = set()
+    for parola in testo.split():
+        if parola[0] == c and parola[-1] == c:
+            ris.add(parola)
+    return sorted(ris)
+```
+
+---
+
+## Lezione 13
+
+```python
+d = {}
+d['a'] = 3
+d['b'] = 5
+d['a'] = 7
+d[1] = [1, 2, 4]
+```
+
+```python
+d = {'a': 777, 'b': 'casa', 'z': 99}
+print(d['a'])
+print(d['b'])
+print(d['z'])
+```
+
+```python
+d1 == d2
+d1 != d2
+d[key]
+len(d)
+key in d
+key not in d
+max(d)
+min(d)
+sum(d)
+```
+
+```python
+for key in d:
+    print(key, d[key])
+```
+
+```python
+d.clear()
+d.copy()
+d.get(key)
+d.get(key, default)
+d.pop(key)
+d.keys()
+d.values()
+list(d.keys())
+list(d.values())
+```
+
+```python
+d = {}
+d[1] = 'palla'
+d[2] = 'pelle'
+d2 = d.copy()
+d.clear()
+
+d2 = {1: 'palla', 2: 'pelle'}
+print(d2.keys())
+print(list(d2.keys()))
+print(d2.values())
+print(list(d2.values()))
+print(d2.pop(1))
+print(d2.get(1))
+print(d2.get(2))
+o = d2.keys()
+v = d2.values()
+d2[3] = "nuovo elemento"
+print(list(o))
+print(list(v))
+```
+
+```python
+def fCaratteri(file_in):
+    l = [0 for i in range(ord('z') - ord('a') + 1)]
+    fin = open(file_in, "r", encoding="UTF-8")
+    c = fin.read(1).lower()
+    while c != "":
+        if 'a' <= c <= 'z':
+            l[ord(c) - ord('a')] += 1
+        c = fin.read(1).lower()
+    fin.close()
+    return l
+```
+
+```python
+def aggiornaConto(l, c):
+    for coppia in l:
+        if coppia[0] == c:
+            coppia[1] += 1
+            return
+    l.append([c, 1])
+
+def fCaratteri2(file_in):
+    l = []
+    fin = open(file_in, "r", encoding="UTF-8")
+    c = fin.read(1)
+    while c != "":
+        aggiornaConto(l, c)
+        c = fin.read(1)
+    fin.close()
+    return l
+```
+
+```python
+def fCaratteriDiz(file_in):
+    fin = open(file_in, "r", encoding="UTF-8")
+    d = {}
+    c = fin.read(1)
+    while c != "":
+        d[c] = d.get(c, 0) + 1
+        c = fin.read(1)
+    fin.close()
+    return d
+```
+
+```python
+def fCaratteriDiz2(file_in):
+    fin = open(file_in, "r", encoding="UTF-8")
+    f = {}
+    for i in range(26):
+        f[chr(ord('a') + i)] = 0
+    c = fin.read(1).lower()
+    while c != "":
+        if 'a' <= c <= 'z':
+            f[c] += 1
+        c = fin.read(1).lower()
+    fin.close()
+    return f
+```
+
+```python
+l = list(frequenze.keys())
+l.sort()
+for k in l:
+    print(k, frequenze[k])
+
+valori = list(frequenze.values())
+valori.sort(reverse=True)
+for v in valori[:10]:
+    print(v)
+```
+
+```python
+def fParoleDiz(file_in):
+    fin = open(file_in, "r", encoding="UTF-8")
+    d = {}
+    s = fin.read()
+    fin.close()
+    for c in s:
+        if not c.isalpha():
+            s = s.replace(c, " ")
+    parole = s.split()
+    for p in parole:
+        d[p] = d.get(p, 0) + 1
+    return d
+```
+
+```python
+vd = list(set(fp.values()))
+vd.sort(reverse=True)
+for elem in vd[:10]:
+    print(elem, end=" ")
+    for k in fp:
+        if fp[k] == elem:
+            print(k, end=" ")
+    print()
+```
+
+```python
+def invertiDizionario(d):
+    valori = set(d.values())
+    di = {}
+    for elem in valori:
+        di[elem] = []
+    for k in d:
+        di[d[k]].append(k)
+    return di
+```
+
+```python
+def listaEsamiStudente(file, nome):
+    fin = open(file, "r", encoding="UTF-8")
+    l = []
+    campi = fin.readline()
+    if len(campi) == 0:
+        fin.close()
+        return l
+    campi = campi.strip().split(",")
+    riga = fin.readline()
+    while len(riga) > 0:
+        riga = riga.strip().split(',')
+        if len(riga) == len(campi):
+            if riga[0] == nome:
+                l.append([riga[1].strip(), riga[2].strip()])
+        riga = fin.readline()
+    fin.close()
+    return l
+```
+
+```python
+def listaEsamiDiz(file):
+    fin = open(file, "r", encoding="UTF-8")
+    d = {}
+    campi = fin.readline()
+    if len(campi) == 0:
+        fin.close()
+        return d
+    campi = campi.strip().split(",")
+    riga = fin.readline()
+    while len(riga) > 0:
+        riga = riga.strip().split(',')
+        if len(riga) == len(campi):
+            if riga[0] in d:
+                d[riga[0]].append([riga[1].strip(), riga[2].strip()])
+            else:
+                d[riga[0]] = [[riga[1].strip(), riga[2].strip()]]
+        riga = fin.readline()
+    fin.close()
+    return d
+```
+
+```python
+def listaEsamiDizDiz(file):
+    fin = open(file, "r", encoding="UTF-8")
+    d = {}
+    campi = fin.readline()
+    if len(campi) == 0:
+        fin.close()
+        return d
+    campi = campi.strip().split(",")
+    riga = fin.readline()
+    while len(riga) > 0:
+        riga = riga.strip().split(',')
+        if len(riga) == len(campi):
+            record = {'Esame': riga[1].strip(), 'Voto': riga[2].strip()}
+            if riga[0] in d:
+                d[riga[0]].append(record)
+            else:
+                d[riga[0]] = [record]
+        riga = fin.readline()
+    fin.close()
+    return d
+```
+
+```python
+def sommaImporti(file):
+    fin = open(file, "r", encoding="UTF-8")
+    d = {}
+    for riga in fin:
+        riga = riga.strip()
+        if len(riga) > 0:
+            campi = riga.split(",")
+            nome = campi[0].strip()
+            importo = int(campi[1].strip())
+            d[nome] = d.get(nome, 0) + importo
+    fin.close()
+    return d
+```
+
+```python
+def creaDizionarioAltezze(file):
+    fin = open(file, "r", encoding="UTF-8")
+    d = {}
+    prima = fin.readline().strip()
+    if len(prima) == 0:
+        fin.close()
+        return d
+    nomi = [n.strip() for n in prima.split(",")]
+    for nome in nomi:
+        d[nome] = []
+    for riga in fin:
+        riga = riga.strip()
+        if len(riga) > 0:
+            valori = riga.split(",")
+            if len(valori) == len(nomi):
+                for i in range(len(nomi)):
+                    d[nomi[i]].append(valori[i].strip())
+    fin.close()
+    return d
+```
+
+```python
+def voti(file):
+    fin = open(file, "r", encoding="UTF-8")
+    intestazione = fin.readline()
+    if len(intestazione.strip()) == 0:
+        fin.close()
+        return []
+    studenti = {}
+    for riga in fin:
+        riga = riga.strip()
+        if len(riga) > 0:
+            campi = riga.split(",")
+            studente = campi[0].strip()
+            voto = int(campi[2].strip())
+            if studente in studenti:
+                studenti[studente].append(voto)
+            else:
+                studenti[studente] = [voto]
+    fin.close()
+    ris = []
+    for studente in studenti:
+        if min(studenti[studente]) >= 27:
+            ris.append(studente)
+    ris.sort()
+    return ris
+```
+
+```python
+def infoContatto(file, nome, campo):
+    fin = open(file, "r", encoding="UTF-8")
+    intestazione = fin.readline().strip().split(",")
+    rubrica = []
+    for riga in fin:
+        riga = riga.strip()
+        if len(riga) > 0:
+            valori = riga.split(",")
+            contatto = {}
+            for i in range(min(len(intestazione), len(valori))):
+                contatto[intestazione[i]] = valori[i]
+            rubrica.append(contatto)
+    fin.close()
+    ris = []
+    for contatto in rubrica:
+        nome_completo = contatto.get(intestazione[0], "")
+        if nome in nome_completo:
+            ris.append([nome_completo, contatto.get(campo, "")])
     return ris
 ```

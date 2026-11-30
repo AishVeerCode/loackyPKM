@@ -221,6 +221,21 @@
       "hash": "bde98395fd6e93ab755925e623ef432bd0c9cd123be7cf06ac3de5720df3086c",
       "processed_at": "2026-11-09T19:46:51.357288",
       "size": 2683779
+    },
+    "Lezione 11 - Tuple_Insiemi.ipynb": {
+      "hash": "a870c8c5e12d3fa6d69799a70f5cc83104c04e7c8eec20ec97c79ee749db73d1",
+      "processed_at": "2026-11-30T14:47:26.646465",
+      "size": 24305
+    },
+    "Lezione 12 - File.ipynb": {
+      "hash": "e30df05661fe52291af2b938ed4ea2c83f91405ea395010e7746103d45b04bfc",
+      "processed_at": "2026-11-30T14:47:26.646824",
+      "size": 51039
+    },
+    "Lezione 13 - Dizionari.ipynb": {
+      "hash": "fbafd391e9613a78477016136c51e2c02bbd4f9f958ddda663d041983d5ddadf",
+      "processed_at": "2026-11-30T14:52:02.027016",
+      "size": 37454
     }
   }
 }
