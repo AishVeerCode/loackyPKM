@@ -130,7 +130,7 @@ con la convenzione $0^0 = 1$.
 
 ## 3. Massimi, minimi, maggioranti, minoranti, insiemi limitati superiormente e inferiormente in $\mathbb{R}$. Estremo superiore e inferiore in $\mathbb{R}$ con le due proprietà caratteristiche
 
-**Riferimento:** Lezione 5, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 36–39) e Lezione 8, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 68–69).
+**Riferimento:** Lezione 5, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 36–39) e Lezione 8, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 68–69). ^def-3
 
 ### Definizione / Enunciato formale
 
@@ -186,7 +186,7 @@ $$
 
 ## 4. Forme equivalenti dell'assioma di completezza di $\mathbb{R}$ e proprietà di Archimede
 
-**Riferimento:** Lezione 5, Teorema 3.2 (`FdM Lessons 2025.pdf`, pp. 39–40) e Lezione 8, Sezioni 2–3 (`FdM Lessons 2025.pdf`, pp. 69–74).
+**Riferimento:** Lezione 5, Teorema 3.2 (`FdM Lessons 2025.pdf`, pp. 39–40) e Lezione 8, Sezioni 2–3 (`FdM Lessons 2025.pdf`, pp. 69–74). ^def-4
 
 ### Definizione / Enunciato formale
 
@@ -218,7 +218,7 @@ $$
 
 ## 5. Insiemi separati e elementi separatori in $\mathbb{R}$. Insiemi contigui e caratterizzazione della contiguità in $\mathbb{R}$
 
-**Riferimento:** Lezione 5, Sezione 3, Proposizione 3.5 e Definizione 3.7 (`FdM Lessons 2025.pdf`, pp. 39–41) e Lezione 8, Sezione 2, Proposizione 2.2 (`FdM Lessons 2025.pdf`, pp. 69–70).
+**Riferimento:** Lezione 5, Sezione 3, Proposizione 3.5 e Definizione 3.7 (`FdM Lessons 2025.pdf`, pp. 39–41) e Lezione 8, Sezione 2, Proposizione 2.2 (`FdM Lessons 2025.pdf`, pp. 69–70). ^def-5
 
 ### Definizione / Enunciato formale
 
@@ -546,9 +546,9 @@ $$
 
 | Funzione inversa | Definizione | Dominio | Codominio (immagine) | Monotonia / Simmetria |
 |---|---|---|---|---|
-| **Arcoseno** ($\operatorname{arcsen}$) | $(\operatorname{sen}|_{[-\pi/2, \pi/2]})^{-1}$ | $[-1, 1]$ | $[-\frac{\pi}{2}, \frac{\pi}{2}]$ | Strett. crescente, dispari |
-| **Arcocoseno** ($\arccos$) | $(\cos|_{[0, \pi]})^{-1}$ | $[-1, 1]$ | $[0, \pi]$ | Strett. decrescente |
-| **Arcotangente** ($\operatorname{arctg}$) | $(\tan|_{]-\pi/2, \pi/2[})^{-1}$ | $\mathbb{R}$ | $]-\frac{\pi}{2}, \frac{\pi}{2}[$ | Strett. crescente, dispari |
+| **Arcoseno** ($\operatorname{arcsen}$) | $(\operatorname{sen}\vert_{[-\pi/2, \pi/2]})^{-1}$ | $[-1, 1]$ | $[-\frac{\pi}{2}, \frac{\pi}{2}]$ | Strett. crescente, dispari |
+| **Arcocoseno** ($\arccos$) | $(\cos\vert_{[0, \pi]})^{-1}$ | $[-1, 1]$ | $[0, \pi]$ | Strett. decrescente |
+| **Arcotangente** ($\operatorname{arctg}$) | $(\tan\vert_{]-\pi/2, \pi/2[})^{-1}$ | $\mathbb{R}$ | $]-\frac{\pi}{2}, \frac{\pi}{2}[$ | Strett. crescente, dispari |
 
 ### Proprietà e osservazioni essenziali
 - **Attenzione al dominio di $x^\alpha$ per $\alpha \notin \mathbb{Z}$:** nelle convenzioni del corso, $x^\alpha$ con $\alpha \in \mathbb{R} \setminus \mathbb{Z}$ è definita solo per $x \ge 0$ (se $\alpha > 0$) o $x > 0$ (se $\alpha < 0$), mentre la radice $n$-esima $\sqrt[n]{x}$ con $n$ dispari è definita su tutto $\mathbb{R}$.
@@ -609,7 +609,7 @@ $$
 
 ## 12. Definizione di limite: generale (con intorni) e particolare per i vari casi che $x_0$ e $\ell$ siano finiti o $\pm\infty$. Limite di una restrizione di una funzione e criterio per provare che un limite non esiste. Limite destro e limite sinistro
 
-**Riferimento:** Lezione 13, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 125–129) e Lezione 14, Sezioni 1–3 (`FdM Lessons 2025.pdf`, pp. 130–138).
+**Riferimento:** Lezione 13, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 125–129) e Lezione 14, Sezioni 1–3 (`FdM Lessons 2025.pdf`, pp. 130–138). ^def-12
 
 ### Definizione / Enunciato formale
 
@@ -624,11 +624,11 @@ $$
 
 | Caso | Scrittura | Formulazione equivalente ($\varepsilon$-$\delta$ / $\alpha$-$\beta$) |
 |---|---|---|
-| $x_0 \in \mathbb{R},\ \ell \in \mathbb{R}$ | $\lim_{x \to x_0} f(x) = \ell$ | $\forall \varepsilon > 0\ \exists \delta > 0 \text{ t.c. } \forall x \in A : 0 < |x - x_0| < \delta \Rightarrow |f(x) - \ell| < \varepsilon$ |
-| $x_0 \in \mathbb{R},\ \ell = +\infty$ | $\lim_{x \to x_0} f(x) = +\infty$ | $\forall \beta > 0\ \exists \delta > 0 \text{ t.c. } \forall x \in A : 0 < |x - x_0| < \delta \Rightarrow f(x) > \beta$ |
-| $x_0 \in \mathbb{R},\ \ell = -\infty$ | $\lim_{x \to x_0} f(x) = -\infty$ | $\forall \beta > 0\ \exists \delta > 0 \text{ t.c. } \forall x \in A : 0 < |x - x_0| < \delta \Rightarrow f(x) < -\beta$ |
-| $x_0 = +\infty,\ \ell \in \mathbb{R}$ | $\lim_{x \to +\infty} f(x) = \ell$ | $\forall \varepsilon > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x > \alpha \Rightarrow |f(x) - \ell| < \varepsilon$ |
-| $x_0 = -\infty,\ \ell \in \mathbb{R}$ | $\lim_{x \to -\infty} f(x) = \ell$ | $\forall \varepsilon > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x < -\alpha \Rightarrow |f(x) - \ell| < \varepsilon$ |
+| $x_0 \in \mathbb{R},\ \ell \in \mathbb{R}$ | $\lim_{x \to x_0} f(x) = \ell$ | $\forall \varepsilon > 0\ \exists \delta > 0 \text{ t.c. } \forall x \in A : 0 < \lvert x - x_0 \rvert < \delta \Rightarrow \lvert f(x) - \ell \rvert < \varepsilon$ |
+| $x_0 \in \mathbb{R},\ \ell = +\infty$ | $\lim_{x \to x_0} f(x) = +\infty$ | $\forall \beta > 0\ \exists \delta > 0 \text{ t.c. } \forall x \in A : 0 < \lvert x - x_0 \rvert < \delta \Rightarrow f(x) > \beta$ |
+| $x_0 \in \mathbb{R},\ \ell = -\infty$ | $\lim_{x \to x_0} f(x) = -\infty$ | $\forall \beta > 0\ \exists \delta > 0 \text{ t.c. } \forall x \in A : 0 < \lvert x - x_0 \rvert < \delta \Rightarrow f(x) < -\beta$ |
+| $x_0 = +\infty,\ \ell \in \mathbb{R}$ | $\lim_{x \to +\infty} f(x) = \ell$ | $\forall \varepsilon > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x > \alpha \Rightarrow \lvert f(x) - \ell \rvert < \varepsilon$ |
+| $x_0 = -\infty,\ \ell \in \mathbb{R}$ | $\lim_{x \to -\infty} f(x) = \ell$ | $\forall \varepsilon > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x < -\alpha \Rightarrow \lvert f(x) - \ell \rvert < \varepsilon$ |
 | $x_0 = +\infty,\ \ell = +\infty$ | $\lim_{x \to +\infty} f(x) = +\infty$ | $\forall \beta > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x > \alpha \Rightarrow f(x) > \beta$ |
 | $x_0 = -\infty,\ \ell = +\infty$ | $\lim_{x \to -\infty} f(x) = +\infty$ | $\forall \beta > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x < -\alpha \Rightarrow f(x) > \beta$ |
 | $x_0 = +\infty,\ \ell = -\infty$ | $\lim_{x \to +\infty} f(x) = -\infty$ | $\forall \beta > 0\ \exists \alpha > 0 \text{ t.c. } \forall x \in A : x > \alpha \Rightarrow f(x) < -\beta$ |
@@ -672,7 +672,7 @@ $$
 
 ## 13. Limite di una successione reale: $\ell \in \mathbb{R}$ e $\ell = \pm\infty$. Sottosuccessioni e limiti di sottosuccessioni
 
-**Riferimento:** Lezione 15, Sezioni 1–3 (`FdM Lessons 2025.pdf`, pp. 139–148).
+**Riferimento:** Lezione 15, Sezioni 1–3 (`FdM Lessons 2025.pdf`, pp. 139–148). ^def-13
 
 ### Definizione / Enunciato formale
 
@@ -722,7 +722,7 @@ $$
 
 ## 14. Operazioni con i limiti in $\mathbb{R}$ e in $\overline{\mathbb{R}}$ e forme indeterminate
 
-**Riferimento:** Lezione 16, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 150–155) e Lezione 17, Sezione 1 (`FdM Lessons 2025.pdf`, pp. 163–167).
+**Riferimento:** Lezione 16, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 150–155) e Lezione 17, Sezione 1 (`FdM Lessons 2025.pdf`, pp. 163–167). ^def-14
 
 ### Definizione / Enunciato formale
 
@@ -784,7 +784,7 @@ $$
 2. se $(a_n)_{n \in \mathbb{N}}$ è **decrescente**, allora $\displaystyle \lim_{n \to +\infty} a_n = \inf_{n \in \mathbb{N}} a_n \in [-\infty, +\infty[$ (converge se e solo se è limitata inferiormente, altrimenti diverge a $-\infty$).
 
 **Numero di Nepero (Proposizione 1.3, Definizione 1.4 e Proposizione 2.1, Lez. 18).**
-- La successione $\left(1 + \frac{1}{n}\right)^n_{n \in \mathbb{N}^*}$ è **strettamente crescente** e **limitata**; inoltre:
+- La successione $\left(\left(1 + \frac{1}{n}\right)^n\right)_{n \in \mathbb{N}^*}$ è **strettamente crescente** e **limitata**; inoltre:
 $$
 \forall n \in \mathbb{N}^* : 2 \le \left(1 + \frac{1}{n}\right)^n \le \sum_{k=0}^{n} \frac{1}{k!} < 3.
 $$
@@ -883,9 +883,7 @@ $$
 > Argomento molto gettonato nella `Domanda 1.4`:
 > - **Appello 06.04.2023 (`Domanda 1.4`):** chiede definizione di $f = o(g)$ per $x \to x_0$ (in `Risposte Appelli` il docente accetta $\lim_{x \to x_0} \frac{f(x)}{g(x)} = 0$ se $g \neq 0$ in un intorno, ma scrivere anche la definizione generale con $\sigma(x)$ garantisce il massimo rigore), più un esempio di $f = o(\operatorname{sen}(x^2))$ per $x \to 0$ (es. $f(x) = x^3$, poiché $\operatorname{sen}(x^2) \sim x^2$ e $x^3/x^2 \to 0$) e di $g$ tale che $\operatorname{sen}(x^2) = o(g)$ per $x \to 0$ (es. $g(x) = x$).
 > - **Appello 19.02.2024 A e B (`Domanda 1.4`):** chiede la definizione di infinitesimo di ordine superiore per successioni ($a_n = o(b_n)$, cioè $\lim_{n \to +\infty} a_n / b_n = 0$), l'**ordinamento completo** dal più lento al più veloce di:
-> $$
-> \frac{1}{\log(n^{100})},\ \frac{1}{n^{1/100}},\ \frac{1}{n^e},\ \frac{1}{e^n},\ \frac{1}{n!},\ \frac{1}{n^n},\ \frac{1}{(2n)!}
-> $$
+> $$\frac{1}{\log(n^{100})},\ \frac{1}{n^{1/100}},\ \frac{1}{n^e},\ \frac{1}{e^n},\ \frac{1}{n!},\ \frac{1}{n^n},\ \frac{1}{(2n)!}$$
 >   *(attenzione alla trappola classica: $n^n$ viene **prima** di $(2n)!$ nella scala degli infiniti, quindi $\frac{1}{n^n}$ è infinitesimo di ordine **inferiore** a $\frac{1}{(2n)!}$!)*, e quali danno serie convergente (tutte a partire da $1/n^e$, poiché $e > 1$, mentre $1/\log(n^{100})$ e $1/n^{1/100}$ divergono).
 
 ---
@@ -1150,7 +1148,7 @@ In termini dell'iterata $n$-esima $f^{(n)} = \underbrace{f \circ f \circ \dots \
 
 ## 23. Convergenza, divergenza e regolarità di serie numeriche. Condizione necessaria per la convergenza di una serie e controesempi. Serie resto di ordine $m$, stabilità del carattere di una serie, proprietà associativa delle serie regolari
 
-**Riferimento:** Lezione 24, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 242–248) e Lezione 25, Sezione 1 (`FdM Lessons 2025.pdf`, pp. 249–250).
+**Riferimento:** Lezione 24, Sezione 2 (`FdM Lessons 2025.pdf`, pp. 242–248) e Lezione 25, Sezione 1 (`FdM Lessons 2025.pdf`, pp. 249–250). ^def-23
 
 ### Definizione / Enunciato formale
 
@@ -1693,7 +1691,6 @@ $$
 
 > [!tip] Focus Appelli
 > Il metodo degli sviluppi di MacLaurin + principio di sostituzione è testato in **praticamente ogni appello** (`Esercizio 2.1`, 10–12 punti, es. Appelli 06.04.2023, 12.06.2023, 22.01.2024 A/B, 13.09.2024, 13.02.2025, 03.06.2025, 17.07.2025, 19.01.2026). Nei limiti con parametro $\alpha > 0$ del tipo $\lim_{x \to 0^+} \frac{\cos x - e^{-x^2/2}}{x^\alpha}$ (22.01.2024 B), sviluppare il numeratore fino al primo termine non nullo ($-\frac{1}{12}x^4 + o(x^4)$): il limite esiste **finito** per $\alpha \le 4$ (vale $0$ se $\alpha < 4$, vale $-1/12$ se $\alpha = 4$, diverge a $-\infty$ se $\alpha > 4$!).
-
 
 ---
 

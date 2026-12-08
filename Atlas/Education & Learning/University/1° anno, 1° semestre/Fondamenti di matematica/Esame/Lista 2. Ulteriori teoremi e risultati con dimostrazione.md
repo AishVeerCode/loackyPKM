@@ -24,9 +24,7 @@ tags:
 >
 > - **Ipotesi:** Sia $x \in \mathbb{R}$ tale che $x \ge -1$ (con la convenzione $0^0 = 1$).
 > - **Tesi:**
-> $$
-> \forall n \in \mathbb{N} : (1 + x)^n \ge 1 + nx.
-> $$
+> $$\forall n \in \mathbb{N} : (1 + x)^n \ge 1 + nx.$$
 
 ### Dimostrazione
 
@@ -77,14 +75,14 @@ Per il Principio di induzione, $P(n)$ è vera per ogni $n \in \mathbb{N}$. $\bla
 > [!abstract] Enunciato
 > **Riferimento:** Lezione 8, Proposizione 2.2 (`FdM Lessons 2025.pdf`, p. 70; richiamata in Lez. 40, Proposizione 1.1, p. 412).
 >
-> - **Ipotesi:** Siano $A, B \subset \mathbb{R}$ due insiemi non vuoti e **[[Definizioni, concetti e risultati (senza dimostrazione)#5. Insiemi separati e elementi separatori in $\mathbb{R}$. Insiemi contigui e caratterizzazione della contiguità in $\mathbb{R}$|separati]]**, ossia tali che $A \le B$ ($\forall a \in A,\ \forall b \in B : a \le b$).
+> - **Ipotesi:** Siano $A, B \subset \mathbb{R}$ due insiemi non vuoti e **[[Definizioni, concetti e risultati (senza dimostrazione)#^def-5|separati]]**, ossia tali che $A \le B$ ($\forall a \in A,\ \forall b \in B : a \le b$).
 > - **Tesi:** Le seguenti affermazioni sono equivalenti:
 >   - *(i)* Gli insiemi $A$ e $B$ sono **contigui** (ossia ammettono un unico elemento separatore, equivalente a $\sup A = \inf B$);
 >   - *(ii)* $\forall \varepsilon > 0,\ \exists a \in A,\ \exists b \in B$ tali che $b - a < \varepsilon$.
 
 ### Dimostrazione
 
-Osserviamo preliminarmente che, essendo $A$ e $B$ non vuoti e separati ($A \le B$), $A$ è limitato superiormente (ogni $b \in B$ è maggiorante di $A$) e $B$ è limitato inferiormente (ogni $a \in A$ è minorante di $B$). Per l'[[Definizioni, concetti e risultati (senza dimostrazione)#4. Forme equivalenti dell'assioma di completezza di $\mathbb{R}$ e proprietà di Archimede|assioma di completezza di $\mathbb{R}$]], esistono finiti $\sup A \in \mathbb{R}$ e $\inf B \in \mathbb{R}$, e vale sempre:
+Osserviamo preliminarmente che, essendo $A$ e $B$ non vuoti e separati ($A \le B$), $A$ è limitato superiormente (ogni $b \in B$ è maggiorante di $A$) e $B$ è limitato inferiormente (ogni $a \in A$ è minorante di $B$). Per l'[[Definizioni, concetti e risultati (senza dimostrazione)#^def-4|assioma di completezza di ℝ]], esistono finiti $\sup A \in \mathbb{R}$ e $\inf B \in \mathbb{R}$, e vale sempre:
 $$
 \forall a \in A,\ \forall b \in B : a \le \sup A \le \inf B \le b.
 $$
@@ -92,7 +90,7 @@ Inoltre, richiamiamo il lemma preliminare (Osservazione 2.1, Lez. 8): se $x \in 
 
 #### Implicazione $(i) \implies (ii)$
 Supponiamo che $A$ e $B$ siano contigui, ossia che esista $\lambda \in \mathbb{R}$ tale che $\lambda = \sup A = \inf B$. Fissiamo un arbitrario $\varepsilon > 0$.
-- Poiché $\lambda = \sup A$ e $\lambda - \frac{\varepsilon}{2} < \lambda$, per la [[Definizioni, concetti e risultati (senza dimostrazione)#3. Massimi, minimi, maggioranti, minoranti, insiemi limitati superiormente e inferiormente in $\mathbb{R}$. Estremo superiore e inferiore in $\mathbb{R}$ con le due proprietà caratteristiche|seconda proprietà caratteristica dell'estremo superiore]] esiste $a \in A$ tale che:
+- Poiché $\lambda = \sup A$ e $\lambda - \frac{\varepsilon}{2} < \lambda$, per la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-3|seconda proprietà caratteristica dell'estremo superiore]] esiste $a \in A$ tale che:
 $$
 a > \lambda - \frac{\varepsilon}{2} \iff -a < \frac{\varepsilon}{2} - \lambda.
 $$
@@ -140,7 +138,7 @@ V_1 \cap V_2 = \emptyset.
 $$
    *(Esplicitamente: se $\ell_1, \ell_2 \in \mathbb{R}$, basta prendere $r = \frac{|\ell_1 - \ell_2|}{2} > 0$, $V_1 = ]\ell_1 - r, \ell_1 + r[$ e $V_2 = ]\ell_2 - r, \ell_2 + r[$; se uno dei due è $\pm\infty$, ad esempio $\ell_1 \in \mathbb{R}$ e $\ell_2 = +\infty$, basta $V_1 = ]\ell_1 - 1, \ell_1 + 1[$ e $V_2 = ]\ell_1 + 1, +\infty]$; se $\ell_1 = -\infty$ e $\ell_2 = +\infty$, basta $V_1 = [-\infty, 0[$ e $V_2 = ]0, +\infty]$.)*
 
-2. **Applicazione della definizione generale di limite:** per la [[Definizioni, concetti e risultati (senza dimostrazione)#12. Definizione di limite: generale (con intorni) e particolare per i vari casi che $x_0$ e $\ell$ siano finiti o $\pm\infty$. Limite di una restrizione di una funzione e criterio per provare che un limite non esiste. Limite destro e limite sinistro|definizione generale di limite]]:
+2. **Applicazione della definizione generale di limite:** per la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-12|definizione generale di limite]]:
    - da $\lim_{x \to x_0} f(x) = \ell_1$ segue che in corrispondenza di $V_1$ esiste un intorno $U_1$ di $x_0$ tale che:
 $$
 \forall x \in U_1 \cap A_{x_0} : f(x) \in V_1;
@@ -170,9 +168,7 @@ $$
 >
 > - **Ipotesi:** Si considerino le funzioni trigonometriche $\operatorname{sen} x$ e $\cos x$ (con $x$ misurato in radianti).
 > - **Tesi:**
-> $$
-> \lim_{x \to 0} \operatorname{sen} x = 0, \qquad \lim_{x \to 0} \cos x = 1, \qquad \lim_{x \to 0} \frac{\operatorname{sen} x}{x} = 1.
-> $$
+> $$\lim_{x \to 0} \operatorname{sen} x = 0, \qquad \lim_{x \to 0} \cos x = 1, \qquad \lim_{x \to 0} \frac{\operatorname{sen} x}{x} = 1.$$
 
 ### Dimostrazione
 
@@ -183,7 +179,7 @@ $$
 $$
 Moltiplicando per $2$ si ottiene la disuguaglianza fondamentale:
 $$
-\forall x \in \left]0, \frac{\pi}{2}\right[ : \operatorname{sen} x < x < \operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}. \tag{$\star$}
+\forall x \in \left]0, \frac{\pi}{2}\right[ : \operatorname{sen} x < x < \operatorname{tg} x = \frac{\operatorname{sen} x}{\cos x}. \tag{⋆}
 $$
 
 #### Passo 2 — Dimostrazione di $\lim_{x \to 0} \operatorname{sen} x = 0$
@@ -248,15 +244,11 @@ $$
 > - **Ipotesi:** Siano $A \subset \mathbb{R}$, $f : A \to \mathbb{R}$ una funzione **[[Definizioni, concetti e risultati (senza dimostrazione)#8. Funzioni monotone e strettamente monotone (crescenti e decrescenti). Composizione di funzioni monotone e inverse di funzioni monotone|crescente]]** (risp. **decrescente**), e $x_0 \in \overline{\mathbb{R}}$.
 > - **Tesi:**
 >   - *(i)* Se $x_0$ è punto di accumulazione **a sinistra** per $A$ (in particolare $x_0 > -\infty$), allora il limite sinistro esiste sempre in $\overline{\mathbb{R}}$ e vale:
-> $$
-> \lim_{x \to x_0^-} f(x) = \sup_{\substack{x \in A \\ x < x_0}} f(x) \qquad \left(\text{risp. } \inf_{\substack{x \in A \\ x < x_0}} f(x)\right).
-> $$
->     In particolare, se $x_0 = +\infty$ (cioè $A$ è illimitato superiormente), allora $\displaystyle \lim_{x \to +\infty} f(x) = \sup_A f$ (risp. $\inf_A f$).
+> $$\lim_{x \to x_0^-} f(x) = \sup_{\substack{x \in A \\ x < x_0}} f(x) \qquad \left(\text{risp. } \inf_{\substack{x \in A \\ x < x_0}} f(x)\right).$$
+>   In particolare, se $x_0 = +\infty$ (cioè $A$ è illimitato superiormente), allora $\displaystyle \lim_{x \to +\infty} f(x) = \sup_A f$ (risp. $\inf_A f$).
 >   - *(ii)* Se $x_0$ è punto di accumulazione **a destra** per $A$ (in particolare $x_0 < +\infty$), allora il limite destro esiste sempre in $\overline{\mathbb{R}}$ e vale:
-> $$
-> \lim_{x \to x_0^+} f(x) = \inf_{\substack{x \in A \\ x > x_0}} f(x) \qquad \left(\text{risp. } \sup_{\substack{x \in A \\ x > x_0}} f(x)\right).
-> $$
->     In particolare, se $x_0 = -\infty$ (cioè $A$ è illimitato inferiormente), allora $\displaystyle \lim_{x \to -\infty} f(x) = \inf_A f$ (risp. $\sup_A f$).
+> $$\lim_{x \to x_0^+} f(x) = \inf_{\substack{x \in A \\ x > x_0}} f(x) \qquad \left(\text{risp. } \sup_{\substack{x \in A \\ x > x_0}} f(x)\right).$$
+>   In particolare, se $x_0 = -\infty$ (cioè $A$ è illimitato inferiormente), allora $\displaystyle \lim_{x \to -\infty} f(x) = \inf_A f$ (risp. $\sup_A f$).
 
 ### Dimostrazione
 
@@ -315,9 +307,7 @@ Definito l'intorno $U$ di $x_0$ come $U := ]x_0 - \delta, x_0 + \delta[$ con $\d
 >
 > - **Ipotesi:** Siano $a, b \in \mathbb{R}$ con $a < b$ e sia $g : [a, b] \to [a, b]$ una funzione **continua** (a valori nell'intervallo $[a, b]$ stesso, ossia $\forall x \in [a, b] : a \le g(x) \le b$).
 > - **Tesi:** Esiste almeno un punto $x_0 \in [a, b]$ (detto **punto fisso** di $g$) tale che:
-> $$
-> g(x_0) = x_0.
-> $$
+> $$g(x_0) = x_0.$$
 
 ### Dimostrazione
 
@@ -345,7 +335,6 @@ In entrambi i casi esiste almeno un punto fisso $x_0 \in [a, b]$ di $g$. $\black
 > - **Necessità della compattezza/chiusura dell'intervallo:** su un intervallo aperto $]0, 1[$, la funzione continua $g : ]0, 1[ \to ]0, 1[$, $g(x) = x/2$ non ha punti fissi in $]0, 1[$! E su $\mathbb{R}$, $g(x) = x + 1$ non ha punti fissi.
 > - **Interpretazione geometrica:** il grafico di $g$ interseca almeno una volta la bisettrice $y = x$ nel quadrato $[a, b] \times [a, b]$.
 
-
 ---
 
 ## 7. Continuità delle funzioni Lipschitziane
@@ -354,9 +343,7 @@ In entrambi i casi esiste almeno un punto fisso $x_0 \in [a, b]$ di $g$. $\black
 > **Riferimento:** Lezione 19, Proposizione 2.10 (`FdM Lessons 2025.pdf`, p. 195).
 >
 > - **Ipotesi:** Siano $A \subset \mathbb{R}$ non vuoto e $f : A \to \mathbb{R}$ una funzione **[[Definizioni, concetti e risultati (senza dimostrazione)#17. Funzioni continue e operazioni con le funzioni continue. Funzioni Lipschitziane. Prolungamento di funzioni continue. Composizione di funzioni continue. Punti di discontinuità eliminabili, di prima e di seconda specie. Continuità delle funzioni monotone|Lipschitziana]]** su $A$, ossia esista una costante $L \ge 0$ (detta *costante di Lipschitz*) tale che:
-> $$
-> \forall x, y \in A : |f(x) - f(y)| \le L\,|x - y|.
-> $$
+> $$\forall x, y \in A : |f(x) - f(y)| \le L\,|x - y|.$$
 > - **Tesi:** La funzione $f$ è **continua** in ogni punto di $A$ (anzi è **uniformemente continua** su $A$, Proposizione 5.4, Lez. 41).
 
 ### Dimostrazione
@@ -440,18 +427,14 @@ Infine, se $f$ è continua su $A$ e $g$ è continua su $B$, allora per ogni $x_0
 > - **Tesi:** Le seguenti proposizioni sono equivalenti:
 >   - *(i)* $\displaystyle \lim_{x \to x_0} f(x) = \ell$;
 >   - *(ii)* Per ogni successione $(a_n)_{n \in \mathbb{N}}$ di elementi di $A_{x_0} = A \setminus \{x_0\}$ vale l'implicazione:
-> $$
-> \lim_{n \to +\infty} a_n = x_0 \implies \lim_{n \to +\infty} f(a_n) = \ell.
-> $$
+> $$\lim_{n \to +\infty} a_n = x_0 \implies \lim_{n \to +\infty} f(a_n) = \ell.$$
 >
 > **B) Caratterizzazione della continuità mediante successioni (Teorema 2.2, Lez. 21)**
 > - **Ipotesi:** Siano $A \subset \mathbb{R}$, $f : A \to \mathbb{R}$, e $x_0 \in A$.
 > - **Tesi:** Le seguenti proposizioni sono equivalenti:
 >   - *(i)* $f$ è **continua** in $x_0$;
 >   - *(ii)* Per ogni successione $(a_n)_{n \in \mathbb{N}}$ di elementi di $A$ (anche con $a_n = x_0$) vale l'implicazione:
-> $$
-> \lim_{n \to +\infty} a_n = x_0 \implies \lim_{n \to +\infty} f(a_n) = f(x_0).
-> $$
+> $$\lim_{n \to +\infty} a_n = x_0 \implies \lim_{n \to +\infty} f(a_n) = f(x_0).$$
 
 ### Dimostrazione
 
@@ -474,9 +457,9 @@ $$
 Poiché per ipotesi $a_n \in A_{x_0}$ per ogni $n \in \mathbb{N}$, per ogni $n > \nu$ si ha $a_n \in U \cap A_{x_0}$, e dunque $f(a_n) \in V$. Ciò dimostra che $\lim_{n \to +\infty} f(a_n) = \ell$.
 
 **Implicazione $(ii) \implies (i)$:**
-Procediamo **per assurdo**. Supponiamo che valga $(ii)$, ma che $\ell$ **non** sia il limite di $f(x)$ per $x \to x_0$. Negando la [[Definizioni, concetti e risultati (senza dimostrazione)#12. Definizione di limite: generale (con intorni) e particolare per i vari casi che $x_0$ e $\ell$ siano finiti o $\pm\infty$. Limite di una restrizione di una funzione e criterio per provare che un limite non esiste. Limite destro e limite sinistro|definizione generale di limite]], esiste un intorno $V$ di $\ell$ in $\overline{\mathbb{R}}$ tale che per **ogni** intorno $U$ di $x_0$ non vale $f(U \cap A_{x_0}) \subset V$, cioè:
+Procediamo **per assurdo**. Supponiamo che valga $(ii)$, ma che $\ell$ **non** sia il limite di $f(x)$ per $x \to x_0$. Negando la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-12|definizione generale di limite]], esiste un intorno $V$ di $\ell$ in $\overline{\mathbb{R}}$ tale che per **ogni** intorno $U$ di $x_0$ non vale $f(U \cap A_{x_0}) \subset V$, cioè:
 $$
-\forall U \text{ intorno di } x_0,\ \exists a \in U \cap A_{x_0} \text{ tale che } f(a) \notin V. \tag{$\star$}
+\forall U \text{ intorno di } x_0,\ \exists a \in U \cap A_{x_0} \text{ tale che } f(a) \notin V. \tag{⋆}
 $$
 Consideriamo la successione $(U_n)_{n \in \mathbb{N}}$ di intorni di $x_0$ così definita:
 $$
@@ -520,9 +503,9 @@ Supponiamo **per assurdo** che valga $(ii)$ ma che $f$ **non** sia continua in $
 >
 > - **Ipotesi:** Si considerino le due serie numeriche a termini positivi $\displaystyle \sum_{n=0}^{+\infty} \frac{1}{n!}$ e $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^2}$.
 > - **Tesi:** Entrambe le serie sono **convergenti**; in particolare valgono le stime:
-> $$
-> \sum_{n=0}^{+\infty} \frac{1}{n!} \le 3 \qquad \text{e} \qquad \sum_{n=1}^{+\infty} \frac{1}{n^2} \le 2.
-> $$
+> $$\sum_{n=0}^{+\infty} \frac{1}{n!} \le 3 \qquad \text{e} \qquad \sum_{n=1}^{+\infty} \frac{1}{n^2} \le 2.$$
+
+^l2-10
 
 ### Dimostrazione
 
@@ -543,7 +526,7 @@ Passando ai reciproci (tutti i termini sono strettamente positivi), si ottiene:
 $$
 \forall n \in \mathbb{N} : 0 \le \frac{1}{(n + 1)!} \le \frac{1}{2^n} = \left(\frac{1}{2}\right)^n.
 $$
-La serie maggiorante $\displaystyle \sum_{n=0}^{+\infty} \left(\frac{1}{2}\right)^n$ è una [[Lista 1. Teoremi e risultati con dimostrazione#10. Carattere e somma della serie geometrica $\sum_{n=0}^{+\infty} q^n$ al variare di $q$|serie geometrica]] di ragione $q = \frac{1}{2} \in ]-1, 1[$, dunque converge e ha somma $\frac{1}{1 - 1/2} = 2$. Applicando il criterio del confronto otteniamo che $\sum_{n=0}^{+\infty} \frac{1}{(n+1)!}$ converge e:
+La serie maggiorante $\displaystyle \sum_{n=0}^{+\infty} \left(\frac{1}{2}\right)^n$ è una [[Lista 1. Teoremi e risultati con dimostrazione#^l1-10|serie geometrica]] di ragione $q = \frac{1}{2} \in ]-1, 1[$, dunque converge e ha somma $\frac{1}{1 - 1/2} = 2$. Applicando il criterio del confronto otteniamo che $\sum_{n=0}^{+\infty} \frac{1}{(n+1)!}$ converge e:
 $$
 \sum_{n=0}^{+\infty} \frac{1}{n!} = 1 + \sum_{n=0}^{+\infty} \frac{1}{(n + 1)!} \le 1 + \sum_{n=0}^{+\infty} \left(\frac{1}{2}\right)^n = 1 + \frac{1}{1 - 1/2} = 1 + 2 = 3 < +\infty.
 $$
@@ -577,9 +560,7 @@ Pertanto la serie $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^2}$ è **conver
 >
 > **A) Criterio della radice (Teorema 3.8, Lez. 25)**
 > - **Ipotesi:** Sia $\displaystyle \sum_{n=0}^{+\infty} a_n$ una serie numerica **a termini positivi** ($a_n \ge 0$ per ogni $n \in \mathbb{N}$) e supponiamo che esista il limite:
-> $$
-> \lim_{n \to +\infty} \sqrt[n]{a_n} = \ell \in [0, +\infty].
-> $$
+> $$\lim_{n \to +\infty} \sqrt[n]{a_n} = \ell \in [0, +\infty].$$
 > - **Tesi:**
 >   - *(i)* Se $\ell < 1$, allora la serie $\sum a_n$ è **convergente**.
 >   - *(ii)* Se $\ell > 1$, allora la serie $\sum a_n$ è **divergente** (positivamente).
@@ -587,9 +568,7 @@ Pertanto la serie $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^2}$ è **conver
 >
 > **B) Criterio del rapporto (Teorema 3.9, Lez. 25)**
 > - **Ipotesi:** Sia $\displaystyle \sum_{n=0}^{+\infty} a_n$ una serie numerica a termini **strettamente positivi** ($a_n > 0$ per ogni $n \in \mathbb{N}$, almeno definitivamente) e supponiamo che esista il limite:
-> $$
-> \lim_{n \to +\infty} \frac{a_{n+1}}{a_n} = \ell \in [0, +\infty].
-> $$
+> $$\lim_{n \to +\infty} \frac{a_{n+1}}{a_n} = \ell \in [0, +\infty].$$
 > - **Tesi:**
 >   - *(i)* Se $\ell < 1$, allora la serie $\sum a_n$ è **convergente**.
 >   - *(ii)* Se $\ell > 1$, allora la serie $\sum a_n$ è **divergente** (positivamente).
@@ -608,7 +587,7 @@ Elevando entrambi i membri (che sono $\ge 0$) alla potenza $n$-esima otteniamo:
 $$
 \forall n \in \mathbb{N},\ n > \nu : 0 \le a_n \le q^n.
 $$
-Poiché $0 < q < 1$, la [[Lista 1. Teoremi e risultati con dimostrazione#10. Carattere e somma della serie geometrica $\sum_{n=0}^{+\infty} q^n$ al variare di $q$|serie geometrica]] $\sum_{n=0}^{+\infty} q^n$ converge. Essendo $a_n$ definitivamente maggiorata da $q^n$, per il **criterio del confronto definitivo** (Teorema 3.1 e Osservazione 3.2, Lez. 25, e stabilità del carattere) la serie $\sum a_n$ è **convergente**.
+Poiché $0 < q < 1$, la [[Lista 1. Teoremi e risultati con dimostrazione#^l1-10|serie geometrica]] $\sum_{n=0}^{+\infty} q^n$ converge. Essendo $a_n$ definitivamente maggiorata da $q^n$, per il **criterio del confronto definitivo** (Teorema 3.1 e Osservazione 3.2, Lez. 25, e stabilità del carattere) la serie $\sum a_n$ è **convergente**.
 
 **(ii) Caso $\ell > 1$ (incluso $\ell = +\infty$):**
 Poiché $\lim_{n \to +\infty} \sqrt[n]{a_n} = \ell > 1$, per il Teorema della permanenza delle disuguaglianze esiste $\nu \in \mathbb{N}$ tale che:
@@ -622,7 +601,7 @@ $$
 Ne consegue che la successione $(a_n)$ **non può tendere a $0$** (perché definitivamente $a_n > 1$). Per la [[Lista 1. Teoremi e risultati con dimostrazione#11. Teorema sulla condizione necessaria per la convergenza di una serie e controesempio|condizione necessaria per la convergenza di una serie]] (Teorema 2.8, Lez. 24), la serie $\sum a_n$ non può convergere; essendo a termini positivi (dunque regolare per il [[Lista 1. Teoremi e risultati con dimostrazione#12. Teorema sulla regolarità di una serie a termini positivi|Teorema 12 di Lista 1]]), essa **diverge positivamente**.
 
 **(iii) Caso $\ell = 1$ (esempi di inconcludenza):**
-Consideriamo le due serie a termini positivi $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n}$ (serie armonica, **divergente** per Lista 1, Teorema 11) e $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^2}$ (**convergente** per il [[Lista 2. Ulteriori teoremi e risultati con dimostrazione#10. Convergenza delle serie $\sum_{n=0}^{+\infty} \frac{1}{n!}$ e $\sum_{n=1}^{+\infty} \frac{1}{n^2}$|Teorema 10]]). Calcolando il limite della radice $n$-esima (usando $\lim_{n \to +\infty} \frac{\log n}{n} = 0$):
+Consideriamo le due serie a termini positivi $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n}$ (serie armonica, **divergente** per Lista 1, Teorema 11) e $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^2}$ (**convergente** per il [[Lista 2. Ulteriori teoremi e risultati con dimostrazione#^l2-10|Teorema 10]]). Calcolando il limite della radice $n$-esima (usando $\lim_{n \to +\infty} \frac{\log n}{n} = 0$):
 $$
 \sqrt[n]{\frac{1}{n}} = e^{-\frac{\log n}{n}} \xrightarrow[n \to +\infty]{} e^0 = 1, \qquad \sqrt[n]{\frac{1}{n^2}} = e^{-2\frac{\log n}{n}} \xrightarrow[n \to +\infty]{} e^0 = 1.
 $$
@@ -667,7 +646,6 @@ Quindi per $\ell = 1$ il criterio del rapporto non consente alcuna conclusione s
 >   - *(c) (opzionale — 2 punti)*: *"Applicando il criterio della radice alla serie $\sum_{n=1}^{+\infty} 1/n$ si può concludere qualcosa?"* / *"Dare esempi di non applicabilità del criterio della radice."* Risposta: per $\sum 1/n$ si ha $\sqrt[n]{1/n} \to 1$, quindi **non si può concludere nulla** dal criterio della radice (serve confrontare con $\sum 1/n^2$, che ha anch'essa $\ell = 1$ ma converge, mentre $\sum 1/n$ diverge!).
 > - **Ipotesi da non dimenticare:** serie a **termini positivi** (e **strettamente positivi** nel criterio del rapporto per evitare divisioni per zero!). Per serie a segno qualunque (o con parametro $x \in \mathbb{R}$, es. Appello 17.07.2025 `Esercizio 2.3`), si applicano radice/rapporto alla serie dei **valori assoluti** $\sum |a_n|$ (combinandoli con il [[Lista 2. Ulteriori teoremi e risultati con dimostrazione#12. Teorema sulle serie assolutamente convergenti|Teorema 12]]) e poi si studiano a mano i valori di frontiera dove $\ell = 1$!
 
-
 ---
 
 ## 12. Teorema sulle serie assolutamente convergenti
@@ -676,17 +654,13 @@ Quindi per $\ell = 1$ il criterio del rapporto non consente alcuna conclusione s
 > **Riferimento:** Lezione 27, Teorema 2.2 (`FdM Lessons 2025.pdf`, pp. 276–277).
 >
 > - **Ipotesi:** Sia $\displaystyle \sum_{n=0}^{+\infty} a_n$ una serie numerica a termini di segno qualunque. Per ogni $n \in \mathbb{N}$ si definiscano la **parte positiva** e la **parte negativa** del termine $a_n$:
-> $$
-> a_n^+ := \max\{a_n, 0\} \ge 0, \qquad a_n^- := \max\{-a_n, 0\} \ge 0.
-> $$
+> $$a_n^+ := \max\{a_n, 0\} \ge 0, \qquad a_n^- := \max\{-a_n, 0\} \ge 0.$$
 > - **Tesi:**
 >   1. Le seguenti due affermazioni sono equivalenti:
 >      - *(i)* la serie $\displaystyle \sum_{n=0}^{+\infty} a_n$ è **[[Definizioni, concetti e risultati (senza dimostrazione)#25. Serie numeriche a segno alterno e criterio di Leibniz. Serie a termini di segno qualunque: serie assolutamente convergenti e disuguaglianza triangolare generalizzata|assolutamente convergente]]** (cioè $\displaystyle \sum_{n=0}^{+\infty} |a_n| < +\infty$);
 >      - *(ii)* le due serie a termini positivi $\displaystyle \sum_{n=0}^{+\infty} a_n^+$ e $\displaystyle \sum_{n=0}^{+\infty} a_n^-$ sono entrambe **convergenti**.
 >   2. Inoltre, se vale *(i)* (e dunque anche *(ii)*), allora la serie $\displaystyle \sum_{n=0}^{+\infty} a_n$ è **convergente** (convergenza assoluta $\implies$ convergenza semplice) e soddisfa la **disuguaglianza triangolare generalizzata**:
-> $$
-> \left|\sum_{n=0}^{+\infty} a_n\right| \le \sum_{n=0}^{+\infty} |a_n|.
-> $$
+> $$\left|\sum_{n=0}^{+\infty} a_n\right| \le \sum_{n=0}^{+\infty} |a_n|.$$
 
 ### Dimostrazione
 
@@ -739,13 +713,9 @@ $$
 >   - *(i)* $f$ è **[[Definizioni, concetti e risultati (senza dimostrazione)#33. Integrale secondo Riemann. Suddivisioni di intervalli e relazione di finezza. Somme inferiori e superiori di una funzione. Definizione di funzione integrabile secondo Riemann e di integrale di Riemann. Criteri di integrabilità. Interpretazione geometrica dell'integrale. Esempi: integrabilità delle funzioni costanti; area di un segmento di parabola; non integrabilità della funzione di Dirichlet. Additività dell'integrale sui sottointervalli|integrabile secondo Riemann]]** su $[a, b]$ (cioè $\sup_{P \in \mathcal{D}([a, b])} s(f, P) = \inf_{P \in \mathcal{D}([a, b])} S(f, P)$);
 >   - *(ii)* $\forall \varepsilon > 0,\ \exists P \in \mathcal{D}([a, b])$ tale che $S(f, P) - s(f, P) < \varepsilon$;
 >   - *(iii)* esiste una successione di suddivisioni $(P_n)_{n \in \mathbb{N}} \subset \mathcal{D}([a, b])$ tale che:
-> $$
-> \lim_{n \to +\infty} \big(S(f, P_n) - s(f, P_n)\big) = 0.
-> $$
+> $$\lim_{n \to +\infty} \big(S(f, P_n) - s(f, P_n)\big) = 0.$$
 >   Inoltre, se vale *(iii)* (e quindi valgono anche *(i)* e *(ii)*), allora le somme inferiori e superiori lungo $(P_n)$ convergono entrambe all'integrale di $f$:
-> $$
-> \lim_{n \to +\infty} s(f, P_n) = \lim_{n \to +\infty} S(f, P_n) = \int_a^b f.
-> $$
+> $$\lim_{n \to +\infty} s(f, P_n) = \lim_{n \to +\infty} S(f, P_n) = \int_a^b f.$$
 
 ### Dimostrazione
 
@@ -755,7 +725,7 @@ A := \{s(f, P) \mid P \in \mathcal{D}([a, b])\}, \qquad B := \{S(f, P) \mid P \i
 $$
 Per il Lemma 3.3 (Lez. 40), $A$ e $B$ sono non vuoti e **separati** ($A \le B$, cioè $\forall R, Q \in \mathcal{D}([a, b]) : s(f, R) \le S(f, Q)$). Per definizione, *(i)* significa che $A$ e $B$ sono **contigui** ($\sup A = \inf B$). Applicando la [[Lista 2. Ulteriori teoremi e risultati con dimostrazione#2. Proposizione sulla caratterizzazione degli insiemi contigui|caratterizzazione degli insiemi contigui]] (Proposizione 2.2, Lez. 8 / Proposizione 1.1, Lez. 40), la condizione *(i)* è equivalente a:
 $$
-\forall \varepsilon > 0,\ \exists Q, R \in \mathcal{D}([a, b]) \text{ tali che } S(f, Q) - s(f, R) < \varepsilon. \tag{$\star$}
+\forall \varepsilon > 0,\ \exists Q, R \in \mathcal{D}([a, b]) \text{ tali che } S(f, Q) - s(f, R) < \varepsilon. \tag{⋆}
 $$
 
 Dimostriamo ora il ciclo di implicazioni $(i) \implies (ii) \implies (iii) \implies (i)$:
@@ -886,9 +856,7 @@ Per il criterio di integrabilità secondo Riemann, anche in questo caso $f \in \
 >
 > - **Ipotesi:** Siano $A \subset \mathbb{R}$ un insieme **[[Definizioni, concetti e risultati (senza dimostrazione)#20. Insiemi compatti. Teorema di Bolzano-Weierstrass sulle successioni limitate e teorema di Heine-Borel|compatto]]** (cioè chiuso e limitato) e $f : A \to \mathbb{R}$ una funzione **continua** su $A$.
 > - **Tesi:** La funzione $f$ è **[[Definizioni, concetti e risultati (senza dimostrazione)#34. Integrabilità delle funzioni monotone su un intervallo chiuso e limitato. Funzioni uniformemente continue. Teorema di Heine-Cantor sulla uniforme continuità. Oscillazione di una funzione. Integrabilità delle funzioni continue su un intervallo compatto. Integrabilità delle funzioni limitate su un intervallo compatto con un numero finito di punti di discontinuità. Operazioni sulle funzioni integrabili: monotonia e linearità dell'integrale, integrabilità del prodotto e del valore assoluto e disuguaglianza triangolare per gli integrali. Significato geometrico dell'integrale per funzioni di segno qualunque|uniformemente continua]]** su $A$, ossia:
-> $$
-> \forall \varepsilon > 0,\ \exists \delta > 0 \text{ tale che } \forall x, y \in A : |x - y| < \delta \implies |f(x) - f(y)| < \varepsilon.
-> $$
+> $$\forall \varepsilon > 0,\ \exists \delta > 0 \text{ tale che } \forall x, y \in A : |x - y| < \delta \implies |f(x) - f(y)| < \varepsilon.$$
 
 ### Dimostrazione
 
@@ -901,7 +869,7 @@ $$
 
 2. **Costruzione di due successioni $(x_n)_{n \in \mathbb{N}}$ e $(y_n)_{n \in \mathbb{N}}$ in $A$:** per ogni $n \in \mathbb{N}$, scegliamo $\delta_n := \frac{1}{n + 1} > 0$. Per la proprietà precedente esistono due punti $x_n, y_n \in A$ tali che:
 $$
-\forall n \in \mathbb{N} : |x_n - y_n| < \frac{1}{n + 1} \qquad \text{e} \qquad |f(x_n) - f(y_n)| \ge \varepsilon. \tag{$\star$}
+\forall n \in \mathbb{N} : |x_n - y_n| < \frac{1}{n + 1} \qquad \text{e} \qquad |f(x_n) - f(y_n)| \ge \varepsilon. \tag{⋆}
 $$
 
 3. **Estrazione per compattezza di $A$:** poiché $(x_n)_{n \in \mathbb{N}}$ è una successione a valori nell'insieme compatto $A$, per la definizione di compattezza (equivalente a chiuso e limitato per il Teorema di Heine-Borel) esiste una sottosuccessione $(x_{n_k})_{k \in \mathbb{N}}$ convergente a un punto $\bar{x} \in A$:
@@ -987,7 +955,7 @@ Scegliamo una suddivisione $P = \{a = x_0 < x_1 < \dots < x_n = b\} \in \mathcal
 $$
 \max_{1 \le k \le n} |I_k| < \delta.
 $$
-*(Una tale suddivisione esiste sempre: per la [[Definizioni, concetti e risultati (senza dimostrazione)#4. Forme equivalenti dell'assioma di completezza di $\mathbb{R}$ e proprietà di Archimede|proprietà di Archimede]], basta prendere $n \in \mathbb{N}^*$ tale che $n > \frac{b - a}{\delta}$ e scegliere la suddivisione equispaziata $x_k = a + k\frac{b - a}{n}$, per cui $|I_k| = \frac{b - a}{n} < \delta$ per ogni $k = 1, \dots, n$.)*
+*(Una tale suddivisione esiste sempre: per la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-4|proprietà di Archimede]], basta prendere $n \in \mathbb{N}^*$ tale che $n > \frac{b - a}{\delta}$ e scegliere la suddivisione equispaziata $x_k = a + k\frac{b - a}{n}$, per cui $|I_k| = \frac{b - a}{n} < \delta$ per ogni $k = 1, \dots, n$.)*
 
 Allora, per ogni $k \in \{1, \dots, n\}$ si ha $\omega_f(I_k) \le \frac{\varepsilon}{b - a + 1}$. Sostituendo nella somma delle oscillazioni e ricordando che $\sum_{k=1}^{n} |I_k| = \sum_{k=1}^{n} (x_k - x_{k-1}) = b - a$, otteniamo:
 $$

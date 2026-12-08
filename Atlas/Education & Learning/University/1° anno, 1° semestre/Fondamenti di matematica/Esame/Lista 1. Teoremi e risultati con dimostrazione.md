@@ -25,19 +25,14 @@ tags:
 > **A) Somma della successione geometrica (Proposizione 1.2, Lez. 9)**
 > - **Ipotesi:** Siano $q \in \mathbb{R}$ e $n \in \mathbb{N}$.
 > - **Tesi:**
-> $$
-> \sum_{k=0}^{n} q^k = \begin{cases}
-> n + 1 & \text{se } q = 1, \\[6pt]
-> \displaystyle \frac{1 - q^{n+1}}{1 - q} & \text{se } q \neq 1.
-> \end{cases}
-> $$
+> $$\sum_{k=0}^{n} q^k = \begin{cases} n + 1 & \text{se } q = 1, \\[6pt] \displaystyle \frac{1 - q^{n+1}}{1 - q} & \text{se } q \neq 1. \end{cases}$$
 >
 > **B) Somma dei primi $n$ numeri naturali (Proposizione 1.3, Lez. 9)**
 > - **Ipotesi:** Sia $n \in \mathbb{N}^*$ (cioè $n \in \mathbb{N}$ con $n \ge 1$).
 > - **Tesi:**
-> $$
-> \sum_{k=1}^{n} k = \frac{n(n + 1)}{2}.
-> $$
+> $$\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}.$$
+
+^l1-1
 
 ### Dimostrazione
 
@@ -85,7 +80,7 @@ $$
 
 > [!warning] Attenzione / Focus Appelli
 > - **Errore classico da evitare nella Parte A:** non dimenticare di **distinguere esplicitamente** il caso $q = 1$ prima di dividere per $1 - q$ (altrimenti si divide per zero!). Inoltre, ricordare che la somma parte da $k = 0$ e ha **$n + 1$ termini** (non $n$), quindi per $q = 1$ vale $n + 1$ (mentre per $k = 0$ e $q = 0$ vale la convenzione $0^0 = 1$, per cui $\sum_{k=0}^n 0^k = 1 = \frac{1 - 0^{n+1}}{1 - 0}$).
-> - **Collegamento d'esame diretto:** la dimostrazione della Parte A è esattamente la **Domanda (a)** degli appelli sulla serie geometrica (cfr. [[Lista 1. Teoremi e risultati con dimostrazione#10. Carattere e somma della serie geometrica $\sum_{n=0}^{+\infty} q^n$ al variare di $q$|Teorema 10]]).
+> - **Collegamento d'esame diretto:** la dimostrazione della Parte A è esattamente la **Domanda (a)** degli appelli sulla serie geometrica (cfr. [[Lista 1. Teoremi e risultati con dimostrazione#^l1-10|Teorema 10]]).
 > - **Corollario utile (Corollario 1.5, Lez. 9):** dalla Parte B e dalla linearità segue immediatamente la somma dei primi $n$ numeri dispari: $\sum_{k=1}^{n} (2k - 1) = 2\frac{n(n+1)}{2} - n = n^2$.
 
 ---
@@ -95,11 +90,9 @@ $$
 > [!abstract] Enunciato
 > **Riferimento:** Lezione 15, Proposizione 2.2 (`FdM Lessons 2025.pdf`, pp. 143–144).
 >
-> - **Ipotesi:** Sia $(a_n)_{n \in \mathbb{N}}$ una successione di numeri reali **convergente**, ossia esista $\ell \in \mathbb{R}$ tale che $\displaystyle \lim_{n \to +\infty} a_n = \ell$ (cfr. [[Definizioni, concetti e risultati (senza dimostrazione)#13. Limite di una successione reale: $\ell \in \mathbb{R}$ e $\ell = \pm\infty$. Sottosuccessioni e limiti di sottosuccessioni|definizione di successione convergente]]).
+> - **Ipotesi:** Sia $(a_n)_{n \in \mathbb{N}}$ una successione di numeri reali **convergente**, ossia esista $\ell \in \mathbb{R}$ tale che $\displaystyle \lim_{n \to +\infty} a_n = \ell$ (cfr. [[Definizioni, concetti e risultati (senza dimostrazione)#^def-13|definizione di successione convergente]]).
 > - **Tesi:** La successione $(a_n)_{n \in \mathbb{N}}$ è **limitata**, ossia esiste $C > 0$ (o $C \in \mathbb{R}_+$) tale che:
-> $$
-> \forall n \in \mathbb{N} : |a_n| \le C.
-> $$
+> $$\forall n \in \mathbb{N} : |a_n| \le C.$$
 
 ### Dimostrazione
 
@@ -134,7 +127,7 @@ In entrambi i casi si ha $\forall n \in \mathbb{N} : |a_n| \le C$, dunque la suc
 > - **Dettaglio fondamentale da non saltare:** non dimenticare i primi $\nu + 1$ termini $|a_0|, \dots, |a_\nu|$! Scrivere solo $|a_n| < 1 + |\ell|$ vale solo per $n > \nu$, non per ogni $n \in \mathbb{N}$: il passaggio $C = \max\{|a_0|, \dots, |a_\nu|, 1 + |\ell|\}$ è il cuore della prova.
 > - **Domande opzionali ricorrenti negli appelli:**
 >   1. *Vale il viceversa?* **No!** Controesempio standard (Appello 04.11.2024): $a_n = (-1)^n$ è limitata ($|(-1)^n| = 1 \le 1$), ma **non è convergente** (è irregolare/oscillante); tuttavia ammette estratte convergenti (per il [[Definizioni, concetti e risultati (senza dimostrazione)#20. Insiemi compatti. Teorema di Bolzano-Weierstrass sulle successioni limitate e teorema di Heine-Borel|Teorema di Bolzano-Weierstrass]]), ad esempio $a_{2k} = 1 \to 1$ e $a_{2k+1} = -1 \to -1$.
->   2. *Se una successione diverge a $+\infty$, si può estrarre una sottosuccessione limitata?* (Appello 19.01.2026): **No!** Perché ogni estratta di una successione divergente a $+\infty$ diverge anch'essa a $+\infty$ ([[Definizioni, concetti e risultati (senza dimostrazione)#13. Limite di una successione reale: $\ell \in \mathbb{R}$ e $\ell = \pm\infty$. Sottosuccessioni e limiti di sottosuccessioni|Proposizione 3.3, Lez. 15]]), e una successione divergente a $+\infty$ non è limitata superiormente (Proposizione 2.3, Lez. 15).
+>   2. *Se una successione diverge a $+\infty$, si può estrarre una sottosuccessione limitata?* (Appello 19.01.2026): **No!** Perché ogni estratta di una successione divergente a $+\infty$ diverge anch'essa a $+\infty$ ([[Definizioni, concetti e risultati (senza dimostrazione)#^def-13|Proposizione 3.3, Lez. 15]]), e una successione divergente a $+\infty$ non è limitata superiormente (Proposizione 2.3, Lez. 15).
 
 ---
 
@@ -144,14 +137,10 @@ In entrambi i casi si ha $\forall n \in \mathbb{N} : |a_n| \le C$, dunque la suc
 > **Riferimento:** Lezione 16, Teorema 3.1 (`FdM Lessons 2025.pdf`, p. 155).
 >
 > - **Ipotesi:** Siano $A \subset \mathbb{R}$, $x_0 \in \overline{\mathbb{R}}$ un [[Definizioni, concetti e risultati (senza dimostrazione)#11. Punti di aderenza e punti di accumulazione. Chiusura di un insieme e insiemi chiusi|punto di accumulazione]] per $A$ in $\overline{\mathbb{R}}$, e $f, g : A \to \mathbb{R}$ due funzioni tali che esistano (in $\overline{\mathbb{R}}$):
-> $$
-> \lim_{x \to x_0} f(x) = \ell \in \overline{\mathbb{R}}, \qquad \lim_{x \to x_0} g(x) = m \in \overline{\mathbb{R}},
-> $$
+> $$\lim_{x \to x_0} f(x) = \ell \in \overline{\mathbb{R}}, \qquad \lim_{x \to x_0} g(x) = m \in \overline{\mathbb{R}},$$
 >   con la disuguaglianza stretta $\ell > m$.
 > - **Tesi:** Esiste un intorno $U$ di $x_0$ in $\overline{\mathbb{R}}$ tale che:
-> $$
-> \forall x \in A \cap U_{x_0} : f(x) > g(x) \qquad \big(\text{cioè } f(x) > g(x) \text{ in un intorno di } x_0\big).
-> $$
+> $$\forall x \in A \cap U_{x_0} : f(x) > g(x) \qquad \big(\text{cioè } f(x) > g(x) \text{ in un intorno di } x_0\big).$$
 
 ### Dimostrazione
 
@@ -161,7 +150,7 @@ V_1 \cap V_2 = \emptyset \qquad \text{e} \qquad \forall y_1 \in V_1,\ \forall y_
 $$
 *(Esplicitamente: se $\ell, m \in \mathbb{R}$, posto $c = \frac{\ell + m}{2}$ si scelgono $V_1 = ]c, +\infty[$ e $V_2 = ]-\infty, c[$ oppure $V_1 = ]\ell - r, \ell + r[$ e $V_2 = ]m - r, m + r[$ con $r = \frac{\ell - m}{2} > 0$; se $\ell = +\infty$ e $m \in \mathbb{R}$, $V_1 = ]m + 1, +\infty]$ e $V_2 = ]m - 1, m + 1[$; se $\ell \in \mathbb{R}$ e $m = -\infty$, $V_1 = ]\ell - 1, \ell + 1[$ e $V_2 = [-\infty, \ell - 1[$; se $\ell = +\infty$ e $m = -\infty$, $V_1 = ]0, +\infty]$ e $V_2 = [-\infty, 0[$.)*
 
-Ora, dall'ipotesi $\lim_{x \to x_0} f(x) = \ell$, per la [[Definizioni, concetti e risultati (senza dimostrazione)#12. Definizione di limite: generale (con intorni) e particolare per i vari casi che $x_0$ e $\ell$ siano finiti o $\pm\infty$. Limite di una restrizione di una funzione e criterio per provare che un limite non esiste. Limite destro e limite sinistro|definizione generale di limite]], esiste un intorno $U_1$ di $x_0$ in $\overline{\mathbb{R}}$ tale che:
+Ora, dall'ipotesi $\lim_{x \to x_0} f(x) = \ell$, per la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-12|definizione generale di limite]], esiste un intorno $U_1$ di $x_0$ in $\overline{\mathbb{R}}$ tale che:
 $$
 \forall x \in A \cap (U_1)_{x_0} : f(x) \in V_1.
 $$
@@ -193,9 +182,7 @@ cioè $f(x) > g(x)$ in un intorno di $x_0$. $\blacksquare$
 >   1. esistano i limiti $\displaystyle \lim_{x \to x_0} f(x) = \ell \in \overline{\mathbb{R}}$ e $\displaystyle \lim_{x \to x_0} g(x) = m \in \overline{\mathbb{R}}$;
 >   2. $f(x) \le g(x)$ in un intorno di $x_0$ (cioè esista un intorno $U_1$ di $x_0$ tale che $\forall x \in A \cap (U_1)_{x_0} : f(x) \le g(x)$).
 > - **Tesi:**
-> $$
-> \ell \le m.
-> $$
+> $$\ell \le m.$$
 
 ### Dimostrazione
 
@@ -230,17 +217,15 @@ Ciò è una contraddizione, poiché nessun numero reale può essere simultaneame
 >   1. $f(x) \le g(x) \le h(x)$ in un intorno di $x_0$ (cioè esiste un intorno $U_0$ di $x_0$ tale che $\forall x \in A \cap (U_0)_{x_0} : f(x) \le g(x) \le h(x)$);
 >   2. $\displaystyle \lim_{x \to x_0} f(x) = \ell$ e $\displaystyle \lim_{x \to x_0} h(x) = \ell$, con $\ell \in \overline{\mathbb{R}}$.
 > - **Tesi:** Esiste il limite di $g(x)$ per $x \to x_0$ e vale:
-> $$
-> \lim_{x \to x_0} g(x) = \ell.
-> $$
+> $$\lim_{x \to x_0} g(x) = \ell.$$
 
 ### Dimostrazione
 
-Per provare che $\lim_{x \to x_0} g(x) = \ell$ secondo la [[Definizioni, concetti e risultati (senza dimostrazione)#12. Definizione di limite: generale (con intorni) e particolare per i vari casi che $x_0$ e $\ell$ siano finiti o $\pm\infty$. Limite di una restrizione di una funzione e criterio per provare che un limite non esiste. Limite destro e limite sinistro|definizione generale di limite]], fissiamo un arbitrario intorno $V$ di $\ell$ in $\overline{\mathbb{R}}$: dobbiamo dimostrare che esiste un intorno $U$ di $x_0$ tale che $\forall x \in A \cap U_{x_0} : g(x) \in V$.
+Per provare che $\lim_{x \to x_0} g(x) = \ell$ secondo la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-12|definizione generale di limite]], fissiamo un arbitrario intorno $V$ di $\ell$ in $\overline{\mathbb{R}}$: dobbiamo dimostrare che esiste un intorno $U$ di $x_0$ tale che $\forall x \in A \cap U_{x_0} : g(x) \in V$.
 
 Osserviamo preliminarmente che ogni intorno $V$ di $\ell$ in $\overline{\mathbb{R}}$ (della forma $]\ell - \varepsilon, \ell + \varepsilon[$ se $\ell \in \mathbb{R}$, $]\beta, +\infty]$ se $\ell = +\infty$, $[-\infty, \alpha[$ se $\ell = -\infty$) è un **intervallo** di $\overline{\mathbb{R}}$, e pertanto gode della proprietà di convessità:
 $$
-\forall y_1, y_2 \in V \text{ con } y_1 \le y_2 \implies [y_1, y_2] \subset V. \tag{$\star$}
+\forall y_1, y_2 \in V \text{ con } y_1 \le y_2 \implies [y_1, y_2] \subset V. \tag{⋆}
 $$
 
 Sfruttiamo ora le ipotesi:
@@ -275,13 +260,9 @@ Dalla proprietà $(\star)$ segue immediatamente che $g(x) \in [f(x), h(x)] \subs
 > **Riferimento:** Lezione 21, Teorema 3.1 e Osservazione 3.3 (`FdM Lessons 2025.pdf`, pp. 216–219).
 >
 > - **Ipotesi:** Siano $I \subset \mathbb{R}$ un **intervallo**, $f : I \to \mathbb{R}$ una funzione **continua** su $I$, e $a, b \in I$ con $a < b$ tali che:
-> $$
-> f(a)\,f(b) < 0 \qquad \big(\text{cioè } f(a) \text{ e } f(b) \text{ hanno segni discordi}\big).
-> $$
+> $$f(a)\,f(b) < 0 \qquad \big(\text{cioè } f(a) \text{ e } f(b) \text{ hanno segni discordi}\big).$$
 > - **Tesi:** Esiste almeno un punto $x_0 \in ]a, b[$ tale che:
-> $$
-> f(x_0) = 0.
-> $$
+> $$f(x_0) = 0.$$
 
 ### Dimostrazione
 
@@ -320,7 +301,7 @@ f(a_n)\,f(b_n) < 0 & \text{(segni discordi agli estremi)}.
 \end{cases}
 $$
 
-1. **Convergenza di $(a_n)$ e $(b_n)$:** dalla prima proprietà segue che $(a_n)_{n \in \mathbb{N}}$ è **crescente** e limitata superiormente (da $b$), mentre $(b_n)_{n \in \mathbb{N}}$ è **decrescente** e limitata inferiormente (da $a$). Per il [[Definizioni, concetti e risultati (senza dimostrazione)#15. Limiti di funzioni e successioni monotone e numero di Nepero|teorema sui limiti delle successioni monotone]] (che si fonda sull'[[Definizioni, concetti e risultati (senza dimostrazione)#4. Forme equivalenti dell'assioma di completezza di $\mathbb{R}$ e proprietà di Archimede|assioma di completezza di $\mathbb{R}$]]), entrambe le successioni convergono a limiti finiti in $[a, b]$:
+1. **Convergenza di $(a_n)$ e $(b_n)$:** dalla prima proprietà segue che $(a_n)_{n \in \mathbb{N}}$ è **crescente** e limitata superiormente (da $b$), mentre $(b_n)_{n \in \mathbb{N}}$ è **decrescente** e limitata inferiormente (da $a$). Per il [[Definizioni, concetti e risultati (senza dimostrazione)#15. Limiti di funzioni e successioni monotone e numero di Nepero|teorema sui limiti delle successioni monotone]] (che si fonda sull'[[Definizioni, concetti e risultati (senza dimostrazione)#^def-4|assioma di completezza di ℝ]]), entrambe le successioni convergono a limiti finiti in $[a, b]$:
 $$
 \lim_{n \to +\infty} a_n = x_0 := \sup_{n \in \mathbb{N}} a_n \in [a, b], \qquad \lim_{n \to +\infty} b_n = x_1 := \inf_{n \in \mathbb{N}} b_n \in [a, b].
 $$
@@ -426,7 +407,6 @@ Pertanto $f(I)$ coincide con uno dei quattro intervalli di estremi $m$ e $M$ (a 
 > - **Trabocchetto d'esame (Appelli 18.01.2023 A/B, 19.02.2026):** su un intervallo **non compatto** come $I = [0, +\infty[$, la 1ª Forma garantisce che siano assunti tutti i valori in $]\inf_I f, \sup_I f[$ (strettamente compresi tra $\inf$ e $\sup$), **NON** necessariamente gli estremi $\inf_I f$ e $\sup_I f$!
 > - **Corollario 3.9 (Lez. 21) — Esistenza della radice $n$-esima:** la 1ª Forma dimostra in 3 righe che $\forall y \in \mathbb{R}_+,\ \forall n \in \mathbb{N}^*,\ \exists! x \in \mathbb{R}_+ : x^n = y$ (applicando Bolzano a $f(x) = x^n$ su $[0, b]$ con $b > \max\{1, y\}$).
 
-
 ---
 
 ## 8. Teorema di Weierstrass e necessità delle ipotesi del teorema
@@ -436,9 +416,7 @@ Pertanto $f(I)$ coincide con uno dei quattro intervalli di estremi $m$ e $M$ (a 
 >
 > - **Ipotesi:** Siano $A \subset \mathbb{R}$ un insieme **compatto** non vuoto (ossia, per il [[Definizioni, concetti e risultati (senza dimostrazione)#20. Insiemi compatti. Teorema di Bolzano-Weierstrass sulle successioni limitate e teorema di Heine-Borel|Teorema di Heine-Borel]], chiuso e limitato) e $f : A \to \mathbb{R}$ una funzione **continua** su $A$.
 > - **Tesi:** La funzione $f$ ammette **minimo** e **massimo** (assoluti) su $A$, cioè esistono $x_1, x_2 \in A$ tali che:
-> $$
-> \forall x \in A : f(x_1) \le f(x) \le f(x_2).
-> $$
+> $$\forall x \in A : f(x_1) \le f(x) \le f(x_2).$$
 >   In particolare, $f$ è **limitata** su $A$.
 
 ### Dimostrazione
@@ -478,7 +456,7 @@ $$
 $$
 \lim_{k \to +\infty} f(a_{n_k}) = f(x_2) \in \mathbb{R}.
 $$
-   - D'altra parte, $(f(a_{n_k}))_{k \in \mathbb{N}}$ è una sottosuccessione della successione $(f(a_n))_{n \in \mathbb{N}}$ che ha limite $M$, dunque (per la [[Definizioni, concetti e risultati (senza dimostrazione)#13. Limite di una successione reale: $\ell \in \mathbb{R}$ e $\ell = \pm\infty$. Sottosuccessioni e limiti di sottosuccessioni|Proposizione 3.3, Lez. 15]] sul limite delle sottosuccessioni):
+   - D'altra parte, $(f(a_{n_k}))_{k \in \mathbb{N}}$ è una sottosuccessione della successione $(f(a_n))_{n \in \mathbb{N}}$ che ha limite $M$, dunque (per la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-13|Proposizione 3.3, Lez. 15]] sul limite delle sottosuccessioni):
 $$
 \lim_{k \to +\infty} f(a_{n_k}) = M.
 $$
@@ -531,26 +509,20 @@ $$
 > **A) Serie telescopiche**
 > - **Ipotesi:** Sia $(b_n)_{n \in \mathbb{N}}$ una successione di numeri reali e sia $\displaystyle \sum_{n=0}^{+\infty} a_n$ la serie **telescopica** di termine generale $a_n := b_n - b_{n+1}$.
 > - **Tesi:** La successione delle somme parziali è:
-> $$
-> \forall n \in \mathbb{N} : s_n = \sum_{k=0}^{n} (b_k - b_{k+1}) = b_0 - b_{n+1}.
-> $$
+> $$\forall n \in \mathbb{N} : s_n = \sum_{k=0}^{n} (b_k - b_{k+1}) = b_0 - b_{n+1}.$$
 >   Pertanto il carattere della serie $\sum_{n=0}^{+\infty} (b_n - b_{n+1})$ dipende unicamente dal comportamento della successione $(b_n)_{n \in \mathbb{N}}$; in particolare, se esiste $\displaystyle \lim_{n \to +\infty} b_n = \ell \in \overline{\mathbb{R}}$, allora la serie è regolare e vale:
-> $$
-> \sum_{n=0}^{+\infty} (b_n - b_{n+1}) = b_0 - \lim_{n \to +\infty} b_n.
-> $$
+> $$\sum_{n=0}^{+\infty} (b_n - b_{n+1}) = b_0 - \lim_{n \to +\infty} b_n.$$
 >
 > **B) Serie di Mengoli**
 > - **Ipotesi:** Si consideri la serie $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n(n + 1)}$.
 > - **Tesi:** La serie di Mengoli è **convergente** e la sua somma vale:
-> $$
-> \sum_{n=1}^{+\infty} \frac{1}{n(n + 1)} = 1.
-> $$
+> $$\sum_{n=1}^{+\infty} \frac{1}{n(n + 1)} = 1.$$
 
 ### Dimostrazione
 
 #### Parte A — Serie telescopica generale $\sum_{n=0}^{+\infty} (b_n - b_{n+1})$
 
-Per definizione di [[Definizioni, concetti e risultati (senza dimostrazione)#23. Convergenza, divergenza e regolarità di serie numeriche. Condizione necessaria per la convergenza di una serie e controesempi. Serie resto di ordine $m$, stabilità del carattere di una serie, proprietà associativa delle serie regolari|somma parziale $n$-esima di una serie]], per ogni $n \in \mathbb{N}$ calcoliamo $s_n$ sviluppando i termini e osservando la cancellazione a catena ("telescopica") di tutti i termini intermedi:
+Per definizione di [[Definizioni, concetti e risultati (senza dimostrazione)#^def-23|somma parziale n-esima di una serie]], per ogni $n \in \mathbb{N}$ calcoliamo $s_n$ sviluppando i termini e osservando la cancellazione a catena ("telescopica") di tutti i termini intermedi:
 $$
 \begin{aligned}
 s_n &= \sum_{k=0}^{n} (b_k - b_{k+1}) \\
@@ -600,17 +572,13 @@ Pertanto la serie di Mengoli converge e la sua somma vale $\displaystyle \sum_{n
 >
 > - **Ipotesi:** Sia $q \in \mathbb{R}$ (detta **ragione** della serie geometrica $\displaystyle \sum_{n=0}^{+\infty} q^n$).
 > - **Tesi:** Il carattere e la somma della serie geometrica al variare di $q \in \mathbb{R}$ sono dati da:
-> $$
-> \sum_{n=0}^{+\infty} q^n = \begin{cases}
-> \displaystyle \frac{1}{1 - q} & \text{se } |q| < 1 \quad (\text{convergente}), \\[8pt]
-> +\infty & \text{se } q \ge 1 \quad (\text{divergente positivamente}), \\[4pt]
-> \text{indeterminata} & \text{se } q \le -1 \quad (\text{irregolare}).
-> \end{cases}
-> $$
+> $$\sum_{n=0}^{+\infty} q^n = \begin{cases} \displaystyle \frac{1}{1 - q} & \text{se } |q| < 1 \quad (\text{convergente}), \\[8pt] +\infty & \text{se } q \ge 1 \quad (\text{divergente positivamente}), \\[4pt] \text{indeterminata} & \text{se } q \le -1 \quad (\text{irregolare}). \end{cases}$$
+
+^l1-10
 
 ### Dimostrazione
 
-Per la [[Lista 1. Teoremi e risultati con dimostrazione#1. Sommatorie: $\sum_{k=0}^{n} q^k$ e $\sum_{k=1}^{n} k$|Proposizione 1.2 della Lez. 9]], per ogni $n \in \mathbb{N}$ la somma parziale $n$-esima $s_n = \sum_{k=0}^{n} q^k$ vale:
+Per la [[Lista 1. Teoremi e risultati con dimostrazione#^l1-1|Proposizione 1.2 della Lez. 9]], per ogni $n \in \mathbb{N}$ la somma parziale $n$-esima $s_n = \sum_{k=0}^{n} q^k$ vale:
 $$
 s_n = \begin{cases}
 n + 1 & \text{se } q = 1, \\[6pt]
@@ -634,7 +602,7 @@ $$
 
 > [!warning] Attenzione / Focus Appelli
 > **Domanda ricorrente** (`Domanda 1.2` / `5.2`, 7+5 punti: Appelli 01.09.2023, 22.01.2024 A, 19.04.2024, 08.04.2025)!
-> - **Struttura tipica d'esame:** (a) *Calcolare le somme parziali* (dimostrare esplicitamente $s_n = \frac{1 - q^{n+1}}{1 - q}$ per $q \neq 1$ e $s_n = n + 1$ per $q = 1$, cfr. [[Lista 1. Teoremi e risultati con dimostrazione#1. Sommatorie: $\sum_{k=0}^{n} q^k$ e $\sum_{k=1}^{n} k$|Teorema 1]]!) e (b) *Studiare carattere e somma al variare di $q$*.
+> - **Struttura tipica d'esame:** (a) *Calcolare le somme parziali* (dimostrare esplicitamente $s_n = \frac{1 - q^{n+1}}{1 - q}$ per $q \neq 1$ e $s_n = n + 1$ per $q = 1$, cfr. [[Lista 1. Teoremi e risultati con dimostrazione#^l1-1|Teorema 1]]!) e (b) *Studiare carattere e somma al variare di $q$*.
 > - **Errore frequente sui casi di $q$:** non dimenticare il caso **$q = -1$** (che rientra in $q \le -1$, **indeterminata**, non divergente!) e non scrivere "per $q > 1$ si ha $\frac{1 - (+\infty)}{1 - q} = -\infty$" dimenticando che il denominatore $1 - q$ è **negativo**, quindi $(-\infty) / (\text{negativo}) = +\infty$!
 > - **Se la serie parte da $n = m \ge 1$:** per $|q| < 1$, raccogliendo $q^m$ si ottiene $\displaystyle \sum_{n=m}^{+\infty} q^n = q^m \sum_{k=0}^{+\infty} q^k = \frac{q^m}{1 - q}$.
 
@@ -647,9 +615,7 @@ $$
 >
 > - **Ipotesi:** Sia $\displaystyle \sum_{n=0}^{+\infty} a_n$ una serie numerica **convergente** (cioè esiste $s \in \mathbb{R}$ tale che $\displaystyle \lim_{n \to +\infty} s_n = s$, dove $s_n = \sum_{k=0}^{n} a_k$).
 > - **Tesi:** La successione dei termini della serie è infinitesima:
-> $$
-> \lim_{n \to +\infty} a_n = 0.
-> $$
+> $$\lim_{n \to +\infty} a_n = 0.$$
 >   *(Non vale il viceversa: esistono serie con $a_n \to 0$ che non convergono.)*
 
 ### Dimostrazione
@@ -670,7 +636,7 @@ Ne consegue che anche la successione traslata $(s_{n-1})_{n \ge 1}$ converge all
 $$
 \lim_{n \to +\infty} s_{n-1} = s.
 $$
-Applicando la [[Definizioni, concetti e risultati (senza dimostrazione)#14. Operazioni con i limiti in $\mathbb{R}$ e in $\overline{\mathbb{R}}$ e forme indeterminate|linearità del limite di successioni]] (lecita senza forme indeterminate proprio perché $s \in \mathbb{R}$ è **finito**!), otteniamo:
+Applicando la [[Definizioni, concetti e risultati (senza dimostrazione)#^def-14|linearità del limite di successioni]] (lecita senza forme indeterminate proprio perché $s \in \mathbb{R}$ è **finito**!), otteniamo:
 $$
 \lim_{n \to +\infty} a_n = \lim_{n \to +\infty} (s_n - s_{n-1}) = \lim_{n \to +\infty} s_n - \lim_{n \to +\infty} s_{n-1} = s - s = 0. \qquad \blacksquare
 $$
@@ -750,9 +716,7 @@ In ogni caso la serie è regolare e $\displaystyle \sum_{n=0}^{+\infty} a_n \in 
 >   1. $f$ sia **derivabile** in $x_0$;
 >   2. $x_0$ sia un punto di **minimo locale** oppure di **massimo locale** per $f$.
 > - **Tesi:**
-> $$
-> f'(x_0) = 0 \qquad (\text{cioè } x_0 \text{ è un punto critico / stazionario di } f).
-> $$
+> $$f'(x_0) = 0 \qquad (\text{cioè } x_0 \text{ è un punto critico / stazionario di } f).$$
 
 ### Dimostrazione
 
@@ -819,9 +783,7 @@ da cui di nuovo $f'(x_0) = 0$. $\blacksquare$
 >   2. $f$ è **derivabile** nell'intervallo aperto $]a, b[$;
 >   3. $f(a) = f(b)$.
 > - **Tesi:** Esiste almeno un punto $c \in ]a, b[$ tale che:
-> $$
-> f'(c) = 0.
-> $$
+> $$f'(c) = 0.$$
 
 ### Dimostrazione
 
@@ -852,7 +814,6 @@ In entrambi i casi abbiamo dimostrato l'esistenza di almeno un punto $c \in ]a, 
 >   3. $f : [-1, 1] \to \mathbb{R}$, $f(x) = |x|$ (Esempio 2.9 Lez. 30; Appello 02.09.2025): **NO**, perché $f$ non è derivabile in $0 \in ]-1, 1[$ (infatti $f'(x) = \pm 1 \neq 0$ per ogni $x \neq 0$).
 >   4. **Rolle iterato (Appello 19.04.2024):** se $f : [0, 1] \to \mathbb{R}$ derivabile ha 3 zeri distinti $x_1 < x_2 < x_3$, applicando Rolle su $[x_1, x_2]$ e su $[x_2, x_3]$ si conclude che $f'$ ha **almeno due zeri** distinti in $]0, 1[$.
 
-
 ---
 
 ## 15. Teorema di Lagrange (o del valor medio)
@@ -864,9 +825,7 @@ In entrambi i casi abbiamo dimostrato l'esistenza di almeno un punto $c \in ]a, 
 >   1. $f$ è **continua** nell'intervallo chiuso e limitato $[a, b]$;
 >   2. $f$ è **derivabile** nell'intervallo aperto $]a, b[$.
 > - **Tesi:** Esiste almeno un punto $c \in ]a, b[$ tale che:
-> $$
-> \frac{f(b) - f(a)}{b - a} = f'(c) \qquad \Longleftrightarrow \qquad f(b) - f(a) = f'(c)\,(b - a).
-> $$
+> $$\frac{f(b) - f(a)}{b - a} = f'(c) \qquad \Longleftrightarrow \qquad f(b) - f(a) = f'(c)\,(b - a).$$
 
 ### Dimostrazione
 
@@ -922,13 +881,9 @@ $$
 > **Riferimento:** Lezione 30, Teorema 3.1 (`FdM Lessons 2025.pdf`, pp. 315–316).
 >
 > - **Ipotesi:** Sia $I \subset \mathbb{R}$ un **intervallo** e sia $f : I \to \mathbb{R}$ una funzione **continua** su $I$ e **derivabile** nell'interno $\mathring{I}$ di $I$. Supponiamo che la derivata $f'$ sia **limitata** in $\mathring{I}$, ossia che esista una costante $L \ge 0$ tale che:
-> $$
-> \forall x \in \mathring{I} : |f'(x)| \le L.
-> $$
+> $$\forall x \in \mathring{I} : |f'(x)| \le L.$$
 > - **Tesi:** La funzione $f$ è **[[Definizioni, concetti e risultati (senza dimostrazione)#17. Funzioni continue e operazioni con le funzioni continue. Funzioni Lipschitziane. Prolungamento di funzioni continue. Composizione di funzioni continue. Punti di discontinuità eliminabili, di prima e di seconda specie. Continuità delle funzioni monotone|Lipschitziana]]** su $I$ con costante di Lipschitz $L$, ossia:
-> $$
-> \forall x, y \in I : |f(x) - f(y)| \le L\,|x - y|.
-> $$
+> $$\forall x, y \in I : |f(x) - f(y)| \le L\,|x - y|.$$
 
 ### Dimostrazione
 
@@ -967,9 +922,7 @@ $$
 >
 > - **Ipotesi:** Sia $I \subset \mathbb{R}$ un **intervallo** e sia $f : I \to \mathbb{R}$ una funzione **continua** in $I$ e **derivabile** nell'interno $\mathring{I}$ di $I$.
 > - **Tesi:**
-> $$
-> f \text{ è costante su } I \iff \forall x \in \mathring{I} : f'(x) = 0.
-> $$
+> $$f \text{ è costante su } I \iff \forall x \in \mathring{I} : f'(x) = 0.$$
 
 ### Dimostrazione
 
@@ -1015,13 +968,9 @@ Fissato un qualunque punto $x_0 \in I$, abbiamo così dimostrato che $\forall x 
 > - **Ipotesi:** Sia $f \in \mathcal{R}([a, b])$ ($a, b \in \mathbb{R}$ con $a < b$), ossia $f : [a, b] \to \mathbb{R}$ limitata e [[Definizioni, concetti e risultati (senza dimostrazione)#33. Integrale secondo Riemann. Suddivisioni di intervalli e relazione di finezza. Somme inferiori e superiori di una funzione. Definizione di funzione integrabile secondo Riemann e di integrale di Riemann. Criteri di integrabilità. Interpretazione geometrica dell'integrale. Esempi: integrabilità delle funzioni costanti; area di un segmento di parabola; non integrabilità della funzione di Dirichlet. Additività dell'integrale sui sottointervalli|integrabile secondo Riemann]] su $[a, b]$. Poniamo $m := \inf_{[a, b]} f \in \mathbb{R}$ e $M := \sup_{[a, b]} f \in \mathbb{R}$.
 > - **Tesi:**
 >   1. La [[Definizioni, concetti e risultati (senza dimostrazione)#35. Teorema della media integrale. Funzioni localmente integrabili e integrale orientato. Funzione integrale. Primo teorema fondamentale del calcolo. Funzioni primitive. Esistenza di primitive di funzioni continue. "Unicità" della primitiva a meno di costanti. Secondo teorema fondamentale del calcolo. Integrale indefinito|media integrale]] di $f$ su $[a, b]$ soddisfa le disuguaglianze:
-> $$
-> m \le \frac{1}{b - a} \int_a^b f \le M.
-> $$
+> $$m \le \frac{1}{b - a} \int_a^b f \le M.$$
 >   2. Se inoltre $f$ è **continua** su $[a, b]$, allora esiste almeno un punto $c \in [a, b]$ tale che:
-> $$
-> \frac{1}{b - a} \int_a^b f = f(c) \qquad \Longleftrightarrow \qquad \int_a^b f = f(c)\,(b - a).
-> $$
+> $$\frac{1}{b - a} \int_a^b f = f(c) \qquad \Longleftrightarrow \qquad \int_a^b f = f(c)\,(b - a).$$
 
 ### Dimostrazione
 
@@ -1065,15 +1014,11 @@ $$
 > **Riferimento:** Lezione 44, Teorema 1.1 — dimostrazione richiesta dalla Lista 1: **solo affermazione (ii)** (`FdM Lessons 2025.pdf`, pp. 459–460).
 >
 > - **Ipotesi:** Siano $I \subset \mathbb{R}$ un intervallo, $f : I \to \mathbb{R}$ una funzione **localmente integrabile secondo Riemann** su $I$, $a \in I$ un punto fissato, e $F : I \to \mathbb{R}$ la **[[Definizioni, concetti e risultati (senza dimostrazione)#35. Teorema della media integrale. Funzioni localmente integrabili e integrale orientato. Funzione integrale. Primo teorema fondamentale del calcolo. Funzioni primitive. Esistenza di primitive di funzioni continue. "Unicità" della primitiva a meno di costanti. Secondo teorema fondamentale del calcolo. Integrale indefinito|funzione integrale]]** di $f$ di punto iniziale $a$:
-> $$
-> F(x) := \int_a^x f \qquad \forall x \in I.
-> $$
+> $$F(x) := \int_a^x f \qquad \forall x \in I.$$
 > - **Tesi:**
 >   - *(i)* $F$ è continua su $I$.
 >   - *(ii)* **Se $f$ è continua in $I$** *(più in generale, in ogni punto $x \in I$ in cui $f$ è continua)*, allora $F$ è **derivabile** in $I$ e vale:
-> $$
-> \forall x \in I : F'(x) = f(x).
-> $$
+> $$\forall x \in I : F'(x) = f(x).$$
 
 ### Dimostrazione *(affermazione (ii))*
 
@@ -1132,9 +1077,7 @@ Ciò prova che $F$ è derivabile in ogni punto $x \in I$ e che $F'(x) = f(x)$. $
 >
 > - **Ipotesi:** Sia $I \subset \mathbb{R}$ un **intervallo**, $f : I \to \mathbb{R}$ una funzione, e siano $F, G : I \to \mathbb{R}$ due **[[Definizioni, concetti e risultati (senza dimostrazione)#35. Teorema della media integrale. Funzioni localmente integrabili e integrale orientato. Funzione integrale. Primo teorema fondamentale del calcolo. Funzioni primitive. Esistenza di primitive di funzioni continue. "Unicità" della primitiva a meno di costanti. Secondo teorema fondamentale del calcolo. Integrale indefinito|primitive]]** di $f$ in $I$ (cioè $F$ e $G$ sono derivabili in $I$ e $\forall x \in I : F'(x) = f(x)$ e $G'(x) = f(x)$).
 > - **Tesi:** Esiste una costante $c \in \mathbb{R}$ tale che:
-> $$
-> \forall x \in I : G(x) = F(x) + c.
-> $$
+> $$\forall x \in I : G(x) = F(x) + c.$$
 
 ### Dimostrazione
 
@@ -1157,9 +1100,7 @@ $$
 > **Chiesto esplicitamente negli Appelli 12.06.2023 (`Domanda 1.2c`), 13.09.2024 (`Domanda 1.4`) e 02.09.2025!**
 > - **Domanda opzionale ricorrente (Appelli 12.06.2023 e 13.09.2024):** *Se $f$ è definita su un'unione di due intervalli disgiunti (non su un singolo intervallo), è sempre vero che due sue primitive differiscono per una costante?*
 >   **NO!** Controesempio da ricordare a memoria: $f : \mathbb{R} \setminus \{0\} \to \mathbb{R}$, $f(x) = \frac{1}{x}$ (dominio $]-\infty, 0[ \cup ]0, +\infty[$). Le funzioni
->   $$
->   F(x) = \log|x| \qquad \text{e} \qquad G(x) = \begin{cases} \log x & \text{se } x > 0, \\ \log(-x) - 1 & \text{se } x < 0, \end{cases}
->   $$
+> $$F(x) = \log|x| \qquad \text{e} \qquad G(x) = \begin{cases} \log x & \text{se } x > 0, \\ \log(-x) - 1 & \text{se } x < 0, \end{cases}$$
 >   sono entrambe primitive di $1/x$ su $\mathbb{R} \setminus \{0\}$, ma $G(x) - F(x)$ vale $0$ su $]0, +\infty[$ e $-1$ su $]-\infty, 0[$: non è costante sull'intero dominio (lo è solo separatamente su ciascun intervallo!).
 > - **Nota di completezza:** se la domanda d'esame vale molti punti, conviene esplicitare in 3 righe anche il passaggio dal Teorema di Lagrange (come nella dimostrazione del Teorema 17) invece di citare solo "quindi $H$ è costante"!
 
@@ -1172,9 +1113,7 @@ $$
 >
 > - **Ipotesi:** Siano $I \subset \mathbb{R}$ un intervallo, $f : I \to \mathbb{R}$ una funzione **continua** su $I$, e $F : I \to \mathbb{R}$ una qualunque **primitiva** di $f$ in $I$ (cioè $F$ derivabile in $I$ con $\forall x \in I : F'(x) = f(x)$).
 > - **Tesi:** Per ogni coppia di punti $a, b \in I$ (in qualunque ordine, intendendo l'integrale orientato) vale la formula di Newton-Leibniz:
-> $$
-> \int_a^b f = F(b) - F(a) = \big[F(x)\big]_a^b.
-> $$
+> $$\int_a^b f = F(b) - F(a) = \big[F(x)\big]_a^b.$$
 
 ### Dimostrazione
 
