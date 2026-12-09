@@ -2,20 +2,20 @@
 status: permanent
 type: summary
 area: education
-related: ["[[Lezione 1 - Logica delle Proposizioni e dei Predicati]]", "[[Lezione 2 - Teoria Assiomatica degli Insiemi]]", "[[Lezione 3 - Relazioni e Funzioni I]]", "[[Lezione 4 - Funzioni II Proprieta e Invertibilita]]", "[[Lezione 5 - i Numeri Reali e Assioma di Completezza]]", "[[Lezione 6 - Valore Assoluto e Numeri Naturali]]", "[[Lezione 7 - Insiemi Numerici N Z e Q]]", "[[Lezione 8 - Densita Sommatorie e Teorema del Binomio]]", "[[Lezione 9 - Funzioni Reali ed Estremi]]", "[[Lezione 10 - Funzioni Reali II e Funzioni Elementari I]]", "[[Lezione 11 - Funzioni Reali Elementari II]]", "[[Lezione 12 - Limiti I Retta Reale Ampliata e Definizione]]", "[[Lezione 13 - Limiti II Restrizioni Limiti Laterali e Successioni]]", "[[Lezione 14 - Limiti di Successioni e Proprieta Locali]]", "[[Lezione 15 - Proprieta dei Limiti]]", "[[Lezione 17 - Limiti delle Funzioni Composte e Confronto Locale]]", "[[Lezione 18 - Gerarchie di Infiniti e Infinitesimi e Continuita I]]", "[[Lezione 19 - Funzioni Continue e Punti di Discontinuita]]", "[[Lezione 20 - Continuita delle Funzioni Monotone e Limiti Notevoli]]", "[[Lezione 21 - Teoremi di Bolzano e Proprieta Topologiche per Successioni]]", "[[Lezione 22 - Valori Intermedi Punti Fissi e Teorema di Bolzano-Weierstrass]]", "[[Lezione 23 - Insiemi Compatti Teorema di Weierstrass e Successioni per Ricorrenza]]", "[[Lezione 24 - Serie Numeriche I Definizioni Proprieta e Serie Geometrica]]", "[[Lezione 25 - Serie Numeriche II Serie Resto e Criteri di Confronto]]", "[[Lezione 26 - Serie Numeriche III Criteri della Radice e del Rapporto e Condensazione di Cauchy]]", "[[Lezione 27 - Serie Numeriche IV Criterio di Leibniz Convergenza Assoluta e Serie Esponenziale]]", "[[Lezione 28 - La Derivata I Definizione Proprieta e Derivate Elementari I]]", "[[Lezione 29 - La Derivata II Regole di Derivazione e Derivate Elementari II]]", "[[Lezione 30 - Teoremi di Fermat Rolle e Lagrange e Accrescimenti Finiti]]", "[[Lezione 31 - Conseguenze del Teorema di Lagrange Monotonia Estremi Locali e Criterio di Derivabilita]]", "[[Assiomi, proposizioni ecc...]]", "[[University]]"]
-aliases: ["Dimostrazioni", "Dimostrazioni Fondamenti di Matematica", "Raccolta Dimostrazioni Lezioni 1-31"]
-source: ["Lezione 1.pdf", "Lezione 2.pdf", "Lezione 3.pdf", "Lezione 4.pdf", "Lezione 5.pdf", "Lezione 6.pdf", "Lezione 7.pdf", "Lezione 8.pdf", "Lezione 9.pdf", "Lezione 10.pdf", "Lezione 11.pdf", "Lezione 12.pdf", "Lezione 13.pdf", "Lezione 14.pdf", "Lezione 15.pdf", "Lezione 17.pdf", "Lezione 18.pdf", "Lezione 19.pdf", "Lezione 20.pdf", "Lezione 21.pdf", "Lezione 22.pdf", "Lezione 23.pdf", "Lezione 24.pdf", "Lezione 25.pdf", "Lezione 26.pdf", "Lezione 27.pdf", "Lezione 28.pdf", "Lezione 29.pdf", "Lezione 30.pdf", "Lezione 31.pdf"]
+related: ["[[Lezione 1 - Logica delle Proposizioni e dei Predicati]]", "[[Lezione 2 - Teoria Assiomatica degli Insiemi]]", "[[Lezione 3 - Relazioni e Funzioni I]]", "[[Lezione 4 - Funzioni II Proprieta e Invertibilita]]", "[[Lezione 5 - i Numeri Reali e Assioma di Completezza]]", "[[Lezione 6 - Valore Assoluto e Numeri Naturali]]", "[[Lezione 7 - Insiemi Numerici N Z e Q]]", "[[Lezione 8 - Densita Sommatorie e Teorema del Binomio]]", "[[Lezione 9 - Funzioni Reali ed Estremi]]", "[[Lezione 10 - Funzioni Reali II e Funzioni Elementari I]]", "[[Lezione 11 - Funzioni Reali Elementari II]]", "[[Lezione 12 - Limiti I Retta Reale Ampliata e Definizione]]", "[[Lezione 13 - Limiti II Restrizioni Limiti Laterali e Successioni]]", "[[Lezione 14 - Limiti di Successioni e Proprieta Locali]]", "[[Lezione 15 - Proprieta dei Limiti]]", "[[Lezione 17 - Limiti delle Funzioni Composte e Confronto Locale]]", "[[Lezione 18 - Gerarchie di Infiniti e Infinitesimi e Continuita I]]", "[[Lezione 19 - Funzioni Continue e Punti di Discontinuita]]", "[[Lezione 20 - Continuita delle Funzioni Monotone e Limiti Notevoli]]", "[[Lezione 21 - Teoremi di Bolzano e Proprieta Topologiche per Successioni]]", "[[Lezione 22 - Valori Intermedi Punti Fissi e Teorema di Bolzano-Weierstrass]]", "[[Lezione 23 - Insiemi Compatti Teorema di Weierstrass e Successioni per Ricorrenza]]", "[[Lezione 24 - Serie Numeriche I Definizioni Proprieta e Serie Geometrica]]", "[[Lezione 25 - Serie Numeriche II Serie Resto e Criteri di Confronto]]", "[[Lezione 26 - Serie Numeriche III Criteri della Radice e del Rapporto e Condensazione di Cauchy]]", "[[Lezione 27 - Serie Numeriche IV Criterio di Leibniz Convergenza Assoluta e Serie Esponenziale]]", "[[Lezione 28 - La Derivata I Definizione Proprieta e Derivate Elementari I]]", "[[Lezione 29 - La Derivata II Regole di Derivazione e Derivate Elementari II]]", "[[Lezione 30 - Teoremi di Fermat Rolle e Lagrange e Accrescimenti Finiti]]", "[[Lezione 31 - Conseguenze del Teorema di Lagrange Monotonia Estremi Locali e Criterio di Derivabilita]]", "[[Lezione 32 - Asintoti Derivate di Ordine Superiore e Introduzione alle Funzioni Convesse]]", "[[Assiomi, proposizioni ecc...]]", "[[University]]"]
+aliases: ["Dimostrazioni", "Dimostrazioni Fondamenti di Matematica", "Raccolta Dimostrazioni Lezioni 1-32"]
+source: ["Lezione 1.pdf", "Lezione 2.pdf", "Lezione 3.pdf", "Lezione 4.pdf", "Lezione 5.pdf", "Lezione 6.pdf", "Lezione 7.pdf", "Lezione 8.pdf", "Lezione 9.pdf", "Lezione 10.pdf", "Lezione 11.pdf", "Lezione 12.pdf", "Lezione 13.pdf", "Lezione 14.pdf", "Lezione 15.pdf", "Lezione 17.pdf", "Lezione 18.pdf", "Lezione 19.pdf", "Lezione 20.pdf", "Lezione 21.pdf", "Lezione 22.pdf", "Lezione 23.pdf", "Lezione 24.pdf", "Lezione 25.pdf", "Lezione 26.pdf", "Lezione 27.pdf", "Lezione 28.pdf", "Lezione 29.pdf", "Lezione 30.pdf", "Lezione 31.pdf", "Lezione 32.pdf"]
 title: "Dimostrazioni"
 date: '2026-10-15'
-updated: '2026-11-24T09:45'
+updated: '2026-12-09T13:25'
 tags: [education/university, education/matematica, education/dimostrazioni]
-summary: "Compendio integrale e rigoroso di tutte le dimostrazioni matematiche svolte nel corso di Fondamenti di Matematica dalla Lezione 1 alla Lezione 31."
+summary: "Compendio integrale e rigoroso di tutte le dimostrazioni matematiche svolte nel corso di Fondamenti di Matematica dalla Lezione 1 alla Lezione 32."
 ---
 [[Home MOC|Home]] / [[Education & Learning]] / [[University]] / [[Dimostrazioni]]
 
 # Dimostrazioni
 
-Raccolta esaustiva di tutte le dimostrazioni analitiche e algebriche svolte nelle Lezioni da 1 a 31 del corso di Fondamenti di Matematica, articolate con passaggi logico-deduttivi formali, esplicitazione delle ipotesi e verifica delle tesi.
+Raccolta esaustiva di tutte le dimostrazioni analitiche e algebriche svolte nelle Lezioni da 1 a 32 del corso di Fondamenti di Matematica, articolate con passaggi logico-deduttivi formali, esplicitazione delle ipotesi e verifica delle tesi.
 
 ---
 
@@ -2771,5 +2771,131 @@ Sia $x \in I_{x_0}^- = \{t \in I \mid t < x_0\}$. Allora $[x, x_0] \subset I$, $
 $$\frac{f(x) - f(x_0)}{x - x_0} = f'(c(x))$$
 Resta così definita una funzione $c: I_{x_0}^- \to I_{x_0}^-$ tale che $x < c(x) < x_0$ per ogni $x \in I_{x_0}^-$. Per il teorema dei carabinieri si ha $\lim_{x \to x_0^-} c(x) = x_0$ (con $c(x) < x_0$). Poiché per ipotesi $\lim_{t \to x_0^-} f'(t) = \ell$, dal teorema sui limiti delle funzioni composte discende:
 $$\lim_{x \to x_0^-} \frac{f(x) - f(x_0)}{x - x_0} = \lim_{x \to x_0^-} f'(c(x)) = \ell$$
+
+$$\blacksquare$$
+
+---
+
+## Lezione 32: Asintoti, Derivate di Ordine Superiore e Introduzione alle Funzioni Convesse
+
+### Proposizione 1.3: Caratterizzazione degli Asintoti a Destra e a Sinistra
+>[!important] Enunciato
+>Sia $f: A \to \mathbb{R}$ definita in un insieme $A$ non limitato superiormente (risp. inferiormente). La retta $y = mx + q$ è un asintoto a destra (risp. a sinistra) per il grafico di $f$ se e solo se:
+>$$\lim_{x \to +\infty} \frac{f(x)}{x} = m \qquad \text{e} \qquad \lim_{x \to +\infty} \bigl(f(x) - mx\bigr) = q$$
+>(risp. con $x \to -\infty$).
+
+**Dimostrazione:**
+Trattiamo il caso dell'asintoto a destra ($x \to +\infty$); il caso a sinistra ($x \to -\infty$) è del tutto analogo.
+La seconda condizione $\lim_{x \to +\infty} (f(x) - mx) = q$ è immediatamente equivalente alla definizione di asintoto (1):
+$$\lim_{x \to +\infty} \bigl(f(x) - (mx + q)\bigr) = 0 \iff \lim_{x \to +\infty} \bigl(f(x) - mx\bigr) = q$$
+Pertanto la sufficienza ($\Longleftarrow$) è immediata. Per la necessità ($\implies$), supponiamo che valga la (1), e quindi $\lim_{x \to +\infty} (f(x) - mx) = q \in \mathbb{R}$. Dividendo per $x$:
+$$\lim_{x \to +\infty} \left(\frac{f(x)}{x} - m\right) = \lim_{x \to +\infty} \frac{f(x) - mx}{x} = \frac{q}{+\infty} = 0$$
+da cui segue subito:
+$$\lim_{x \to +\infty} \frac{f(x)}{x} = m$$
+
+$$\blacksquare$$
+
+### Disuguaglianza Geometrico-Aritmetica (G-A) per $n = 2$ (Algebrica e Geometrica)
+>[!important] Enunciato
+>Per ogni coppia di numeri reali positivi $a_1, a_2 > 0$ vale:
+>$$\sqrt{a_1 \cdot a_2} \le \frac{a_1 + a_2}{2}$$
+>con uguaglianza se e solo se $a_1 = a_2$.
+
+**Dimostrazione:**
+- **Dimostrazione algebrica:** Poiché il quadrato di un numero reale è sempre non negativo, si ha:
+$$0 \le (\sqrt{a_1} - \sqrt{a_2})^2 = a_1 + a_2 - 2\sqrt{a_1 a_2}$$
+  Portando $2\sqrt{a_1 a_2}$ a primo membro e dividendo per $2$ si ottiene $\sqrt{a_1 a_2} \le \frac{a_1 + a_2}{2}$. Inoltre vale l'uguaglianza se e solo se $(\sqrt{a_1} - \sqrt{a_2})^2 = 0 \iff \sqrt{a_1} = \sqrt{a_2} \iff a_1 = a_2$.
+- **Dimostrazione geometrica (Esempio 3.2):** Consideriamo una semicirconferenza di diametro $a + b$ (con $a, b > 0$) e raggio $r = \frac{a + b}{2}$. Innalzando la perpendicolare al diametro nel punto che lo divide nei due segmenti $a$ e $b$ fino a incontrare la semicirconferenza, si ottiene un segmento di lunghezza $c$ che costituisce l'altezza relativa all'ipotenusa del triangolo rettangolo inscritto. Per similitudine dei due triangoli rettangoli (secondo teorema di Euclide) vale la proporzione:
+$$a : c = c : b \iff \frac{a}{c} = \frac{c}{b} \iff c^2 = a \cdot b \iff c = \sqrt{a \cdot b}$$
+  Poiché l'altezza $c$ di un triangolo inscritto in una semicirconferenza non supera il raggio $r$, segue geometricamente:
+$$c \le r = \frac{a + b}{2}$$
+
+$$\blacksquare$$
+
+### Disuguaglianza di Jensen per $n$ Termini (Induzione di Cauchy-Jensen)
+>[!important] Enunciato
+>Sia $f: I \to \mathbb{R}$ una funzione definita su un intervallo $I$ tale che:
+>$$\forall a_1, a_2 \in I : \quad f\left(\frac{a_1 + a_2}{2}\right) \le \frac{1}{2}f(a_1) + \frac{1}{2}f(a_2) \tag{5}$$
+>Allora per ogni $n \in \mathbb{N}^*$ e per ogni $a_1, \dots, a_n \in I$ vale:
+>$$f\left(\frac{a_1 + \cdots + a_n}{n}\right) \le \frac{f(a_1) + \cdots + f(a_n)}{n} \tag{6}$$
+
+**Dimostrazione:**
+Replichiamo il metodo di Cauchy (induzione in avanti sulle potenze di $2$ seguita da discesa all'indietro per un qualunque $n \in \mathbb{N}^*$).
+
+1. **Passo 1 (Induzione su $k \in \mathbb{N}$ per $n = 2^k$):**
+   Per $k = 0$ ($n = 1$) la (6) è un'identità banale; per $k = 1$ ($n = 2$) coincide con l'ipotesi (5).
+   Supponiamo che la (6) valga per $n = 2^k$ e proviamola per $2^{k+1} = 2n$. Dati $a_1, \dots, a_{2n} \in I$, applicando prima la (5) e poi l'ipotesi induttiva su ciascuna metà si ottiene:
+$$f\left(\frac{a_1 + \cdots + a_n + a_{n+1} + \cdots + a_{2n}}{2n}\right) = f\left(\frac{1}{2}\left(\frac{a_1 + \cdots + a_n}{n}\right) + \frac{1}{2}\left(\frac{a_{n+1} + \cdots + a_{2n}}{n}\right)\right)$$
+$$\le \frac{1}{2} f\left(\frac{a_1 + \cdots + a_n}{n}\right) + \frac{1}{2} f\left(\frac{a_{n+1} + \cdots + a_{2n}}{n}\right)$$
+$$\le \frac{1}{2} \frac{f(a_1) + \cdots + f(a_n)}{n} + \frac{1}{2} \frac{f(a_{n+1}) + \cdots + f(a_{2n})}{n} = \frac{f(a_1) + \cdots + f(a_{2n})}{2n}$$
+   Dunque la (6) vale per ogni potenza di $2$.
+
+2. **Passo 2 (Discesa a un qualunque $n \in \mathbb{N}^*$):**
+   Sia $n \in \mathbb{N}^*$ arbitrario e scegliamo $m = 2^k$ con $m > n$. Definiamo i restanti $m - n$ termini $a_{n+1}, \dots, a_m$ tutti uguali alla media aritmetica dei primi $n$:
+$$\forall i = n + 1, \dots, m : \quad a_i = \frac{a_1 + \cdots + a_n}{n} \in I$$
+   Con tale scelta la media degli $m$ termini coincide con la media dei primi $n$ termini:
+$$\frac{a_1 + \cdots + a_n + a_{n+1} + \cdots + a_m}{m} = \frac{a_1 + \cdots + a_n + (m - n)\frac{a_1 + \cdots + a_n}{n}}{m} = \frac{a_1 + \cdots + a_n}{n}$$
+   Applicando la (6) agli $m = 2^k$ termini $a_1, \dots, a_m$ (già dimostrata nel Passo 1):
+$$f\left(\frac{a_1 + \cdots + a_n}{n}\right) = f\left(\frac{a_1 + \cdots + a_n + a_{n+1} + \cdots + a_m}{m}\right)$$
+$$\le \frac{f(a_1) + \cdots + f(a_n) + f(a_{n+1}) + \cdots + f(a_m)}{m} = \frac{f(a_1) + \cdots + f(a_n)}{m} + \frac{m - n}{m} f\left(\frac{a_1 + \cdots + a_n}{n}\right)$$
+   Sottraendo $\frac{m - n}{m} f\left(\frac{a_1 + \cdots + a_n}{n}\right)$ da entrambi i membri:
+$$\frac{n}{m} f\left(\frac{a_1 + \cdots + a_n}{n}\right) \le \frac{f(a_1) + \cdots + f(a_n)}{m}$$
+   Moltiplicando per $\frac{m}{n} > 0$ si conclude la (6) per ogni $n \in \mathbb{N}^*$. *(Applicata a $f(x) = -\log x$, la stessa prova stabilisce la disuguaglianza (G-A) per ogni $n \in \mathbb{N}^*$.)*
+
+$$\blacksquare$$
+
+### Estensione della Disuguaglianza di Jensen alle Medie Pesate (Funzioni Continue)
+>[!important] Enunciato
+>Sia $f: I \to \mathbb{R}$ una funzione **continua** su un intervallo $I$ che verifica la disuguaglianza di Jensen al punto medio (5). Allora per ogni $a_1, a_2 \in I$ e ogni $t_1, t_2 \in [0, 1]$ con $t_1 + t_2 = 1$ vale:
+>$$f(t_1 a_1 + t_2 a_2) \le t_1 f(a_1) + t_2 f(a_2) \tag{8}$$
+
+**Dimostrazione:**
+1. **Caso di pesi razionali:** Siano $r_1, r_2 \in ]0, 1[ \cap \mathbb{Q}$ con $r_1 + r_2 = 1$. Possiamo esprimerli con un denominatore comune $n \in \mathbb{N}^*$:
+$$r_1 = \frac{m_1}{n}, \qquad r_2 = \frac{m_2}{n} \qquad \text{con } m_1, m_2 \in \mathbb{N}^* \text{ e } m_1 + m_2 = n$$
+   Applicando la disuguaglianza di Jensen per $n$ termini (6) scegliendo $m_1$ copie di $a_1$ e $m_2$ copie di $a_2$:
+$$f(r_1 a_1 + r_2 a_2) = f\left(\frac{m_1 a_1 + m_2 a_2}{n}\right) = f\left(\frac{\overbrace{a_1 + \cdots + a_1}^{m_1 \text{ volte}} + \overbrace{a_2 + \cdots + a_2}^{m_2 \text{ volte}}}{n}\right)$$
+$$\le \frac{\overbrace{f(a_1) + \cdots + f(a_1)}^{m_1 \text{ volte}} + \overbrace{f(a_2) + \cdots + f(a_2)}^{m_2 \text{ volte}}}{n} = \frac{m_1}{n} f(a_1) + \frac{m_2}{n} f(a_2) = r_1 f(a_1) + r_2 f(a_2)$$
+   (I casi estremi $r_1 \in \{0, 1\}$ sono banali.)
+
+2. **Passaggio ai pesi reali tramite densità di $\mathbb{Q}$ e continuità di $f$:** Siano ora $t_1, t_2 \in [0, 1]$ con $t_1 + t_2 = 1$. Per la densità di $\mathbb{Q}$ in $\mathbb{R}$, esiste una successione $(r_k^{(2)})_{k \in \mathbb{N}}$ con $r_k^{(2)} \in [0, 1] \cap \mathbb{Q}$ tale che $r_k^{(2)} \to t_2$ per $k \to +\infty$. Definiamo $r_k^{(1)} = 1 - r_k^{(2)} \in [0, 1] \cap \mathbb{Q}$, sicché $r_k^{(1)} \to 1 - t_2 = t_1$ per $k \to +\infty$.
+   Allora $r_k^{(1)} a_1 + r_k^{(2)} a_2 \to t_1 a_1 + t_2 a_2$ per $k \to +\infty$ ed essendo $f$ continua su $I$:
+$$\lim_{k \to +\infty} f\bigl(r_k^{(1)} a_1 + r_k^{(2)} a_2\bigr) = f(t_1 a_1 + t_2 a_2)$$
+   D'altra parte, per il Passo 1 vale per ogni $k \in \mathbb{N}$:
+$$f\bigl(r_k^{(1)} a_1 + r_k^{(2)} a_2\bigr) \le r_k^{(1)} f(a_1) + r_k^{(2)} f(a_2)$$
+   dove il membro destro converge a $t_1 f(a_1) + t_2 f(a_2)$ per $k \to +\infty$. Applicando il teorema di prolungamento delle disuguaglianze si ottiene:
+$$f(t_1 a_1 + t_2 a_2) \le t_1 f(a_1) + t_2 f(a_2)$$
+
+$$\blacksquare$$
+
+### Complementi (Sezione 4): Formula della Distanza Punto-Retta nel Piano Euclideo
+>[!important] Enunciato
+>Nel piano euclideo, dati un punto $P_0 = (x_0, y_0)$ e una retta $r: ax + by + c = 0$ (con $(a, b) \neq (0, 0)$), vale:
+>$$\operatorname{dist}(P_0, r) = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}} \tag{9}$$
+
+**Dimostrazione:**
+Se $P_0 \in r$, entrambi i membri valgono $0$ e la (9) è banale. Supponiamo $P_0 \notin r$.
+- **Caso $a = 0$ (retta parallela all'asse $x$):** l'equazione è $y = -c/b$ ($b \neq 0$) e dunque:
+$$\operatorname{dist}(P_0, r) = \left|y_0 - \left(-\frac{c}{b}\right)\right| = \frac{|by_0 + c|}{|b|} = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$$
+- **Caso $b = 0$ (retta parallela all'asse $y$):** analogo al caso precedente con $x = -c/a$.
+- **Caso generale $a \neq 0$ e $b \neq 0$ — Prima dimostrazione (via geometrica):**
+  In un triangolo rettangolo di cateti $\ell_1, \ell_2$ e altezza $h$ relativa all'ipotenusa $\sqrt{\ell_1^2 + \ell_2^2}$, esprimendo l'area in due modi si ha:
+$$\frac{\ell_1 \cdot \ell_2}{2} = \frac{\sqrt{\ell_1^2 + \ell_2^2} \cdot h}{2} \implies \frac{1}{h} = \frac{\sqrt{\ell_1^2 + \ell_2^2}}{\ell_1 \ell_2} = \sqrt{\frac{1}{\ell_1^2} + \frac{1}{\ell_2^2}} \tag{11}$$
+  Costruiamo i punti $P_1(x_1, y_0)$ e $P_2(x_0, y_2)$ di intersezione della retta $r$ con le parallele rispettivamente all'asse $x$ ($y = y_0$) e all'asse $y$ ($x = x_0$) passanti per $P_0$:
+$$x_1 = -\frac{by_0 + c}{a}, \qquad y_2 = -\frac{ax_0 + c}{b}$$
+  I cateti del triangolo rettangolo $P_0 P_1 P_2$ misurano:
+$$\ell_1 = |x_0 - x_1| = \left|x_0 + \frac{by_0 + c}{a}\right| = \frac{|ax_0 + by_0 + c|}{|a|}, \qquad \ell_2 = |y_0 - y_2| = \left|y_0 + \frac{ax_0 + c}{b}\right| = \frac{|ax_0 + by_0 + c|}{|b|}$$
+  Poiché $\operatorname{dist}(P_0, r) = h$ è l'altezza relativa all'ipotenusa $P_1 P_2$, sostituendo nella (11) si ottiene:
+$$\frac{1}{\operatorname{dist}(P_0, r)} = \sqrt{\frac{1}{\ell_1^2} + \frac{1}{\ell_2^2}} = \sqrt{\frac{a^2}{|ax_0 + by_0 + c|^2} + \frac{b^2}{|ax_0 + by_0 + c|^2}} = \frac{\sqrt{a^2 + b^2}}{|ax_0 + by_0 + c|}$$
+  da cui, passando ai reciproci, segue la (9).
+
+- **Caso generale — Seconda dimostrazione (via analitica):**
+  La retta $s$ passante per $P_0(x_0, y_0)$ e perpendicolare a $r: ax + by + c = 0$ ha equazione $s: b(x - x_0) - a(y - y_0) = 0$. Il punto $P(x, y) = r \cap s$ soddisfa il sistema:
+$$\begin{cases} ax + by + c = 0 \\ b(x - x_0) - a(y - y_0) = 0 \end{cases} \iff \begin{cases} a(x - x_0) + b(y - y_0) = -(ax_0 + by_0 + c) \\ b(x - x_0) - a(y - y_0) = 0 \end{cases}$$
+  Osserviamo che $\operatorname{dist}(P_0, r) = \operatorname{dist}(P_0, P) = \sqrt{(x - x_0)^2 + (y - y_0)^2}$. Elevando al quadrato ambo i membri di entrambe le equazioni del sistema:
+$$\begin{cases} a^2(x - x_0)^2 + b^2(y - y_0)^2 + 2ab(x - x_0)(y - y_0) = (ax_0 + by_0 + c)^2 \\ b^2(x - x_0)^2 + a^2(y - y_0)^2 - 2ab(x - x_0)(y - y_0) = 0 \end{cases}$$
+  Sommando membro a membro, i doppi prodotti si elidono e si ottiene:
+$$(a^2 + b^2)\bigl[(x - x_0)^2 + (y - y_0)^2\bigr] = (ax_0 + by_0 + c)^2$$
+  Dividendo per $a^2 + b^2 > 0$ ed estraendo la radice quadrata si ottiene infine:
+$$\operatorname{dist}(P_0, r) = \sqrt{(x - x_0)^2 + (y - y_0)^2} = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$$
 
 $$\blacksquare$$
