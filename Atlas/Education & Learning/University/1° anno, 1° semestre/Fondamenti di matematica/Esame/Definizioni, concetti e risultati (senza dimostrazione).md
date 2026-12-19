@@ -9,7 +9,7 @@ tags:
   - definizioni
   - teoria
 ---
-
+ 
 # Definizioni, concetti e risultati (senza dimostrazione)
 
 > [!info] Convenzioni notazionali del corso (Prof. Saverio Salzo)
