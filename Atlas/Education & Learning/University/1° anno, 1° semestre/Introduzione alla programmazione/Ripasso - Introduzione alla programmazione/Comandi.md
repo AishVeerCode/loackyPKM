@@ -2,14 +2,14 @@
 status: permanent
 type: reference
 area: education
-related: ["[[Lezione 1 - Introduzione a Python ed Espressioni Numeriche]]", "[[Lezione 2 - Variabili Assegnazione Input e Output]]", "[[Lezione 3 - Stringhe Metodi e Slicing]]", "[[Lezione 4 - Ciclo For Sequenze e Variabili Accumulatore]]", "[[Lezione 5 - Condizioni e Istruzione If]]", "[[Lezione 6 - Funzioni Parametri Scope ed Esercizi Algoritmici]]", "[[Lezione 7 - Ciclo While Iterazioni Indefinite e Sentinella]]", "[[Lezione 8.1 - Istruzioni Break e Continue nei Cicli]]", "[[Lezione 8.2 - Tipologie ed Individuazione degli Errori]]", "[[Lezione 9 - Liste Sequenze Mutabili e Operazioni]]", "[[Lezione 10 - Modello di Memoria Stack Heap e Oggetti Mutabili]]", "[[Lezione 11 - Tuple Argomenti Variabili e Insiemi]]", "[[Lezione 12 - File di Testo Lettura Scrittura e Formato CSV]]", "[[Lezione 13 - Dizionari Coppie Chiave Valore e Strutture Complesse]]", "[[Teoria di programmazione]]", "[[University]]"]
-aliases: ["Comandi", "Comandi Python", "Prontuario Sintassi Lezioni 1-13"]
-source: ["Lezione 1 - Introduzione.ipynb", "Lezione 2 - Variabili.ipynb", "Lezione 3 - Stringhe.ipynb", "Lezione 4 - Ciclo 'for'.ipynb", "Lezione 5 - Commandi if.ipynb", "Lezione 6 - Funzioni.ipynb", "Lezione 7 - Ciclo 'while'.ipynb", "Lezione 8.1 - Break and Continue.ipynb", "Lezione 8.2 - Error Correction.ipynb", "Lezione 9 - Liste.ipynb", "Lezione 10 - Memoria Notebook.ipynb", "Lezione 11 - Tuple_Insiemi.ipynb", "Lezione 12 - File.ipynb", "Lezione 13 - Dizionari.ipynb"]
+related: ["[[Lezione 1 - Introduzione a Python ed Espressioni Numeriche]]", "[[Lezione 2 - Variabili Assegnazione Input e Output]]", "[[Lezione 3 - Stringhe Metodi e Slicing]]", "[[Lezione 4 - Ciclo For Sequenze e Variabili Accumulatore]]", "[[Lezione 5 - Condizioni e Istruzione If]]", "[[Lezione 6 - Funzioni Parametri Scope ed Esercizi Algoritmici]]", "[[Lezione 7 - Ciclo While Iterazioni Indefinite e Sentinella]]", "[[Lezione 8.1 - Istruzioni Break e Continue nei Cicli]]", "[[Lezione 8.2 - Tipologie ed Individuazione degli Errori]]", "[[Lezione 9 - Liste Sequenze Mutabili e Operazioni]]", "[[Lezione 10 - Modello di Memoria Stack Heap e Oggetti Mutabili]]", "[[Lezione 11 - Tuple Argomenti Variabili e Insiemi]]", "[[Lezione 12 - File di Testo Lettura Scrittura e Formato CSV]]", "[[Lezione 13 - Dizionari Coppie Chiave Valore e Strutture Complesse]]", "[[Lezione 14.1 - Espressioni Regolari Pattern Matching e Modulo re]]", "[[Lezione 14.2 - Espressioni Regolari Versione Essenziale ed Esercitazione]]", "[[Lezione 14.3 - Caratteri Speciali Quantificatori e Sequenze di Escape]]", "[[Lezione 15 - Gestione delle Eccezioni Try Except e Raise]]", "[[Teoria di programmazione]]", "[[University]]"]
+aliases: ["Comandi", "Comandi Python", "Prontuario Sintassi Lezioni 1-15"]
+source: ["Lezione 1 - Introduzione.ipynb", "Lezione 2 - Variabili.ipynb", "Lezione 3 - Stringhe.ipynb", "Lezione 4 - Ciclo 'for'.ipynb", "Lezione 5 - Commandi if.ipynb", "Lezione 6 - Funzioni.ipynb", "Lezione 7 - Ciclo 'while'.ipynb", "Lezione 8.1 - Break and Continue.ipynb", "Lezione 8.2 - Error Correction.ipynb", "Lezione 9 - Liste.ipynb", "Lezione 10 - Memoria Notebook.ipynb", "Lezione 11 - Tuple_Insiemi.ipynb", "Lezione 12 - File.ipynb", "Lezione 13 - Dizionari.ipynb", "Lezione 14.1 - EspressioniRegolari.ipynb", "Lezione 14.2 - EspressioniRegolariLight.ipynb", "Lezione 14.3 - CaratteriSpeciali.ipynb", "Lezione 15 - Eccezioni.ipynb"]
 title: "Comandi"
 date: '2026-10-15'
-updated: '2026-11-30T14:51'
+updated: '2026-12-19T22:50'
 tags: [education/university, education/programmazione, education/comandi]
-summary: "Prontuario del codice, della sintassi e dei comandi Python utilizzati nelle lezioni da 1 a 13 senza commenti esplicativi."
+summary: "Prontuario del codice, della sintassi e dei comandi Python utilizzati nelle lezioni da 1 a 15 senza commenti esplicativi."
 ---
 
 [[Home MOC|Home]] / [[Education & Learning]] / [[University]] / [[Comandi]]
@@ -2380,4 +2380,568 @@ def infoContatto(file, nome, campo):
         if nome in nome_completo:
             ris.append([nome_completo, contatto.get(campo, "")])
     return ris
+```
+
+---
+
+## Lezione 14.1
+
+```python
+import re
+from re import *
+```
+
+```python
+re.match(pattern, string, flags=0)
+re.search(pattern, string, flags=0)
+re.findall(pattern, string, flags=0)
+re.finditer(pattern, string, flags=0)
+re.sub(pattern, repl, string, count=0, flags=0)
+```
+
+```python
+re.DOTALL
+re.IGNORECASE
+re.MULTILINE
+re.search(pattern, string, flags=re.IGNORECASE | re.MULTILINE)
+re.search(pattern, string, re.IGNORECASE | re.MULTILINE)
+```
+
+```python
+m.group()
+m.group(0)
+m.group(1)
+m.start()
+m.end()
+m.span()
+```
+
+```python
+s = r'\nprova\n'
+s1 = '\nprova\n'
+print('La stringa s è lunga:', len(s), 'e vale:\n', s)
+print('La stringa s1 è lunga:', len(s1), 'e vale:\n', s1)
+```
+
+```python
+import re
+s = 'piedistallo'
+m = re.search('a.*o', s)
+print(m)
+if m:
+    print(s[m.span()[0]:m.span()[1]])
+```
+
+```python
+import re
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342'
+pattern = 'Mario'
+m = re.search(pattern, elenco)
+if m:
+    print("trovato: " + m.group())
+    print("trovato:", elenco[m.span()[0]:m.span()[1]])
+else:
+    print("non trovato")
+```
+
+```python
+import re
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342'
+pattern = 'Mario[a-zA-Z0-9 ]*'
+m = re.search(pattern, elenco)
+pattern = 'Mario[^-]*'
+m = re.search(pattern, elenco)
+```
+
+```python
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342'
+pattern = '(Mario) ([A-Z][a-z]*) ([0-9]*)'
+m = re.search(pattern, elenco)
+if m:
+    print("nome: " + m.group(1))
+    print("cognome: " + m.group(2))
+    print("telefono: " + m.group(3))
+print('Gruppo 0:', m.group(0))
+```
+
+```python
+import re
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342'
+pattern = '([A-Z][a-z]*) ([A-Z][a-z]*) ([0-9]*)'
+mn = re.finditer(pattern, elenco)
+for m in mn:
+    print('nome: ' + m.group(1) + ' ' 'cognome: ' + m.group(2) + ' ' 'telefono: ' + m.group(3))
+```
+
+```python
+import re
+s1 = 'appallottolato'
+m = re.search('a[a-z]*l', s1)
+m = re.search('a[a-z]*?l', s1)
+```
+
+```python
+import re
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342 - Gemma Neri 82342342'
+pattern = r'([A-Z][a-z]*) ([A-Z][a-z]*) ([0-9]*) .* ([A-Z][a-z]*) ([A-Z][a-z]*) \3 ?'
+m = re.search(pattern, elenco)
+if m:
+    print('Nome:', m.group(1), ' ', 'Cognome:', m.group(2))
+    print('Nome:', m.group(4), ' ', 'Cognome:', m.group(5))
+```
+
+```python
+import re
+testo = open("I_Malavoglia_soloTesto.txt", encoding="UTF-8").read()
+l = re.findall(r'\b\w+\b', testo, re.IGNORECASE)
+l = re.findall(r'\ba\w*a\b', testo, re.IGNORECASE)
+ris1 = re.search(r'^(\w).*?\1', testo, re.IGNORECASE)
+l = re.findall(r'^(\w)(.*?\1)', testo, re.IGNORECASE | re.MULTILINE)
+ris2 = re.search(r'^([aeiou]).*?\1\.\n', testo, re.IGNORECASE | re.MULTILINE)
+ris3 = re.findall(r'^([aeiou])(.*\1\.\n)', testo, re.IGNORECASE | re.MULTILINE)
+ris4 = re.finditer(r'^([aeiou]).*\1\.\n', testo, re.IGNORECASE | re.MULTILINE)
+```
+
+```python
+import re
+filein = open('prova.py', encoding='UTF-8')
+fileout = open('nuovoprova2.py', 'w', encoding='UTF-8')
+pattern = 'print (.*)(\n?)'
+repl = r'print(\1)\2'
+for riga in filein:
+    if 'print' in riga:
+        nuova = re.sub(pattern, repl, riga)
+        fileout.write(nuova)
+    else:
+        fileout.write(riga)
+filein.close()
+fileout.close()
+```
+
+```python
+def trovaParole(file):
+    import re
+    f = open(file, encoding='UTF-8')
+    testo = f.read()
+    f.close()
+    pattern = r'\b(\w)\w*\b\W*\b\1\w*\b'
+    ris = re.search(pattern, testo, re.IGNORECASE)
+    return ris
+```
+
+```python
+def trovaParole2(file):
+    import re
+    f = open(file, encoding='UTF-8')
+    testo = f.read()
+    f.close()
+    pattern = r'\b(\w)(\w*\b\W*\b\1){2}\w*\b'
+    ris = re.finditer(pattern, testo, re.IGNORECASE)
+    return ris
+```
+
+```python
+def trovaParole3(file, c):
+    import re
+    f = open(file, encoding='UTF-8')
+    testo = f.read()
+    f.close()
+    pattern = r'\b' + c + r'\w*\b\W*\b' + c + r'\w*\b\W*\b' + c + r'\w*\b'
+    ris = re.search(pattern, testo, re.IGNORECASE)
+    return ris
+```
+
+```python
+def trovaParole4(file, c, n):
+    import re
+    f = open(file, encoding='UTF-8')
+    testo = f.read()
+    f.close()
+    pattern = r'\b' + c + (r'\w*\b\W*\b' + c) * (n - 1) + r'\w*\b'
+    ris = re.search(pattern, testo, re.IGNORECASE)
+    return ris
+```
+
+```python
+import re
+def listaRighe(file):
+    filein = open(file, encoding='UTF-8')
+    pattern = r'^(\w).*\1\.?$'
+    lista = []
+    for riga in filein:
+        rigaPulita = riga.strip()
+        if re.search(pattern, rigaPulita, re.IGNORECASE):
+            lista.append(rigaPulita)
+    filein.close()
+    return lista
+```
+
+```python
+import re
+def conta(file):
+    f = open(file, "r", encoding="UTF-8")
+    testo = f.read()
+    f.close()
+    regex = r'(\b(\w)\w*(\2)\b)\W*\b\1\w*(\w)\b\W*\b\2\w*\b'
+    ris = re.findall(regex, testo, re.IGNORECASE)
+    return len(ris)
+```
+
+```python
+import re
+def conta2(file):
+    f = open(file, "r", encoding="UTF-8")
+    testo = f.read()
+    f.close()
+    regex = r'\b\w*(\w)\w*(\w)\w*\b\W*\b\w*\1\w*\2\w*\b'
+    ris = re.findall(regex, testo, re.IGNORECASE)
+    return len(ris)
+```
+
+```python
+pattern1 = '[0-9][0-9]/[0-9][0-9]/[0-9][0-9][0-9][0-9]'
+pattern2 = '[0-9]?[0-9]/[0-9]?[0-9]/[0-9][0-9][0-9][0-9]'
+pattern3 = '[0-9]?[0-9]/[0-9]?[0-9]/([0-9][0-9])?[0-9][0-9]'
+i = re.finditer(pattern3, testo)
+for m in i:
+    print(m.group())
+```
+
+```python
+import re
+def trovaCF(file):
+    pattern = '[A-Z]{3} ?[A-Z]{3} ?[0-9]{2}([A-Z])([0-9]{2}) ?[A-Z][0-9]{3}[A-Z]'
+    s = open(file).read()
+    l = re.finditer(pattern, s)
+    l_u = []
+    l_d = []
+    mesi = 'ABCDEHLMPRST'
+    for m in l:
+        cf = m.group(0)
+        giorno = int(m.group(2))
+        mese = m.group(1)
+        if (1 <= giorno <= 31) or (41 <= giorno <= 71) and mese in mesi:
+            if giorno <= 31:
+                l_u.append(cf)
+            else:
+                l_d.append(cf)
+    l_u.sort()
+    l_d.sort()
+    return l_u, l_d
+```
+
+```python
+def converti(s):
+    pattern = r'(\d?\d)/(\d?\d)/(\d\d)?(\d\d)'
+    repl = r'\2/\1/\4'
+    return re.sub(pattern, repl, s)
+```
+
+```python
+def oreAmericane(s):
+    coppia = s.split(':')
+    ore = int(coppia[0])
+    minuti = coppia[1]
+    if ore >= 13:
+        oraAm = str(ore - 12)
+        ampm = 'pm'
+    elif ore == 12:
+        oraAm = '12'
+        ampm = 'pm'
+    elif ore == 0:
+        oraAm = '12'
+        ampm = 'am'
+    else:
+        oraAm = str(ore)
+        ampm = 'am'
+    if len(oraAm) == 1:
+        oraAm = '0' + oraAm
+    return oraAm + ':' + minuti + ampm
+
+def month(s):
+    n = int(s)
+    months = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')
+    return months[n - 1]
+
+def day(s):
+    n = int(s[-1])
+    if len(s) > 1:
+        d = s[0]
+    else:
+        d = None
+    if n == 1 and d != '1':
+        return s + 'st'
+    if n == 2 and d != '1':
+        return s + 'nd'
+    if n == 3 and d != '1':
+        return s + 'rd'
+    return s + 'th'
+
+def inglesizza(filein, fileout):
+    f1 = open(filein, encoding='UTF-8')
+    f2 = open(fileout, 'w', encoding='UTF-8')
+    s = f1.read()
+    patternDate = r'(\d?\d)/(\d?\d)/(\d\d)?(\d\d)'
+    patternOre = r'(\d?\d)[:.](\d\d)'
+    for match in re.finditer(patternDate, s):
+        d = day(match.group(1))
+        m = month(match.group(2))
+        if match.group(3) == None:
+            year = '19' + match.group(4)
+        else:
+            year = match.group(3) + match.group(4)
+        nuova = m + ' ' + d + ' ' + year
+        s = s.replace(match.group(), nuova)
+    for match in re.finditer(patternOre, s):
+        nuova = oreAmericane(match.group(1) + ':' + match.group(2))
+        s = s.replace(match.group(), nuova)
+    f2.write(s)
+    f1.close()
+    f2.close()
+```
+
+---
+
+## Lezione 14.2
+
+```python
+import re
+re.search(pattern, testo)
+re.fullmatch(pattern, testo)
+re.findall(pattern, testo)
+re.sub(pattern, rimpiazzo, testo)
+re.split(pattern, testo)
+```
+
+```python
+import re
+print(re.search(r'c.sa', 'la cosa rossa'))
+print(re.search(r'[0-9]', 'pagina 42'))
+print(re.search(r'\d', 'pagina 42'))
+print(re.search(r'[A-Z]', 'roma e Milano'))
+print(re.search(r'[^a-z ]', 'solo lettere e 1 cifra'))
+print(re.search(r'3.14', 'valore 3514'))
+print(re.search(r'3\.14', 'valore 3514'))
+```
+
+```python
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342'
+print(re.search(r'\d+', elenco).group())
+print(re.search(r'Mario [A-Z][a-z]+', elenco).group())
+print(re.search(r'Mario[^-]*', elenco).group())
+print(re.search(r'\d{9}', elenco).group())
+```
+
+```python
+import re
+s = 'esame-aula15_2'
+print(re.search(r'aula\d+_\d', s))
+print(re.fullmatch(r'aula\d+_\d', s))
+print(re.fullmatch(r'esame-aula\d+_\d', s))
+print(re.search(r'^esame', s), re.search(r'^aula', s))
+print(re.fullmatch(r".", "😀"))
+print(re.fullmatch(r"[A-Z]{6}\d{2}[A-Z]\d{2}[A-Z]\d{3}[A-Z]", "SNNLRA68B08H501T"))
+```
+
+```python
+def matricola_valida(m):
+    return re.fullmatch(r'\d{7}', m) is not None
+```
+
+```python
+m = re.search(r'(Mario) ([A-Z][a-z]*) (\d+)', elenco)
+print(m.group(1), m.group(2), m.group(3), m.group())
+
+for s in ['ho un gatto', 'ho due gatti', 'ho un cane', 'ho un pesce']:
+    m = re.search(r'gatt(o|i)|can(e|i)', s)
+    print(s, '->', m.group() if m else None)
+```
+
+```python
+s = 'il 123456789 2302664'
+print(re.search(r'\d{7}', s).group())
+print(re.search(r'\b\d{7}\b', s).group())
+
+s = 'sasso osso giorno'
+print(re.search(r'\b(\w)\w*\1\b', s).group())
+```
+
+```python
+elenco = 'Luca Rossi 2345234 - Mario Bianchi 82342342 - Marco Verdi 342342342'
+print(re.findall(r'\d+', elenco))
+print(re.findall(r'M[a-z]+ [A-Z][a-z]+', elenco))
+print(re.findall(r'([A-Z][a-z]+) [A-Z][a-z]+ \d+', elenco))
+print(re.findall(r'([A-Z][a-z]+) ([A-Z][a-z]+) (\d+)', elenco))
+```
+
+```python
+html = '<b>grassetto</b> e <i>corsivo</i>'
+print(re.findall(r'<.+>', html))
+print(re.findall(r'<[^>]+>', html))
+print(re.findall(r'<.+?>', html))
+```
+
+```python
+s = 'troppi     spazi   in    questa  frase'
+print(re.sub(r'\s+', ' ', s))
+
+s = 'Rossi 2302664, Bianchi 2328416'
+print(re.sub(r'\b\d{7}\b', 'XXXXXXX', s))
+
+s = 'esame il 24/11/2026 e il 15/01/2027'
+print(re.sub(r'(\d{2})/(\d{2})/(\d{4})', r'\3-\2-\1', s))
+
+frutti = 'mele, pere;banane ,  kiwi'
+print(re.split(r'\s*[,;]\s*', frutti))
+```
+
+---
+
+## Lezione 14.3
+
+```python
+import re
+m = re.search(r'\section', '\section')
+print(m)
+m = re.search('\\\\section', '\section')
+print(m)
+m = re.search(r'\\section', '\section')
+print(m)
+```
+
+```python
+r'.'
+r'^'
+r'$'
+r'*'
+r'+'
+r'?'
+r'*?'
+r'+?'
+r'??'
+r'{m}'
+r'{m,n}'
+r'{m,}'
+r'{m,n}?'
+r'[...]'
+r'[^...]'
+r'A|B'
+r'(...)'
+```
+
+---
+
+## Lezione 15
+
+```python
+try:
+    istruzione1
+    istruzione2
+except:
+    istruzione3
+```
+
+```python
+try:
+    istruzione1
+except TipoEccezione1:
+    istruzione2
+except TipoEccezione2:
+    istruzione3
+```
+
+```python
+raise Eccezione("messaggio")
+```
+
+```python
+try:
+    file = 'prova.txt'
+    f = open(file)
+except:
+    print('Non ho trovato il file', file + '.')
+```
+
+```python
+s = input("Inserisci l'indirizzo del file da aprire:")
+aperto = False
+while not aperto:
+    try:
+        f = open(s)
+        aperto = True
+    except:
+        print('Non ho trovato il file', s + '.')
+        s = input("Inserisci nuovamente l'indirizzo del file da aprire:")
+print('Aperto il file', s + '.')
+f.close()
+```
+
+```python
+s = input('Inserisci un intero:')
+intero = False
+while not intero:
+    try:
+        n = int(s)
+        intero = True
+    except:
+        print(s, 'non è un intero.')
+        s = input('Inserisci un intero:')
+print("Hai inserito l'intero", n)
+```
+
+```python
+a = 5
+b = input("Inserisci un valore numerico: ")
+fatto = False
+while not fatto:
+    try:
+        b = int(float(b))
+        res = a / b
+        print("5 / ", b, " = ", res)
+        fatto = True
+    except ZeroDivisionError:
+        print("Attenzione: 5 non può essere diviso per zero.")
+        b = input("Inserisci un nuovo valore numerico: ")
+    except ValueError:
+        print("Attenzione: il valore inserito deve poter essere convertito in un numero intero.")
+        b = input("Inserisci un nuovo valore numerico: ")
+```
+
+```python
+def converti_in_intero(s):
+    f = float(s)
+    i = int(f)
+    if i != f:
+        raise ArithmeticError("Il valore inserito non può essere convertito in un numero intero senza approssimarlo.")
+    return i
+
+a = 5
+b = input("Inserisci un valore intero: ")
+fatto = False
+while not fatto:
+    try:
+        b = converti_in_intero(b)
+        res = a / b
+        print(a, "/", b, " = ", res)
+        fatto = True
+    except ZeroDivisionError:
+        print("Attenzione: 5 non può essere diviso per zero.")
+        b = input("Inserisci un nuovo valore numerico: ")
+    except ValueError:
+        print("Attenzione: il valore inserito non può essere convertito in un numero intero.")
+        b = input("Inserisci un nuovo valore numerico: ")
+    except ArithmeticError:
+        print("Attenzione: il valore inserito non può essere convertito in un numero intero senza approssimarlo.")
+        b = input("Inserisci un nuovo valore numerico: ")
+```
+
+```python
+def lookup_inverso(diz, val):
+    for chiave in diz:
+        if diz[chiave] == val:
+            return chiave
+    raise LookupError('Il valore ' + str(val) + ' non compare nel dizionario.')
+
+d = {'blu': 2, 'bianco': 4, 'rosso': 0}
+print(lookup_inverso(d, 3))
 ```

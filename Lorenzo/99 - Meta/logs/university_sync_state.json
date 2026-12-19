@@ -242,6 +242,22 @@
       "hash": "fbafd391e9613a78477016136c51e2c02bbd4f9f958ddda663d041983d5ddadf",
       "processed_at": "2026-11-30T14:52:02.027016",
       "size": 37454
+    },
+    "Lezione 14.1 - EspressioniRegolari.ipynb": {
+      "hash": "855862464c84c0c94e650c37272e46aeb3a9bcb13876b9046f41ab07871985de",
+      "processed_at": "2026-12-19T22:54:27.917790"
+    },
+    "Lezione 14.2 - EspressioniRegolariLight.ipynb": {
+      "hash": "59da303cbfc1d942532dbe0be07c721899c9246ce150975c81d334d5a251da88",
+      "processed_at": "2026-12-19T22:54:27.917881"
+    },
+    "Lezione 14.3 - CaratteriSpeciali.ipynb": {
+      "hash": "4b73a63e44eedeac9f277eeaea62df472cdbad3b0545310eba60ab427d1523fc",
+      "processed_at": "2026-12-19T22:54:27.917923"
+    },
+    "Lezione 15 - Eccezioni.ipynb": {
+      "hash": "e9932e86edecb6164da38a5c2a5645b62d79407f20763be78725c03f896e27ae",
+      "processed_at": "2026-12-19T22:54:27.917969"
     }
   }
 }
