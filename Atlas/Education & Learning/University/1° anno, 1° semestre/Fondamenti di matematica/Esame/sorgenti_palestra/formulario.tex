@@ -1,0 +1,129 @@
+\section*{Formulario Ufficiale d'Esame (Verificato)}
+\addcontentsline{toc}{section}{Formulario Ufficiale d'Esame (Verificato)}
+\markboth{Formulario Ufficiale d'Esame (Verificato)}{}
+
+Le quattro tabelle seguenti replicano il formulario allegato alla prova scritta di Fondamenti di Matematica, con ogni identità e dominio verificati al 100\% (correggendo i refusi di stampa presenti negli appelli storici, tra cui il denominatore $n$ al posto di $n!$ nello sviluppo di $\log(1+x)$ e le condizioni esplicite sui parametri).
+
+\subsection*{1. Lista dei limiti notevoli}
+\renewcommand{\arraystretch}{1.85}
+\begin{center}
+\small
+\begin{tabular}{@{}r l@{\qquad}r l@{}}
+\toprule
+1. & $\displaystyle \lim_{x \to 0} \frac{\sen x}{x} = 1$ &
+8. & $\displaystyle \lim_{x \to 0} \frac{(1+x)^\alpha - 1}{x} = \alpha \quad (\alpha \in \R)$ \\
+2. & $\displaystyle \lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2}$ &
+9. & $\displaystyle \lim_{x \to +\infty} \frac{a^x}{x^p} = +\infty \quad (a > 1,\; p \in \R)$ \\
+3. & $\displaystyle \lim_{x \to 0} \frac{\tg x}{x} = 1$ &
+10. & $\displaystyle \lim_{x \to -\infty} |x|^p a^x = 0 \quad (a > 1,\; p \in \R)$ \\
+4. & $\displaystyle \lim_{x \to 0} \frac{\log_a(1+x)}{x} = \frac{1}{\log a} \quad (a > 0,\; a \neq 1)$ &
+11. & $\displaystyle \lim_{x \to +\infty} \frac{\log_a x}{x^p} = 0 \quad (a > 0,\; a \neq 1,\; p > 0)$ \\
+5. & $\displaystyle \lim_{x \to 0} \frac{\log(1+x)}{x} = 1$ &
+12. & $\displaystyle \lim_{x \to 0^+} x^p \log_a x = 0 \quad (a > 0,\; a \neq 1,\; p > 0)$ \\
+6. & $\displaystyle \lim_{x \to 0} \frac{a^x - 1}{x} = \log a \quad (a > 0)$ &
+13. & $\displaystyle \lim_{x \to +\infty} \frac{x^x}{a^x} = +\infty \quad (a > 0)$ \\
+7. & $\displaystyle \lim_{x \to 0} \frac{e^x - 1}{x} = 1$ &
+14. & $\displaystyle \lim_{x \to \pm\infty} \left(1 + \frac{1}{x}\right)^x = e, \quad \lim_{x \to 0} (1+x)^{1/x} = e$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{2. Lista delle derivate elementari}
+\begin{center}
+\small
+\begin{tabular}{@{}r l@{\qquad}r l@{}}
+\toprule
+1. & $D(x^p) = p\,x^{p-1} \quad (p \in \R)$ &
+7. & $D(\arcsen x) = \dfrac{1}{\sqrt{1 - x^2}} \quad (x \in \oo{-1}{1})$ \\
+2. & $D(\sen x) = \cos x$ &
+8. & $D(\arccos x) = -\dfrac{1}{\sqrt{1 - x^2}} \quad (x \in \oo{-1}{1})$ \\
+3. & $D(\cos x) = -\sen x$ &
+9. & $D(\arctg x) = \dfrac{1}{1 + x^2} \quad (x \in \R)$ \\
+4. & $D(\tg x) = \dfrac{1}{\cos^2 x} = 1 + \tg^2 x$ &
+10. & $D(\ctg x) = -\dfrac{1}{\sen^2 x} = -(1 + \ctg^2 x)$ \\
+5. & $D(e^x) = e^x, \quad D(a^x) = a^x \log a \quad (a > 0)$ &
+11. & $D(\senh x) = \cosh x, \quad D(\cosh x) = \senh x$ \\
+6. & $D(\log|x|) = \dfrac{1}{x}, \quad D(\log_a x) = \dfrac{1}{x \log a}$ &
+12. & $D(\tgh x) = \dfrac{1}{\cosh^2 x}, \quad D(\settsenh x) = \dfrac{1}{\sqrt{1+x^2}}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{3. Lista degli sviluppi di McLaurin ($x_0 = 0$, per $x \to 0$)}
+\begin{center}
+\small
+\begin{tabular}{@{}r l@{}}
+\toprule
+1. & $\displaystyle e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots + \frac{x^n}{n!} + o(x^n)$ \\
+2. & $\displaystyle \sen x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \dots + (-1)^n \frac{x^{2n+1}}{(2n+1)!} + o(x^{2n+2})$ \\
+3. & $\displaystyle \cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \dots + (-1)^n \frac{x^{2n}}{(2n)!} + o(x^{2n+1})$ \\
+4. & $\displaystyle \log(1+x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \dots + (-1)^{n-1}\frac{x^n}{n} + o(x^n)$ \quad {\footnotesize\textcolor{lodecolor}{(corretto: $n$, non $n!$)}} \\
+5. & $\displaystyle (1+x)^\alpha = 1 + \alpha x + \frac{\alpha(\alpha-1)}{2!}x^2 + \dots + \binom{\alpha}{n}x^n + o(x^n) \quad (\alpha \in \R)$ \\
+6. & $\displaystyle \frac{1}{1-x} = 1 + x + x^2 + \dots + x^n + o(x^n), \qquad \frac{1}{1+x} = 1 - x + x^2 - \dots + (-1)^n x^n + o(x^n)$ \\
+7. & $\displaystyle \arctg x = x - \frac{x^3}{3} + \frac{x^5}{5} - \dots + (-1)^n \frac{x^{2n+1}}{2n+1} + o(x^{2n+2}), \qquad \tg x = x + \frac{x^3}{3} + \frac{2}{15}x^5 + o(x^6)$ \\
+8. & $\displaystyle \senh x = x + \frac{x^3}{3!} + \frac{x^5}{5!} + \dots + \frac{x^{2n+1}}{(2n+1)!} + o(x^{2n+2}), \qquad \cosh x = 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \dots + \frac{x^{2n}}{(2n)!} + o(x^{2n+1})$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{4. Lista degli integrali indefiniti elementari (su ciascun intervallo del dominio)}
+\renewcommand{\arraystretch}{2.05}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}r l@{\quad}r l@{}}
+\toprule
+1. & $\displaystyle \int x^p \dx = \frac{x^{p+1}}{p+1} + C \quad (p \in \R \setminus \{-1\})$ &
+10. & $\displaystyle \int \senh x \dx = \cosh x + C$ \\
+2. & $\displaystyle \int \frac{1}{x} \dx = \log|x| + C$ &
+11. & $\displaystyle \int \cosh x \dx = \senh x + C$ \\
+3. & $\displaystyle \int e^x \dx = e^x + C, \quad \int a^x \dx = \frac{a^x}{\log a} + C$ &
+12. & $\displaystyle \int \frac{1}{\cosh^2 x} \dx = \tgh x + C$ \\
+4. & $\displaystyle \int \sen x \dx = -\cos x + C$ &
+13. & $\displaystyle \int \frac{1}{\senh^2 x} \dx = -\ctgh x + C$ \\
+5. & $\displaystyle \int \cos x \dx = \sen x + C$ &
+14. & $\displaystyle \int \frac{1}{\sqrt{1 - x^2}} \dx = \arcsen x + C \quad (|x|<1)$ \\
+6. & $\displaystyle \int \frac{1}{\cos^2 x} \dx = \tg x + C$ &
+15. & $\displaystyle \int \frac{1}{1 + x^2} \dx = \arctg x + C$ \\
+7. & $\displaystyle \int \frac{1}{\sen^2 x} \dx = -\ctg x + C$ &
+16. & $\displaystyle \int \frac{1}{\sqrt{1 + x^2}} \dx = \settsenh x + C = \log(x+\sqrt{1+x^2})+C$ \\
+8. & $\displaystyle \int \tg x \dx = -\log|\cos x| + C$ &
+17. & $\displaystyle \int \frac{1}{\sqrt{x^2 - 1}} \dx = \settcosh x + C = \log(x+\sqrt{x^2-1})+C\;\; (x>1)$ \\
+9. & $\displaystyle \int \ctg x \dx = \log|\sen x| + C$ &
+18. & $\displaystyle \int \frac{f'(x)}{f(x)} \dx = \log|f(x)| + C$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\subsection*{5. Riepilogo rapido delle ipotesi critiche dei teoremi principali}
+\renewcommand{\arraystretch}{1.35}
+\begin{center}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{3.4cm} >{\raggedright\arraybackslash}p{5.5cm} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Teorema / Criterio} & \textbf{Ipotesi critiche inderogabili} & \textbf{Trappola / Controesempio classico se manca un'ipotesi} \\
+\midrule
+\textbf{Disug.\ di Bernoulli} & $x \ge -1$, $n \in \N$ ($0^0=1$) & Per $x = -3$, $n = 5$: $(-2)^5 = -32 < -14 = 1 + 5(-3)$. \\
+\textbf{Permanenza disug.} & $\lim f = \ell > m = \lim g$ (\textbf{stretta!}) & $\ell = m \not\Rightarrow f \ge g$ (es.\ $f(x)=x$, $g(x)=-x$ in $0$). \\
+\textbf{Prolungamento disug.} & $f \le g$ in un intorno di $x_0$, $\exists\lim f, \lim g$ & $f < g \not\Rightarrow \ell < m$ (es.\ $x^2 < |x|$ in $0$, ma $0 = 0$). \\
+\textbf{Bolzano (Zeri / TVI)} & $I$ \textbf{intervallo}, $f$ \textbf{continua} su $I$, $f(a)f(b)<0$ & Non continua: $\sgn(x)+\frac{1}{2}$; non intervallo: $x^3$ su $\cc{-1}{-\frac{1}{10}}\cup\cc{\frac{1}{10}}{1}$; in $\Q$: $x^2-2$. \\
+\textbf{Weierstrass} & $A$ \textbf{compatto} (chiuso e limitato, $A\neq\emptyset$), $f$ \textbf{continua} & Non chiuso: $x^2$ su $\oc{0}{1}$; non limitato: $e^{-x}$ su $\co{0}{+\infty}$; discontinua: $x^2$ su $\oc{0}{1}$ con $f(0)=1$. \\
+\textbf{Punto fisso} & $g : \cc{a}{b} \to \cc{a}{b}$ \textbf{continua} (compatto!) & Su $\oo{0}{1}$: $g(x)=x/2$ non ha punti fissi; su $\R$: $g(x)=x+1$. \\
+\textbf{Cond.\ nec.\ serie} & $\sum a_n$ \textbf{convergente} $\implies a_n \to 0$ & Non sufficiente: $\sum \frac{1}{n}$ e $\sum \frac{1}{\sqrt{n}}$ divergono pur con $a_n \to 0$. \\
+\textbf{Radice / Rapporto} & Termini $a_n \ge 0$ (rapporto: $a_n > 0$ def.); $\ell \neq 1$ & Per $\ell=1$ inconclusivo: $\sum \frac{1}{n}$ diverge, $\sum \frac{1}{n^2}$ converge. \\
+\textbf{Condensaz.\ Cauchy} & $a_n \ge 0$ \textbf{e decrescente} & Senza decrescenza può fallire (termini non nulli solo su $2^k$). \\
+\textbf{Criterio di Leibniz} & $a_n \ge 0$, $a_n \to 0$, \textbf{$a_n$ decrescente} (def.) & Senza decrescenza la serie alternante può divergere. \\
+\textbf{Fermat} & $x_0 \in \mathring{A}$ (\textbf{interno!}), $f$ \textbf{derivabile} in $x_0$, estremo loc. & Frontiera: $f(x)=x$ su $\cc{0}{1}$; non deriv.: $|x|$ in $0$; inverso falso: $x^3$ in $0$. \\
+\textbf{Rolle / Lagrange} & $f$ \textbf{continua} su $\cc{a}{b}$, \textbf{derivabile} su $\oo{a}{b}$ (Rolle: $f(a)=f(b)$) & Derivabilità agli estremi \emph{non} richiesta ($\sqrt{1-x^2}$ ok!); $|x|$ su $\cc{-1}{1}$ viola derivabilità in $0$. \\
+\textbf{Costanza / Primitive} & Dominio $I$ \textbf{intervallo}, $f'=0$ su $\mathring{I}$ & Su $\R^*$: $\frac{1}{x}$ ha primitive $\log|x|$ e $\log|x|+\sgn(x)$, diff.\ non costante. \\
+\textbf{Composizione Taylor} & $P_n[f, x_0]$ e $Q_m[g, y_0]$ con $y_0 = f(x_0)$ & Per MacLaurin ($y_0=0$) serve $f(0)=0$; altrimenti riscrivere $\log(1+(f-1))$. \\
+\textbf{Integrabilità Riemann} & Intervallo $\cc{a}{b}$ chiuso e limitato, $f$ \textbf{limitata} & Funzione di Dirichlet su $\cc{a}{b}$: limitata ma $s=0 < b-a=S$. \\
+\textbf{Heine--Cantor} & $A$ \textbf{compatto}, $f$ \textbf{continua} $\implies$ unif.\ continua & Su $\R$: $x^2$ non unif.\ cont.; su $\oc{0}{1}$: $1/x$ non unif.\ cont. \\
+\textbf{Media integrale} & (1) $f\in\Riem(\cc{a}{b})$; (2) $f$ \textbf{continua} su $\cc{a}{b}$ & Senza continuità, $\mu$ può non essere assunto (funzione a gradini). \\
+\textbf{1° e 2° TFC} & $I$ intervallo; 1° TFC: $f$ loc.\ int.\ (cont.\ in $x_0$ per $F'=f$); 2° TFC: $f$ continua su $I$ & $\int_{-1}^1 x^{-2}\dx$: $0 \notin \dom$, applicare $[-x^{-1}]_{-1}^1=-2$ è errore grave! \\
+\textbf{Integrali impropri} & Su $\oo{a}{b}$ spezzare in $c$: \textbf{entrambi} devono esistere senza $\infty-\infty$ & $\int_{-\infty}^{+\infty} x\dx$ e $\int_{-\infty}^{+\infty}\frac{x}{1+x^2}\dx$ \textbf{non esistono} anche se dispari! \\
+\textbf{Criterio integrale} & $f:\co{n_0}{+\infty}\to\R$, $f\ge 0$ \textbf{e decrescente} & Stesso carattere di $\sum_{n=n_0}^{+\infty} f(n)$ (usato per $\sum n^{-p}$ e Bertrand). \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\renewcommand{\arraystretch}{1.0}

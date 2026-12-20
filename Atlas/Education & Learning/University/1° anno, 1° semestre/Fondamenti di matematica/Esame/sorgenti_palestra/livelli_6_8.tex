@@ -1,0 +1,346 @@
+% ============================================================================
+% LIVELLO 6 (14 esercizi: 7 Teoria, 7 Pratica, 7 Opzionali)
+% ============================================================================
+\levelheader{6}{Sviluppi di McLaurin, Rapporto/Radice, Condensazione, Razionali e Ricorrenze}{7}{7}{7}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello introduce le tecniche d'esame avanzate: formula di Taylor con resto di Peano, algebra degli $o$-piccoli, composizione di sviluppi e principio di sostituzione; criteri della radice, del rapporto, di condensazione di Cauchy, di Leibniz e convergenza assoluta per le serie; successioni per ricorrenza; integrali di funzioni razionali e riconducibili a razionali.
+\end{concettobox}
+
+\esercizio{6.1}{Formula di Taylor con resto di Peano e operazioni sui polinomi di Taylor}{T}{Slot D1.4}{Punto 31}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di polinomio di Taylor $P_n[f, x_0]$ di ordine $n$ centrato in $x_0$ ed enunciare la formula di Taylor con il resto di Peano (precisando le ipotesi di derivabilità richieste su $f$).
+  \item Enunciare le principali proprietà dell'$o$-piccolo per le potenze $(x - x_0)^k$ ($x \to x_0$) e le regole per determinare il polinomio di Taylor della somma, del prodotto e della composizione $g \circ f$, evidenziando quale condizione deve verificare $f(0)$ per poter comporre due sviluppi di McLaurin.
+\end{enumerate}
+
+\esercizio{6.2}{Limite del quarto ordine con sviluppi di McLaurin}{P}{Slot E2.1}{Punti 31, 32}
+Calcolare, senza utilizzare la regola di De l'Hôpital, il seguente limite:
+\[
+  \lim_{x \to 0} \frac{\cos(2x) - e^{-2x^2}}{x^4}.
+\]
+\lodeitem{Determinare l'ordine di infinitesimo rispetto a $x$ e la parte principale per $x \to 0$ della funzione $f(x) = \cos(2x) - e^{-2x^2}$.}
+
+\esercizio{6.3}{Principio di sostituzione e asintoticità al primo termine di Taylor}{T}{Slot D1.3}{Punto 32}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il principio di sostituzione per il calcolo dei limiti (conservazione del limite, eliminazione di termini trascurabili, compatibilità con prodotti e quozienti).
+  \item Enunciare il risultato che lega una funzione al primo termine non nullo del suo sviluppo di Taylor in $x_0$.
+\end{enumerate}
+\lodeitem{Mostrare mediante due controesempi espliciti e rigorosi che il principio di sostituzione \emph{non} è lecito in generale né nelle somme/differenze né nella composizione di funzioni.}
+
+\esercizio{6.4}{Limite parametrico del quinto ordine con sviluppi di McLaurin}{P}{Slot E2.1}{Punti 31, 32}
+Al variare del parametro reale $a \in \R$, calcolare (senza usare De l'Hôpital):
+\[
+  \lim_{x \to 0} \frac{\tg x - \sen x - a x^3}{x^5}.
+\]
+
+\esercizio{6.5}{Criteri della radice e del rapporto per serie positive}{T}{Slot D1.2}{Punto 24, Lista 2 \#11}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il criterio della radice per serie numeriche a termini positivi.
+  \item Enunciare e dimostrare il criterio del rapporto per serie numeriche a termini strettamente positivi.
+\end{enumerate}
+\lodeitem{Mostrare mediante due esempi espliciti (con calcolo completo del limite $\sqrt[n]{a_n}$ e $a_{n+1}/a_n$) che nel caso $\ell = 1$ entrambi i criteri sono inconclusivi.}
+
+\esercizio{6.6}{Serie parametrica con fattoriali e caso critico}{P}{Slot E2.2}{Punto 24}
+Al variare del parametro reale $a > 0$, studiare il carattere della serie numerica
+\[
+  \sum_{n=1}^{+\infty} \frac{a^n \, n!}{n^n}.
+\]
+\lodeitem{Studiare rigorosamente il caso critico $a = e$ determinando la monotonia della successione $b_n = \dfrac{e^n \, n!}{n^n}$.}
+
+\esercizio{6.7}{Criterio di condensazione di Cauchy e serie armonica generalizzata}{T}{Slot D1.4}{Punto 24}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il criterio di condensazione di Cauchy e utilizzarlo per stabilire il carattere della serie armonica generalizzata $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^p}$ al variare di $p \in \R$.
+  \item Enunciare il carattere della serie di Bertrand $\displaystyle \sum_{n=2}^{+\infty} \frac{1}{n^p (\log n)^q}$ per $p, q \ge 0$.
+\end{enumerate}
+\lodeitem{Esibire un controesempio esplicito di serie a termini positivi per la quale l'ipotesi di decrescenza viene meno e il criterio di condensazione di Cauchy fallisce.}
+
+\esercizio{6.8}{Serie parametrica con logaritmi iterati}{P}{Slot E2.2}{Punto 24}
+Al variare del parametro reale $\alpha \in \R$, studiare il carattere della serie numerica
+\[
+  \sum_{n=3}^{+\infty} \frac{1}{n \log n \, (\log\log n)^\alpha}.
+\]
+
+\esercizio{6.9}{Successioni per ricorrenza, punti fissi e criterio di Cauchy}{T}{Slot D1.3}{Punto 22}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di successione di Cauchy in $\R$ ed enunciare il criterio di convergenza di Cauchy.
+  \item Sia $f : A \to A$ continua e sia $(a_n)_{n \in \N}$ definita per ricorrenza da $a_0 \in A$ e $a_{n+1} = f(a_n)$. Enunciare e dimostrare la condizione necessaria soddisfatta da un eventuale limite $\bar{x} \in A$ della successione $(a_n)$.
+\end{enumerate}
+\lodeitem{Mostrare con un controesempio esplicito su $\R$ che l'esistenza di un unico punto fisso $\bar{x}$ di una funzione continua $f : \R \to \R$ non è sufficiente a garantire la convergenza della successione per ricorrenza $a_{n+1} = f(a_n)$ per $a_0 \neq \bar{x}$.}
+
+\esercizio{6.10}{Studio completo di una successione definita per ricorrenza}{P}{Slot D1.3 / E2.3}{Punto 22}
+Si consideri la successione reale $(a_n)_{n \in \N}$ definita per ricorrenza da
+\[
+  a_0 = 2, \qquad a_{n+1} = \frac{1}{2}\left(a_n + \frac{3}{a_n}\right) \qquad \forall n \in \N.
+\]
+Dimostrare che $(a_n)_{n \in \N}$ è ben definita, limitata inferiormente da $\sqrt{3}$ e monotona decrescente, e calcolarne il limite esatto per $n \to +\infty$.
+
+\esercizio{6.11}{Integrazione di funzioni razionali e riconducibili a razionali}{T}{Slot D1.4}{Punto 37}
+\begin{enumerate}[label=\alph*)]
+  \item Illustrare il procedimento generale di integrazione indefinita di una funzione razionale $\dfrac{p(x)}{q(x)}$ con $\deg(q) = 2$, distinguendo il caso preliminare $\deg(p) \ge \deg(q)$ e i tre casi $\Delta > 0$, $\Delta = 0$ e $\Delta < 0$.
+  \item Indicare le tre sostituzioni razionalizzanti canoniche per gli integrali del tipo $\int R(e^{\lambda x})\dx$, $\int R(\sen^2 x, \cos^2 x, \sen x \cos x)\dx$ e $\int R(\sen x, \cos x)\dx$, precisando le rispettive espressioni di $\dx$ e gli intervalli di invertibilità.
+\end{enumerate}
+
+\esercizio{6.12}{Integrale indefinito di funzione razionale impropria con $\Delta < 0$}{P}{Slot E2.4}{Punto 37}
+Calcolare su $\R$ il seguente integrale indefinito:
+\[
+  \int \frac{x^3 + x^2 + 3x + 2}{x^2 + 2x + 2} \dx.
+\]
+
+\esercizio{6.13}{Criterio di Leibniz e teorema sulle serie assolutamente convergenti}{T}{Slot D1.2}{Punto 25, Lista 2 \#12}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il criterio di Leibniz per le serie a segno alterno (inclusa la stima sul resto $|s - s_n|$).
+  \item Dare la definizione di serie assolutamente convergente ed enunciare e dimostrare il teorema sulle serie assolutamente convergenti (equivalenza tramite $a_n^+$ e $a_n^-$, convergenza semplice e disuguaglianza triangolare generalizzata).
+\end{enumerate}
+\lodeitem{Esibire e giustificare rigorosamente un esempio di serie numerica convergente ma non assolutamente convergente.}
+
+\esercizio{6.14}{Integrali definiti riconducibili a funzioni razionali}{P}{Slot E2.4}{Punto 37}
+Calcolare i seguenti due integrali definiti:
+\[
+  \text{a)}\;\; \int_{0}^{\log 2} \frac{e^x}{e^{2x} + 3e^x + 2} \dx, \qquad
+  \text{b)}\;\; \int_{0}^{\pi/2} \frac{1}{2 + \cos x} \dx.
+\]
+
+% ============================================================================
+% LIVELLO 7 (14 esercizi: 7 Teoria, 7 Pratica, 8 Opzionali)
+% ============================================================================
+\levelheader{7}{Integrali Impropri, Criterio Integrale, TFC, Lipschitz e Heine--Cantor}{7}{7}{8}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello copre integralmente la teoria dell'integrazione secondo Riemann (suddivisioni, somme inferiori/superiori, criteri di integrabilità, integrabilità delle monotone e delle continue, Heine--Cantor, funzioni Lipschitziane), i teoremi fondamentali del calcolo (media integrale, funzione integrale, 1° e 2° TFC, unicità delle primitive) e gli integrali impropri (definizioni su intervalli semiaperti e aperti, $1/x^p$, confronti, assoluta integrabilità e criterio integrale per serie).
+\end{concettobox}
+
+\esercizio{7.1}{Integrale secondo Riemann e criteri di integrabilità}{T}{Slot D1.2}{Punto 33, Lista 2 \#13}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $f : \cc{a}{b} \to \R$ limitata. Definire suddivisione di $\cc{a}{b}$, relazione di finezza, somme inferiori $s(f, P)$, somme superiori $S(f, P)$, funzione integrabile secondo Riemann e integrale $\int_a^b f$.
+  \item Enunciare e dimostrare il teorema sui criteri di integrabilità secondo Riemann (equivalenza delle tre caratterizzazioni e convergenza di $s(f, P_n)$ e $S(f, P_n)$ all'integrale).
+\end{enumerate}
+\lodeitem{Dimostrare rigorosamente che la funzione di Dirichlet definita su $\cc{a}{b}$ ($a < b$) è limitata ma non integrabile secondo Riemann.}
+
+\esercizio{7.2}{Calcolo diretto di integrali impropri su intervalli semiaperti}{P}{Slot E2.4}{Punto 38}
+Stabilire se ciascuno dei seguenti integrali impropri converge e, in caso affermativo, calcolarne il valore esatto (senza usare De l'Hôpital):
+\[
+  \text{a)}\;\; \int_{0}^{+\infty} x e^{-2x} \dx, \qquad
+  \text{b)}\;\; \int_{0}^{1} \frac{\log x}{\sqrt{x}} \dx.
+\]
+
+\esercizio{7.3}{Integrabilità delle funzioni monotone e delle funzioni continue su compatto}{T}{Slot D1.2}{Punto 34, Lista 2 \#14, \#16}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare che ogni funzione monotona $f : \cc{a}{b} \to \R$ è integrabile secondo Riemann su $\cc{a}{b}$.
+  \item Definire l'oscillazione $\omega_f(B)$ di una funzione limitata ed enunciare e dimostrare il teorema sull'integrabilità delle funzioni continue su un intervallo compatto $\cc{a}{b}$.
+\end{enumerate}
+\lodeitem{Utilizzando il punto a), esibire un esempio di funzione discontinua ma integrabile secondo Riemann su $\cc{-1}{1}$ e dimostrare che per ogni funzione crescente $f : \cc{a}{b} \to \R$ vale $f(a) \le \dfrac{1}{b - a}\int_{a}^{b} f \le f(b)$.}
+
+\esercizio{7.4}{Integrale improprio parametrico con confronti asintotici}{P}{Slot E2.4}{Punto 38}
+Al variare del parametro reale $\alpha \in \R$, studiare la convergenza dell'integrale improprio
+\[
+  \int_{0}^{+\infty} \frac{\arctg x}{x^\alpha (1 + x^2)} \dx.
+\]
+\lodeitem{Dimostrare che l'integrale improprio $\displaystyle \int_{0}^{+\infty} \frac{1}{x^p}\dx$ diverge a $+\infty$ per ogni $p > 0$.}
+
+\esercizio{7.5}{Funzioni Lipschitziane e Teorema di Heine--Cantor}{T}{Slot D1.2}{Punti 17, 34, Lista 2 \#7, \#15}
+\begin{enumerate}[label=\alph*)]
+  \item Dare le definizioni di funzione Lipschitziana e di funzione uniformemente continua su un insieme $A \subset \R$. Dimostrare che ogni funzione Lipschitziana è continua (e uniformemente continua).
+  \item Enunciare e dimostrare il teorema di Heine--Cantor sull'uniforme continuità.
+\end{enumerate}
+\lodeitem{Esibire e giustificare rigorosamente: (i) una funzione uniformemente continua su $\co{0}{+\infty}$ che non sia Lipschitziana; (ii) una funzione continua su $\R$ e una funzione continua su $\oc{0}{1}$ che non siano uniformemente continue.}
+
+\esercizio{7.6}{Verifica di Lipschitzianità e di non uniforme continuità}{P}{Slot D1.3}{Punti 17, 34}
+\begin{enumerate}[label=\alph*)]
+  \item Dimostrare che la funzione $f : \R \to \R$, $f(x) = \log(1 + e^x)$, è Lipschitziana su $\R$ con costante $L = 1$ (dunque uniformemente continua su $\R$) e provare che $L = 1$ è la più piccola costante di Lipschitz possibile.
+  \item Dimostrare che la funzione $g : \co{0}{+\infty} \to \R$, $g(x) = \sen(x^2)$, non è uniformemente continua su $\co{0}{+\infty}$.
+\end{enumerate}
+
+\esercizio{7.7}{Teorema della media integrale}{T}{Slot D1.1}{Punto 35, Lista 1 \#18}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di media integrale di una funzione $f \in \Riem(\cc{a}{b})$.
+  \item Enunciare e dimostrare il teorema della media integrale (entrambe le parti).
+\end{enumerate}
+\lodeitem{Sia $f : \cc{1}{5} \to \R$ continua. Quale valore deve assumere $\int_1^5 f(x)\dx$ affinché esista certamente $c \in \cc{1}{5}$ con $f(c) = 4$? Esibire inoltre un controesempio che mostri come la seconda parte del teorema possa fallire se $f$ è integrabile ma non continua.}
+
+\esercizio{7.8}{Studio qualitativo completo di una funzione integrale}{P}{Slot D1.3}{Punti 35, 38}
+Si consideri la funzione integrale
+\[
+  F(x) = \int_{0}^{x} \frac{e^{-t^2}}{1 + t^2} \dt.
+\]
+Determinarne l'insieme di definizione, la derivabilità, il segno, la monotonia, l'equazione della retta tangente in $(0, F(0))$, gli intervalli di convessità e concavità, eventuali punti di flesso e provare che esiste finito $\lim_{x \to +\infty} F(x)$.
+\lodeitem{Dimostrare che la funzione $F$ è dispari su tutto $\R$.}
+
+\esercizio{7.9}{Primo Teorema Fondamentale del Calcolo}{T}{Slot D1.2}{Punto 35, Lista 1 \#19}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di funzione localmente integrabile su un intervallo $I \subset \R$, di integrale orientato e di funzione integrale $F(x) = \int_a^x f$ di punto iniziale $a \in I$.
+  \item Enunciare il Primo Teorema Fondamentale del Calcolo e dimostrarne l'affermazione (ii) sulla derivabilità di $F$, giustificando esplicitamente sia il caso $h > 0$ sia il caso $h < 0$.
+\end{enumerate}
+\lodeitem{Sia $f : I \to \R$ una funzione continua e crescente sull'intervallo $I$ e $a \in I$. Cosa si può affermare sulla convessità della funzione integrale $F(x) = \int_a^x f$? Dimostrare la risposta.}
+
+\esercizio{7.10}{Criterio integrale per serie numeriche e stime di somme}{P}{Slot E2.2}{Punto 38}
+\begin{enumerate}[label=\alph*)]
+  \item Al variare del parametro reale $\alpha \in \R$, studiare il carattere della serie numerica $\displaystyle \sum_{n=2}^{+\infty} \frac{\log n}{n^\alpha}$.
+  \item Utilizzando le disuguaglianze del criterio integrale, ricavare una minorazione e una maggiorazione esplicite (in termini di $\pi$) per la somma della serie convergente $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{1 + n^2}$.
+\end{enumerate}
+
+\esercizio{7.11}{Primitive, unicità a meno di costanti e Secondo Teorema Fondamentale del Calcolo}{T}{Slot D1.1 / D1.4}{Punto 35, Lista 1 \#20, \#21}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di primitiva di $f : I \to \R$ sull'intervallo $I$ ed enunciare la condizione sufficiente di esistenza.
+  \item Dimostrare che due primitive di una stessa funzione su un intervallo $I$ differiscono per una costante.
+  \item Enunciare e dimostrare il Secondo Teorema Fondamentale del Calcolo.
+\end{enumerate}
+\lodeitem{Esibire: (i) un controesempio all'unicità a meno di una singola costante quando il dominio non è un intervallo; (ii) un esempio di funzione integrabile su $\cc{-1}{1}$ che non ammette alcuna primitiva su $\cc{-1}{1}$, spiegandone il motivo.}
+
+\esercizio{7.12}{Integrale improprio su $\R$ e assoluta integrabilità}{P}{Slot E2.4}{Punto 38}
+\begin{enumerate}[label=\alph*)]
+  \item Stabilire se l'integrale improprio $\displaystyle \int_{-\infty}^{+\infty} \frac{e^x}{1 + e^{2x}} \dx$ converge e calcolarne il valore esatto.
+  \item Stabilire se la funzione $f(x) = \dfrac{\sen x}{1 + x^2}$ è assolutamente integrabile in senso improprio su $\co{0}{+\infty}$ e ricavare una maggiorazione esplicita di $\left|\int_{0}^{+\infty} \frac{\sen x}{1+x^2}\dx\right|$.
+\end{enumerate}
+
+\esercizio{7.13}{Teoria degli integrali impropri, assoluta integrabilità e criterio integrale}{T}{Slot D1.4}{Punto 38}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di integrale improprio su intervalli semiaperti a destra $\co{a}{b}$, semiaperti a sinistra $\oc{a}{b}$ e aperti $\oo{a}{b}$, precisando quando una funzione si dice integrabile e quando assolutamente integrabile in senso improprio.
+  \item Enunciare i criteri del confronto e del confronto asintotico per integrali impropri e il criterio integrale per serie numeriche.
+  \item Spiegare con rigore perché l'integrale improprio $\displaystyle \int_{-\infty}^{+\infty} \frac{x}{1 + x^2}\dx$ \emph{non esiste}, nonostante la funzione integranda sia dispari e continua su tutto $\R$.
+\end{enumerate}
+
+\esercizio{7.14}{Funzione integrale con estremi variabili e retta tangente}{P}{Slot D1.3}{Punto 35}
+Si consideri la funzione $G : \oo{0}{+\infty} \to \R$ definita da
+\[
+  G(x) = \int_{x}^{x^2} \frac{\sen t}{t} \dt.
+\]
+Giustificare la derivabilità di $G$ su $\oo{0}{+\infty}$, calcolarne la derivata $G'(x)$ e scrivere l'equazione della retta tangente al grafico di $G$ nel punto $(1, G(1))$.
+
+% ============================================================================
+% LIVELLO 8 (14 esercizi: 7 Teoria, 7 Pratica, 8 Opzionali)
+% ============================================================================
+\levelheader{8}{Studi di Funzione Avanzati, Serie Parametriche/Leibniz e Quesiti di Sintesi}{7}{7}{8}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Livello pre-esame avanzato: studi di funzione completi con derivata seconda, flessi, valori assoluti e simmetrie; limiti composti con sviluppi di McLaurin parametrici; serie parametriche con analisi dei bordi e serie alternanti con monotonia via derivata; quesiti teorici a scelta multipla con giustificazione completa e confutazione delle opzioni false nello stile reale di \texttt{D1.3} e \texttt{D1.4}.
+\end{concettobox}
+
+\esercizio{8.1}{Continuità e derivabilità di $|f|$ e $\sqrt[3]{f}$ negli zeri di $f$}{T}{Slot D1.3}{Punti 17, 26}
+Sia $f : \R \to \R$ derivabile in un punto $x_0 \in \R$ con $f(x_0) = 0$.
+\begin{enumerate}[label=\alph*)]
+  \item Indicare quale delle seguenti affermazioni è \textbf{sempre vera}, dimostrando quella vera e fornendo controesempi espliciti per ciascuna delle altre:
+  \begin{enumerate}[label=\arabic*)]
+    \item $|f|$ è derivabile in $x_0$;
+    \item $\sqrt[3]{f}$ è derivabile in $x_0$;
+    \item $|f|$ e $\sqrt[3]{f}$ sono entrambe continue in $x_0$;
+    \item se $|f|$ è continua in $x_0$, allora $f$ è derivabile in $x_0$.
+  \end{enumerate}
+\end{enumerate}
+\lodeitem{Stabilire e dimostrare la condizione necessaria e sufficiente su $f'(x_0)$ affinché la funzione $|f|$ sia derivabile in $x_0$ (nell'ipotesi che $f$ sia derivabile in $x_0$ con $f(x_0) = 0$).}
+
+\esercizio{8.2}{Serie parametrica di potenze con studio completo dei bordi}{P}{Slot E2.2}{Punti 24, 25}
+Determinare l'insieme di tutti i valori reali di $x \in \R$ per i quali converge la serie numerica
+\[
+  \sum_{n=1}^{+\infty} \frac{(2x - 1)^n}{\sqrt{n}\,3^n},
+\]
+giustificando rigorosamente anche il comportamento nei valori di frontiera.
+\lodeitem{Determinare l'insieme esatto di tutti i valori di $x \in \R$ per i quali la serie converge \emph{assolutamente}.}
+
+\esercizio{8.3}{Convessità, tangenti e disuguaglianze fondamentali}{T}{Slot D1.3}{Punto 29}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il criterio di convessità per funzioni derivabili (equivalenza tra convessità, monotonia di $f'$ e posizione del grafico rispetto alle tangenti) e il teorema sui punti critici delle funzioni convesse.
+  \item Dimostrare che se $f : I \to \R$ è convessa e derivabile su un intervallo $I$ e $x_0 \in I$ soddisfa $f'(x_0) = 0$, allora $x_0$ è punto di minimo globale di $f$ su $I$.
+\end{enumerate}
+\lodeitem{Sfruttando la convessità/concavità di opportune funzioni elementari, dimostrare che $e^x \ge 1 + x$ per ogni $x \in \R$ e $\log(1 + x) \le x$ per ogni $x > -1$, determinando in quali punti vale l'uguaglianza.}
+
+\esercizio{8.4}{Sviluppi di McLaurin composti e limite parametrico del quarto ordine}{P}{Slot E2.1}{Punti 31, 32}
+Calcolare, senza utilizzare la regola di De l'Hôpital:
+\begin{enumerate}[label=\alph*)]
+  \item $\displaystyle \lim_{x \to 0} \frac{\log(1 + \sen x) - x + \frac{x^2}{2}}{x^3}$;
+  \item al variare del parametro $\alpha > 0$, $\displaystyle \lim_{x \to 0^+} \frac{\sqrt{1 - x^2} - \cos x}{x^\alpha}$.
+\end{enumerate}
+
+\esercizio{8.5}{Funzioni integrali con integrande non derivabili o discontinue}{T}{Slot D1.3}{Punti 34, 35}
+Si considerino su $\R$ le due funzioni integrali
+\[
+  F(x) = \int_{0}^{x} |t^2 - 1| \dt \qquad \text{e} \qquad G(x) = \int_{0}^{x} \lfloor t \rfloor \dt.
+\]
+\begin{enumerate}[label=\alph*)]
+  \item Giustificare perché sia $F$ sia $G$ sono ben definite su tutto $\R$ e studiare continuità, derivabilità, monotonia e segno di $F$.
+  \item Determinare gli intervalli di convessità e concavità e gli eventuali punti di flesso di $F$.
+\end{enumerate}
+\lodeitem{Stabilire in quali punti di $\R$ la funzione $G$ è derivabile e in quali punti non è derivabile, giustificando tramite le derivate destra e sinistra in $x_0 = k \in \Z$.}
+
+\esercizio{8.6}{Serie a segni alterni con monotonia non immediata}{P}{Slot E2.2}{Punto 25}
+Studiare la convergenza assoluta e la convergenza semplice della serie numerica
+\[
+  \sum_{n=2}^{+\infty} (-1)^n \frac{\log n}{n},
+\]
+determinando con precisione l'indice $n_0 \ge 2$ a partire dal quale la successione $a_n = \frac{\log n}{n}$ è strettamente decrescente.
+\lodeitem{Indicata con $s$ la somma della serie e con $s_{10} = \sum_{n=2}^{10} (-1)^n \frac{\log n}{n}$ la somma parziale fino a $n = 10$, fornire una maggiorazione esplicita dell'errore $|s - s_{10}|$.}
+
+\esercizio{8.7}{Monotonia su unioni di intervalli e limiti agli estremi}{T}{Slot D1.3}{Punti 8, 15}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $f : \cc{1}{2} \cup \cc{3}{4} \to \R$ crescente su $\cc{1}{2}$ e crescente su $\cc{3}{4}$. È sempre vero che $f$ è crescente su $\cc{1}{2} \cup \cc{3}{4}$? Quale condizione necessaria e sufficiente su $f(2)$ e $f(3)$ garantisce che $f$ sia crescente sull'unione?
+  \item Sia $g : \cc{0}{1} \to \R$ strettamente crescente. Indicare quale affermazione è \textbf{sempre vera} (giustificando e confutando le false):
+  \begin{enumerate}[label=\arabic*)]
+    \item $\lim_{x \to 1^-} g(x) = g(1)$;
+    \item $\lim_{x \to 1^-} g(x) = \sup_{x \in \co{0}{1}} g(x)$;
+    \item $g$ è continua su $\cc{0}{1}$;
+    \item $g$ non è limitata superiormente.
+  \end{enumerate}
+\end{enumerate}
+\lodeitem{Esibire una funzione esplicita $g : \cc{0}{1} \to \R$ strettamente crescente tale che $\lim_{x \to 1^-} g(x) < g(1)$.}
+
+\esercizio{8.8}{Dominio massimale con radice, logaritmo e rapporto esponenziale}{P}{Slot E2.3}{Punti 1, 10}
+Determinare il dominio massimale $A \subset \R$ della funzione reale
+\[
+  f(x) = \sqrt{\log\!\left(\frac{2 - e^x}{e^x - 1}\right)}
+\]
+e stabilirne $\inf A$, $\sup A$, $\min A$ e $\max A$.
+
+\esercizio{8.9}{Compattezza, Bolzano--Weierstrass e chiusura per successioni}{T}{Slot D1.4}{Punti 18, 20}
+Sia $(a_n)_{n \in \N}$ una successione reale tale che $\forall n \in \N : -1 \le a_n \le 3$. Indicare quale delle seguenti affermazioni è \textbf{sempre vera}, dimostrando quella vera e confutando le altre con controesempi espliciti:
+\begin{enumerate}[label=\arabic*)]
+  \item $(a_n)$ è convergente a un limite $\ell \in \cc{-1}{3}$;
+  \item esiste almeno una sottosuccessione di $(a_n)$ convergente a un limite $\ell \in \cc{-1}{3}$;
+  \item se $a_n \in \oo{-1}{3}$ per ogni $n \in \N$, ogni sottosuccessione convergente ha limite in $\oo{-1}{3}$;
+  \item $(a_n)$ ammette minimo e massimo.
+\end{enumerate}
+
+\esercizio{8.10}{Integrale definito con sostituzione radicale e fratti semplici}{P}{Slot E2.4}{Punti 36, 37}
+Calcolare il seguente integrale definito:
+\[
+  \int_{0}^{1} \frac{1}{\sqrt{e^x + 1}} \dx.
+\]
+
+\esercizio{8.11}{Operazioni sulle funzioni integrabili e positività stretta dell'integrale}{T}{Slot D1.4}{Punto 34}
+\begin{enumerate}[label=\alph*)]
+  \item Siano $f, g \in \Riem(\cc{a}{b})$ e $\lambda \in \R$. Enunciare i risultati su linearità, monotonia, integrabilità del prodotto $fg$, integrabilità di $|f|$, disuguaglianza triangolare e interpretazione geometrica dell'integrale per funzioni di segno qualunque tramite $f^+$ e $f^-$.
+  \item Dimostrare che se $f : \cc{a}{b} \to \R$ è continua, $f(x) \ge 0$ per ogni $x \in \cc{a}{b}$ e $\int_a^b f = 0$, allora $f(x) = 0$ per ogni $x \in \cc{a}{b}$.
+\end{enumerate}
+\lodeitem{Mostrare con un controesempio esplicito che la conclusione del punto b) è falsa se si sostituisce l'ipotesi di continuità con la sola integrabilità secondo Riemann.}
+
+\esercizio{8.12}{Studio di funzione completo con due flessi}{P}{Slot E2.5}{Punti 28, 29}
+Studiare la funzione reale
+\[
+  f(x) = x^2 e^{-x}
+\]
+e tracciarne un grafico qualitativo, determinando:
+\begin{enumerate}[label=\alph*)]
+  \item insieme di definizione, eventuali simmetrie, segno e zeri, limiti alla frontiera del dominio, asintoti, derivata prima, monotonia ed estremi locali e assoluti;
+  \item derivata seconda, intervalli di convessità e concavità ed eventuali punti di flesso.
+\end{enumerate}
+
+\esercizio{8.13}{Modello logistico discreto per ricorrenza}{T}{Slot D1.3}{Punto 22}
+Sia $r \in \oo{0}{1}$ un parametro fissato e si consideri la successione $(a_n)_{n \in \N}$ definita per ricorrenza da
+\[
+  a_0 \in \cc{0}{1}, \qquad a_{n+1} = r\,a_n(1 - a_n) \qquad \forall n \in \N.
+\]
+\begin{enumerate}[label=\alph*)]
+  \item Dimostrare per induzione che $a_n \in \cc{0}{1}$ per ogni $n \in \N$.
+  \item Dimostrare che $(a_n)$ è monotona decrescente e determinare $\lim_{n \to +\infty} a_n$.
+  \item Nel caso $r \in \oo{1}{3}$, determinare tutti i punti fissi in $\cc{0}{1}$ della funzione $f(x) = r x(1 - x)$.
+\end{enumerate}
+
+\esercizio{8.14}{Studio di funzione completo con valore assoluto e simmetria}{P}{Slot E2.5}{Punti 26, 28, 29}
+Studiare la funzione reale
+\[
+  f(x) = \frac{|x|}{1 + x^2}
+\]
+e tracciarne un grafico qualitativo, determinando:
+\begin{enumerate}[label=\alph*)]
+  \item insieme di definizione, simmetrie, segno e zeri, limiti alla frontiera del dominio, asintoti, derivata prima (ove esiste), monotonia ed estremi locali e assoluti;
+  \item derivata seconda, intervalli di convessità e concavità ed eventuali punti di flesso.
+\end{enumerate}
+\lodeitem{Calcolare mediante il limite del rapporto incrementale le derivate destra e sinistra $f'_+(0)$ e $f'_-(0)$ e classificare il punto $x_0 = 0$.}

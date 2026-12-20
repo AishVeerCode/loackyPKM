@@ -1,0 +1,327 @@
+% ============================================================================
+% LIVELLO 3 (14 esercizi: 7 Teoria, 7 Pratica, 0 Opzionali)
+% ============================================================================
+\levelheader{3}{Proprietà di $\sup/\inf$, Contiguità, Limiti Notevoli e Continuità}{7}{7}{0}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello consolida gli strumenti caratteristici dell'analisi di base: le due proprietà caratteristiche di $\sup$ e $\inf$, la caratterizzazione degli insiemi contigui, i teoremi di permanenza/prolungamento delle disuguaglianze e dei carabinieri, i limiti delle funzioni monotone, il confronto locale (gerarchie di infiniti/infinitesimi), i limiti notevoli, le funzioni continue, la loro composizione e la classificazione delle discontinuità.
+\end{concettobox}
+
+\esercizio{3.1}{Proprietà caratteristiche di $\sup$ e $\inf$ e conseguenze strutturali}{T}{Slot D1.4}{Punti 3, 7}
+Sia $A \subset \R$ un sottoinsieme non vuoto e limitato superiormente.
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di estremo superiore $\sup A$ e scrivere le sue due proprietà caratteristiche (esprimendo la seconda sia con $\varepsilon > 0$ sia con $b < \sup A$).
+  \item Supponiamo che esista $a \in A$ tale che $a > 7$. Cosa si può affermare su $\sup A$? Giustificare rigorosamente.
+  \item Supponiamo che per ogni $a \in A$ esista $x \in A$ tale che $x > a$. Cosa si può dedurre riguardo a $\sup A$ e $\max A$?
+\end{enumerate}
+
+\esercizio{3.2}{Verifica di $\inf$ e $\sup$ mediante le proprietà caratteristiche}{P}{Slot E2.3}{Punto 3}
+Sia dato l'insieme
+\[
+  A = \left\{\frac{n^2 + 2}{n^2 + 1} \;\middle|\; n \in \N^*\right\}.
+\]
+Determinare $\inf A$ e $\sup A$, dimostrare la propria affermazione utilizzando esplicitamente le due proprietà caratteristiche e stabilire se essi siano rispettivamente minimo e/o massimo di $A$.
+
+\esercizio{3.3}{Insiemi contigui e caratterizzazione della contiguità in $\R$}{T}{Slot D1.2}{Punto 5, Lista 2 \#2}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di insiemi contigui $A, B \subset \R$.
+  \item Enunciare e dimostrare la proposizione sulla caratterizzazione degli insiemi contigui in $\R$.
+\end{enumerate}
+
+\esercizio{3.4}{Verifica di contiguità e determinazione dell'elemento separatore}{P}{Slot E2.3}{Punto 5}
+Siano dati i due sottoinsiemi di $\R$:
+\[
+  A = \left\{2 - \frac{3}{n + 1} \;\middle|\; n \in \N\right\}, \qquad B = \left\{2 + \frac{1}{2^n} \;\middle|\; n \in \N\right\}.
+\]
+Dimostrare che $A$ e $B$ sono separati e contigui, e determinarne l'unico elemento separatore.
+
+\esercizio{3.5}{Permanenza e prolungamento delle disuguaglianze}{T}{Slot D1.1}{Lista 1 \#3, \#4}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema della permanenza delle disuguaglianze.
+  \item Enunciare e dimostrare il teorema del prolungamento delle disuguaglianze.
+  \item Mostrare con un esempio che nel teorema del prolungamento delle disuguaglianze una disuguaglianza stretta $f(x) < g(x)$ in un intorno di $x_0$ non implica in generale la disuguaglianza stretta tra i limiti.
+\end{enumerate}
+
+\esercizio{3.6}{Calcolo di limiti mediante limiti notevoli}{P}{Slot E2.1}{Punti 14, 15}
+Calcolare i seguenti due limiti senza utilizzare la regola di De l'Hôpital:
+\[
+  \text{a)}\;\; \lim_{x \to 0} \frac{\sen(5x)\,\log(1 + 2x)}{(e^{3x} - 1)\,\tg(4x)}, \qquad
+  \text{b)}\;\; \lim_{x \to +\infty} \left(\frac{2x + 5}{2x - 1}\right)^{3x}.
+\]
+
+\esercizio{3.7}{Teorema dei carabinieri e limite notevole $\lim_{x \to 0}\frac{\sen x}{x} = 1$}{T}{Slot D1.1 / D1.2}{Lista 1 \#5, Lista 2 \#4}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema dei carabinieri nella sua forma generale in $\Rbar$.
+  \item Dimostrare che $\displaystyle \lim_{x \to 0} \sen x = 0$, $\displaystyle \lim_{x \to 0} \cos x = 1$ e $\displaystyle \lim_{x \to 0} \frac{\sen x}{x} = 1$.
+\end{enumerate}
+
+\esercizio{3.8}{Gerarchie di infinitesimi e di infiniti}{P}{Slot D1.4 / E2.1}{Punto 16}
+\begin{enumerate}[label=\alph*)]
+  \item Ordinare le seguenti cinque successioni infinitesime per $n \to +\infty$ dall'ordine di infinitesimo inferiore (più lenta a tendere a $0$) all'ordine superiore (più veloce), giustificando ciascun confronto:
+  \[
+    a_n = \frac{\log n}{n}, \qquad b_n = \frac{1}{(\log n)^3}, \qquad c_n = \frac{2^n}{n!}, \qquad d_n = \frac{1}{\sqrt{n}}, \qquad e_n = \frac{n^4}{2^n}.
+  \]
+  \item Calcolare $\displaystyle \lim_{x \to +\infty} \frac{(\log x)^5 + 2^x}{x^{10} + 3^x}$.
+\end{enumerate}
+
+\esercizio{3.9}{Confronto locale e limiti di funzioni composte}{T}{Slot D1.4}{Punto 16}
+\begin{enumerate}[label=\alph*)]
+  \item Siano $f, g : A \to \R$ e $x_0 \in \Rbar$ di accumulazione per $A$. Dare le definizioni di $f = o(g)$ ($f$ trascurabile rispetto a $g$), $f \asymp g$ ($f$ e $g$ dello stesso ordine) e $f \sim g$ ($f$ asintotica a $g$) per $x \to x_0$.
+  \item Enunciare il teorema sul limite delle funzioni composte, evidenziando la condizione aggiuntiva richiesta quando la funzione esterna non è continua nel punto limite.
+  \item Esibire due funzioni esplicite $f, g$ tali che $f = o(\sen(x^3))$ e $\sen(x^3) = o(g)$ per $x \to 0$.
+\end{enumerate}
+
+\esercizio{3.10}{Continuità parametrica di una funzione definita a tratti}{P}{Slot E2.1}{Punto 17}
+Sia $f : \oo{-\frac{1}{2}}{+\infty} \to \R$ definita al variare dei parametri $a, b \in \R$ da
+\[
+  f(x) = \begin{cases}
+    \dfrac{e^{ax} - 1}{\log(1 + 2x)} & \text{se } -\dfrac{1}{2} < x < 0, \\[8pt]
+    b & \text{se } x = 0, \\[6pt]
+    \dfrac{1 - \cos(2x)}{x^2} + a & \text{se } x > 0.
+  \end{cases}
+\]
+Stabilire per quali valori dei parametri $a, b \in \R$ la funzione $f$ è continua su tutto il suo dominio, giustificando ogni passaggio senza ricorrere a De l'Hôpital.
+
+\esercizio{3.11}{Teorema sui limiti unilaterali delle funzioni monotone e numero di Nepero}{T}{Slot D1.2}{Punto 15, Lista 2 \#5}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema sull'esistenza dei limiti unilaterali per le funzioni monotone (caso crescente e decrescente, limite destro e sinistro).
+  \item Enunciare il corollario per le successioni monotone e richiamare la definizione del numero di Nepero $e$ come limite di una successione monotona.
+\end{enumerate}
+
+\esercizio{3.12}{Prolungamento per continuità e classificazione delle discontinuità}{P}{Slot D1.4}{Punto 17}
+Analizzare il comportamento nei punti indicati per ciascuna delle seguenti funzioni, stabilendo la specie dell'eventuale discontinuità oppure se la funzione è prolungabile per continuità:
+\begin{enumerate}[label=\alph*)]
+  \item $f : \R \setminus \{1\} \to \R$, $f(x) = \dfrac{\sen(x^2 - 1)}{x - 1}$ nel punto $x_0 = 1$;
+  \item $g : \R \to \R$, $g(x) = \arctg\!\left(\dfrac{1}{x - 2}\right)$ per $x \neq 2$ e $g(2) = 0$, nel punto $x_0 = 2$;
+  \item $h : \R \to \R$, $h(x) = e^{1/x}$ per $x \neq 0$ e $h(0) = 0$, nel punto $x_0 = 0$.
+\end{enumerate}
+
+\esercizio{3.13}{Funzioni continue, continuità delle composte e continuità delle monotone}{T}{Slot D1.1 / D1.2}{Punto 17, Lista 2 \#8}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di continuità di una funzione $f : A \to \R$ in un punto $x_0 \in A$ mediante gli intorni, e precisare il caso in cui $x_0$ sia un punto isolato di $A$.
+  \item Enunciare e dimostrare il teorema sulla continuità della funzione composta $g \circ f$.
+  \item Enunciare la condizione sull'immagine che garantisce la continuità di una funzione monotona $f : A \to \R$ e precisare quali specie di discontinuità una funzione monotona può presentare.
+\end{enumerate}
+
+\esercizio{3.14}{Limite parametrico a $0^+$ mediante equivalenze asintotiche}{P}{Slot E2.1}{Punto 16}
+Stabilire per quali valori del parametro $\alpha > 0$ esiste finito il seguente limite (calcolandolo esplicitamente per ogni $\alpha > 0$):
+\[
+  \lim_{x \to 0^+} \frac{\sqrt{1 + 4x} - 1}{\sen(x^\alpha)}.
+\]
+Indicare la risposta corretta tra le seguenti, giustificando integralmente:
+\begin{enumerate}[label=\arabic*)]
+  \item $\alpha = 1$ e nessun altro valore;
+  \item $0 < \alpha \le 1$;
+  \item $\alpha \ge 1$;
+  \item $0 < \alpha < 1$.
+\end{enumerate}
+
+% ============================================================================
+% LIVELLO 4 (14 esercizi: 7 Teoria, 7 Pratica, 0 Opzionali)
+% ============================================================================
+\levelheader{4}{Teoremi di Continuità Globale, Serie Base e Integrali Fondamentali}{7}{7}{0}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello affronta i grandi teoremi topologici e di continuità (caratterizzazione per successioni / Teorema Ponte, teoremi degli zeri e dei valori intermedi di Bolzano, teorema dei punti fissi, Bolzano--Weierstrass e Heine--Borel), le basi rigorose delle serie numeriche (telescopiche, Mengoli, geometrica, condizione necessaria, regolarità delle serie a termini positivi, convergenza elementare di $\sum \frac{1}{n!}$ e $\sum \frac{1}{n^2}$) e i primi metodi di integrazione (decomposizione, sostituzione, per parti, simmetrie).
+\end{concettobox}
+
+\esercizio{4.1}{Proprietà topologiche mediante successioni (Teorema Ponte)}{T}{Slot D1.2}{Punto 18, Lista 2 \#9}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema di caratterizzazione dei limiti mediante successioni (Teorema Ponte) e il teorema di caratterizzazione della continuità mediante successioni.
+  \item Evidenziare la differenza tra i domini in cui variano le successioni nei due teoremi ed enunciare la caratterizzazione della chiusura $\overline{A}$ e degli insiemi chiusi mediante successioni.
+\end{enumerate}
+
+\esercizio{4.2}{Localizzazione di zeri con Bolzano e stima delle bisezioni}{P}{Slot D1.1b}{Punto 19}
+\begin{enumerate}[label=\alph*)]
+  \item Stabilire in quale dei seguenti intervalli l'equazione $e^{2x} + x - 3 = 0$ ammette soluzione, giustificando la risposta e scartando le altre alternative:
+  \begin{enumerate}[label=\arabic*)]
+    \item $\cc{-1}{0}$; \quad 2) $\cc{0}{1}$; \quad 3) $\cc{1}{2}$; \quad 4) nessuno dei precedenti.
+  \end{enumerate}
+  \item Applicando il metodo di bisezione sull'intervallo individuato al punto a), qual è il minimo numero $n \in \N^*$ di suddivisioni necessarie affinché l'errore di approssimazione degli estremi $a_n, b_n$ rispetto allo zero $x_0$ sia strettamente minore di $10^{-3}$?
+\end{enumerate}
+
+\esercizio{4.3}{Teoremi di Bolzano (zeri e valori intermedi) e loro conseguenze}{T}{Slot D1.1}{Punto 19, Lista 1 \#6, \#7}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema degli zeri di Bolzano.
+  \item Enunciare e dimostrare il teorema dei valori intermedi di Bolzano (1ª e 2ª forma).
+  \item Enunciare la caratterizzazione dell'iniettività per funzioni continue su un intervallo e il teorema sulla continuità della funzione inversa.
+\end{enumerate}
+
+\esercizio{4.4}{Esistenza e unicità del punto fisso di una funzione trigonometrica}{P}{Slot D1.3}{Punto 19, Lista 2 \#6}
+Dimostrare che l'equazione
+\[
+  \cos\!\left(\frac{x}{2}\right) = x
+\]
+ammette esattamente una soluzione nell'intervallo $\cc{0}{1}$.
+
+\esercizio{4.5}{Teorema dei punti fissi, insiemi compatti, Bolzano--Weierstrass e Heine--Borel}{T}{Slot D1.2 / D1.4}{Punto 20, Lista 2 \#6}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema sull'esistenza di punti fissi.
+  \item Dare la definizione di insieme compatto per successioni in $\R$, enunciare i teoremi di Bolzano--Weierstrass e di Heine--Borel, ed esibire due esempi distinti di insiemi compatti di $\R$ che non siano intervalli.
+\end{enumerate}
+
+\esercizio{4.6}{Somme esatte di serie telescopiche e geometriche}{P}{Slot E2.2}{Punto 23, Lista 1 \#9, \#10}
+Stabilire il carattere e calcolare la somma esatta delle seguenti due serie numeriche:
+\[
+  \text{a)}\;\; \sum_{n=1}^{+\infty} \frac{2}{(2n - 1)(2n + 1)}, \qquad
+  \text{b)}\;\; \sum_{n=2}^{+\infty} \frac{3^n}{4^{n+1}}.
+\]
+
+\esercizio{4.7}{Serie telescopiche, serie di Mengoli e serie geometrica}{T}{Slot D1.2}{Punto 23, Lista 1 \#9, \#10}
+\begin{enumerate}[label=\alph*)]
+  \item Data una serie telescopica $\displaystyle \sum_{n=0}^{+\infty} (b_n - b_{n+1})$, studiarne carattere e somma in funzione del comportamento della successione $(b_n)_{n \in \N}$ e dedurre la somma della serie di Mengoli $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n(n+1)}$.
+  \item Studiare carattere e somma della serie geometrica $\displaystyle \sum_{n=0}^{+\infty} q^n$ al variare di $q \in \R$, dimostrando tutti i casi.
+\end{enumerate}
+
+\esercizio{4.8}{Studio del carattere di serie mediante condizione necessaria e confronto}{P}{Slot E2.2}{Punti 23, 24}
+Stabilire il carattere di ciascuna delle seguenti serie numeriche, giustificando integralmente ogni passaggio:
+\[
+  \text{a)}\;\; \sum_{n=1}^{+\infty} \frac{n^2 + 1}{3n^2 + 5}, \qquad
+  \text{b)}\;\; \sum_{n=1}^{+\infty} \frac{2 + \cos n}{n^2 + 3n}.
+\]
+
+\esercizio{4.9}{Condizione necessaria di convergenza, serie positive, serie resto e associatività}{T}{Slot D1.1}{Punti 23, 24, Lista 1 \#11, \#12}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare la condizione necessaria per la convergenza di una serie numerica, mostrando con un controesempio dimostrato che il viceversa è falso.
+  \item Enunciare e dimostrare il teorema sulla regolarità delle serie a termini positivi.
+  \item Enunciare il risultato sulla serie resto di ordine $m$ (stabilità del carattere) e la proprietà associativa per le serie regolari, esibendo un esempio di serie irregolare in cui l'associatività fallisce.
+\end{enumerate}
+
+\esercizio{4.10}{Integrali indefiniti per sostituzione diretta}{P}{Slot E2.4}{Punto 36}
+Calcolare i seguenti due integrali indefiniti (su $\R$):
+\[
+  \text{a)}\;\; \int \frac{e^{2x}}{\sqrt{1 + e^{2x}}} \dx, \qquad
+  \text{b)}\;\; \int \frac{\arctg x}{1 + x^2} \dx.
+\]
+
+\esercizio{4.11}{Convergenza elementare di $\sum \frac{1}{n!}$ e $\sum \frac{1}{n^2}$}{T}{Slot D1.2}{Punto 24, Lista 2 \#10}
+Dimostrare mediante il criterio del confronto (senza ricorrere ai criteri del rapporto, della radice o integrale) che le serie
+\[
+  \sum_{n=0}^{+\infty} \frac{1}{n!} \qquad \text{e} \qquad \sum_{n=1}^{+\infty} \frac{1}{n^2}
+\]
+sono entrambe convergenti, ricavando le stime esplicite $\displaystyle \sum_{n=0}^{+\infty} \frac{1}{n!} \le 3$ e $\displaystyle \sum_{n=1}^{+\infty} \frac{1}{n^2} \le 2$.
+
+\esercizio{4.12}{Integrale definito con integrazione per parti}{P}{Slot E2.4}{Punto 36}
+Calcolare il seguente integrale definito:
+\[
+  \int_{1}^{e} x^2 \log x \dx.
+\]
+
+\esercizio{4.13}{Integrali definiti di funzioni pari e dispari}{T}{Slot D1.3}{Punti 9, 36}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $a > 0$ e sia $f : \cc{-a}{a} \to \R$ continua. Dimostrare che se $f$ è dispari allora $\displaystyle \int_{-a}^{a} f(x)\dx = 0$, mentre se $f$ è pari allora $\displaystyle \int_{-a}^{a} f(x)\dx = 2\int_{0}^{a} f(x)\dx$.
+  \item Se $f : \cc{-a}{a} \to \R$ è continua, dispari e non identicamente nulla, stabilire il segno di $\displaystyle \int_{-a}^{a} |f(x)|\dx$ giustificando rigorosamente la risposta.
+\end{enumerate}
+
+\esercizio{4.14}{Integrali definiti mediante simmetrie e sostituzione}{P}{Slot E2.4}{Punto 36}
+Calcolare i seguenti due integrali definiti:
+\[
+  \text{a)}\;\; \int_{-1}^{1} \frac{x^3 e^{x^2} + 1}{1 + x^2} \dx, \qquad
+  \text{b)}\;\; \int_{0}^{\pi/2} \sen x \, e^{\cos x} \dx.
+\]
+
+% ============================================================================
+% LIVELLO 5 (14 esercizi: 7 Teoria, 7 Pratica, 5 Opzionali)
+% ============================================================================
+\levelheader{5}{Calcolo Differenziale, Fermat/Rolle/Lagrange e Primi Controesempi}{7}{7}{5}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello introduce il calcolo differenziale profondo (derivata destra/sinistra, punti angolosi e cuspidi, teoremi di Fermat, Rolle, Lagrange, accrescimenti finiti, criterio di costanza, monotonia, asintoti, convessità, flessi, Cauchy e De l'Hôpital come risultati teorici), affiancato dal teorema di Weierstrass completo, dal confronto asintotico per serie, dall'integrazione mista e dai primi cinque quesiti \textit{[Opzionale --- Lode]}.
+\end{concettobox}
+
+\esercizio{5.1}{Estremi locali, punti critici e Teorema di Fermat}{T}{Slot D1.1}{Punto 27, Lista 1 \#13}
+Sia $f : A \to \R$ con $A \subset \R$.
+\begin{enumerate}[label=\alph*)]
+  \item Dare le definizioni di punto interno ad $A$, punto di frontiera di $A$, punto di massimo/minimo locale di $f$ e punto critico (o stazionario) di $f$.
+  \item Enunciare e dimostrare il teorema di Fermat.
+\end{enumerate}
+\lodeitem{Esibire tre controesempi analitici distinti che mostrino: (i) un estremo locale di una funzione derivabile che non annulla la derivata perché punto di frontiera; (ii) un estremo locale interno che non è punto critico perché manca la derivabilità; (iii) un punto critico interno $x_0 = 2$ che non è né di massimo né di minimo locale.}
+
+\esercizio{5.2}{Derivate destra e sinistra: cuspidi e punti angolosi}{P}{Slot D1.3}{Punto 26}
+Determinare i punti di non derivabilità delle seguenti funzioni, calcolare le derivate destra e sinistra (finite o infinite) tramite il limite del rapporto incrementale e classificare ciascun punto:
+\[
+  \text{a)}\;\; f(x) = \sqrt[3]{(x - 1)^2} \quad (x \in \R), \qquad
+  \text{b)}\;\; g(x) = |x^2 - 4| \quad (x \in \R).
+\]
+
+\esercizio{5.3}{Teorema di Rolle}{T}{Slot D1.1}{Punto 27, Lista 1 \#14}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema di Rolle.
+\end{enumerate}
+\lodeitem{Stabilire (con appropriata giustificazione) se le ipotesi del teorema di Rolle sono verificate per la funzione $f : \cc{-2}{2} \to \R$ definita da $f(x) = (x - 2)\sqrt{4 - x^2}$; in caso affermativo, calcolare esplicitamente il punto $c \in \oo{-2}{2}$ previsto dal teorema.}
+
+\esercizio{5.4}{Applicazione esplicita del Teorema di Lagrange}{P}{Slot D1.3}{Punto 27}
+Si consideri la funzione $f : \cc{0}{2} \to \R$, $f(x) = x^3 - 3x$.
+\begin{enumerate}[label=\alph*)]
+  \item Verificare le ipotesi del teorema di Lagrange su $\cc{0}{2}$ e determinare tutti i punti $c \in \oo{0}{2}$ che soddisfano la tesi del teorema.
+  \item Scrivere l'equazione della retta tangente al grafico di $f$ nel punto $(c, f(c))$ trovato.
+\end{enumerate}
+
+\esercizio{5.5}{Teorema di Lagrange e Criterio di costanza}{T}{Slot D1.1}{Punto 27, Lista 1 \#15, \#17}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema di Lagrange.
+  \item Enunciare il criterio di costanza su un intervallo $I \subset \R$ e dimostrarlo direttamente a partire dal teorema di Lagrange.
+\end{enumerate}
+\lodeitem{Utilizzando il criterio di costanza, dimostrare rigorosamente che per ogni $x \in \cc{-1}{1}$ vale l'identità $\arcsen x + \arccos x = \dfrac{\pi}{2}$.}
+
+\esercizio{5.6}{Serie a termini positivi con confronto asintotico}{P}{Slot E2.2}{Punto 24}
+Stabilire il carattere delle seguenti due serie numeriche a termini positivi, giustificando rigorosamente ogni equivalenza asintotica:
+\[
+  \text{a)}\;\; \sum_{n=1}^{+\infty} \frac{\log\!\left(1 + \frac{1}{\sqrt{n}}\right)}{n}, \qquad
+  \text{b)}\;\; \sum_{n=2}^{+\infty} n\left(1 - \cos\frac{1}{n}\right).
+\]
+
+\esercizio{5.7}{Teorema degli accrescimenti finiti e conseguenze di Lagrange}{T}{Slot D1.2}{Punto 27, Lista 1 \#16}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema degli accrescimenti finiti.
+  \item Enunciare i criteri di monotonia (larga e stretta) per funzioni derivabili su un intervallo, il criterio del segno della derivata prima per gli estremi locali e il criterio di derivabilità (limite della derivata in un punto).
+\end{enumerate}
+
+\esercizio{5.8}{Estremi di una successione non monotona}{P}{Slot E2.3}{Punti 3, 7, 27}
+Dato l'insieme
+\[
+  A = \left\{\frac{3n}{n^2 + 4} \;\middle|\; n \in \N^*\right\},
+\]
+determinare $\inf A$ e $\sup A$ e stabilire se essi siano rispettivamente minimo e/o massimo di $A$.
+
+\esercizio{5.9}{Teorema di Weierstrass e necessità delle ipotesi}{T}{Slot D1.1}{Punto 21, Lista 1 \#8}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare il teorema di Weierstrass sull'esistenza di minimo e massimo assoluti (senza assumere a priori che $f$ sia limitata).
+\end{enumerate}
+\lodeitem{Dimostrare con tre controesempi espliciti e rigorosi che tutte e tre le ipotesi del teorema di Weierstrass ($A$ chiuso, $A$ limitato, $f$ continua) sono essenziali.}
+
+\esercizio{5.10}{Integrale definito con integrazione per parti ciclica}{P}{Slot E2.4}{Punto 36}
+Calcolare il seguente integrale definito:
+\[
+  \int_{0}^{\pi/2} e^{-x} \cos(2x) \dx.
+\]
+
+\esercizio{5.11}{Asintoti, convessità e punti di flesso}{T}{Slot D1.3}{Punti 28, 29}
+\begin{enumerate}[label=\alph*)]
+  \item Dare le definizioni di asintoto verticale, orizzontale e obliquo per una funzione reale di variabile reale, enunciando le formule per determinare $m$ e $q$ di un asintoto obliquo.
+  \item Dare la definizione di funzione convessa su un intervallo $I \subset \R$ (tramite la combinazione convessa), enunciare le operazioni che preservano la convessità, la continuità nell'interno $\mathring{I}$ e i criteri di convessità e di flesso per funzioni derivabili e due volte derivabili.
+\end{enumerate}
+
+\esercizio{5.12}{Studio di funzione razionale con asintoto obliquo}{P}{Slot E2.5}{Punti 28, 29}
+Studiare la funzione reale
+\[
+  f(x) = \frac{x^2 + 3}{x - 1}
+\]
+determinando:
+\begin{enumerate}[label=\alph*)]
+  \item insieme di definizione, segno, limiti alla frontiera del dominio, asintoti (verticali, orizzontali, obliqui), derivata prima, monotonia ed estremi locali e assoluti;
+  \item derivata seconda, intervalli di convessità e concavità ed eventuali punti di flesso.
+\end{enumerate}
+\lodeitem{Verificare che il punto medio del segmento che congiunge i due punti di estremo locale di $f$ coincide con il punto di intersezione $C$ tra l'asintoto verticale e l'asintoto obliquo, e dimostrare che il grafico di $f$ è simmetrico rispetto a $C$.}
+
+\esercizio{5.13}{Teorema di Cauchy e Teoremi di De l'Hôpital (quadro teorico)}{T}{Slot D1.3}{Punto 30}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il teorema di Cauchy e i due teoremi di De l'Hôpital (forma $0/0$ e forma $\cdot/\infty$), precisando con cura tutte le ipotesi richieste.
+  \item Mostrare con un esempio analitico (in una delle due forme) che la non esistenza di $\lim_{x \to x_0} \frac{f'(x)}{g'(x)}$ non implica la non esistenza di $\lim_{x \to x_0} \frac{f(x)}{g(x)}$.
+\end{enumerate}
+
+\esercizio{5.14}{Integrale definito con sostituzione e integrazione per parti}{P}{Slot E2.4}{Punto 36}
+Calcolare il seguente integrale definito:
+\[
+  \int_{0}^{4} \arctg(\sqrt{x}) \dx.
+\]

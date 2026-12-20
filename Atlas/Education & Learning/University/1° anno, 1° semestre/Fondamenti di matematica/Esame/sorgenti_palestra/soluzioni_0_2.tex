@@ -1,0 +1,601 @@
+% ============================================================================
+% SOLUZIONI LIVELLO 0
+% ============================================================================
+\sollevelheader{0}{Fondamenta: Logica, Funzioni, Domini Base e Ordine in $\R$}
+
+\soluzione{0.1}{Iniettività, surgettività, bigettività e funzione inversa}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $f : A \to B$:
+  \begin{itemize}
+    \item $f$ è \textbf{iniettiva} se $(\forall x_1 \in A)(\forall x_2 \in A)\big(x_1 \neq x_2 \Rightarrow f(x_1) \neq f(x_2)\big)$, equivalentemente $(\forall x_1, x_2 \in A)\big(f(x_1)=f(x_2) \Rightarrow x_1 = x_2\big)$;
+    \item $f$ è \textbf{surgettiva} se $(\forall y \in B)(\exists x \in A)\big(f(x)=y\big)$, ovvero $f(A)=B$;
+    \item $f$ è \textbf{bigettiva} se è contemporaneamente iniettiva e surgettiva, cioè $(\forall y \in B)(\exists !\, x \in A)\big(f(x)=y\big)$.
+  \end{itemize}
+  \item Una funzione $f : A \to B$ è bigettiva se e solo se esiste una funzione $g : B \to A$ tale che $g \circ f = i_A$ e $f \circ g = i_B$; in tal caso $g$ è unica e si denota con $f^{-1} : B \to A$. Più in generale (Definizione 1.16, Lez.\ 4), $f : A \to B$ si dice \textbf{invertibile} se è iniettiva: la sua inversa è definita sull'immagine $f(A)$ come $f^{-1} : f(A) \to A$, che associa a ogni $y \in f(A)$ l'unico $x \in A$ tale che $f(x) = y$.
+  \item La funzione $f : \R \to \R$, $f(x) = x^2 + 1$:
+  \begin{itemize}
+    \item \textbf{non è iniettiva}, poiché $f(1) = 2 = f(-1)$ con $1 \neq -1$;
+    \item \textbf{non è surgettiva}, poiché per ogni $x \in \R$ vale $x^2 + 1 \ge 1$, quindi nessun $x \in \R$ soddisfa $f(x) = 0$ (l'immagine è $f(\R) = \co{1}{+\infty} \neq \R$). \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{0.2}{Invertibilità e inversa esplicita di una funzione fratta}
+\begin{enumerate}[label=\alph*)]
+  \item Siano $x_1, x_2 \in \R \setminus \{-3\}$ tali che $f(x_1) = f(x_2)$:
+  \[
+    \frac{2x_1 - 1}{x_1 + 3} = \frac{2x_2 - 1}{x_2 + 3} \iff (2x_1 - 1)(x_2 + 3) = (2x_2 - 1)(x_1 + 3)
+  \]
+  \[
+    \iff 2x_1 x_2 + 6x_1 - x_2 - 3 = 2x_1 x_2 + 6x_2 - x_1 - 3 \iff 7x_1 = 7x_2 \iff x_1 = x_2.
+  \]
+  Dunque $f$ è \textbf{iniettiva}. Per determinare l'immagine, risolviamo $f(x) = y$ nell'incognita $x \in \R \setminus \{-3\}$:
+  \[
+    \frac{2x - 1}{x + 3} = y \iff 2x - 1 = y(x + 3) \iff x(2 - y) = 3y + 1.
+  \]
+  Se $y = 2$, l'equazione diventa $0 = 7$ (impossibile). Se $y \neq 2$, si ottiene l'unica soluzione $x = \dfrac{3y + 1}{2 - y}$, che soddisfa sempre $x \neq -3$ (infatti $\dfrac{3y+1}{2-y} = -3 \iff 3y+1 = -6+3y \iff 1 = -6$, impossibile). Pertanto $f(\R \setminus \{-3\}) = \R \setminus \{2\}$.
+  \item La funzione inversa è $f^{-1} : \R \setminus \{2\} \to \R \setminus \{-3\}$ definita da
+  \[
+    f^{-1}(y) = \frac{3y + 1}{2 - y}.
+  \]
+  Verifica diretta: per ogni $x \neq -3$,
+  \[
+    f^{-1}(f(x)) = \frac{3\frac{2x-1}{x+3} + 1}{2 - \frac{2x-1}{x+3}} = \frac{6x - 3 + x + 3}{2x + 6 - 2x + 1} = \frac{7x}{7} = x;
+  \]
+  per ogni $y \neq 2$,
+  \[
+    f(f^{-1}(y)) = \frac{2\frac{3y+1}{2-y} - 1}{\frac{3y+1}{2-y} + 3} = \frac{6y + 2 - 2 + y}{3y + 1 + 6 - 3y} = \frac{7y}{7} = y. \qedbox
+  \]
+\end{enumerate}
+
+\soluzione{0.3}{Composizione di funzioni e inversa della composta}
+\begin{enumerate}[label=\alph*)]
+  \item Affinché $g \circ f : A \to C$ sia ben definita occorre che $f(A) \subset B$. In tal caso si pone $\forall x \in A : (g \circ f)(x) = g(f(x))$.
+  \item Poiché $f : A \to B$ e $g : B \to C$ sono bigettive, esistono le inverse $f^{-1} : B \to A$ e $g^{-1} : C \to B$ tali che $f^{-1} \circ f = i_A$, $f \circ f^{-1} = i_B$, $g^{-1} \circ g = i_B$ e $g \circ g^{-1} = i_C$. Definiamo $h := f^{-1} \circ g^{-1} : C \to A$. Per l'associatività della composizione si ha:
+  \[
+    h \circ (g \circ f) = (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ f = f^{-1} \circ i_B \circ f = f^{-1} \circ f = i_A,
+  \]
+  \[
+    (g \circ f) \circ h = (g \circ f) \circ (f^{-1} \circ g^{-1}) = g \circ (f \circ f^{-1}) \circ g^{-1} = g \circ i_B \circ g^{-1} = g \circ g^{-1} = i_C.
+  \]
+  Per la caratterizzazione delle funzioni bigettive (Teorema 1.10, Lez.\ 4), $g \circ f$ è bigettiva e la sua unica inversa è $(g \circ f)^{-1} = h = f^{-1} \circ g^{-1}$.
+  \item Siano $f, g : \R \to \R$ con $f(x) = x + 1$ e $g(x) = x^2$. Si ha $(g \circ f)(x) = (x+1)^2 = x^2 + 2x + 1$, mentre $(f \circ g)(x) = x^2 + 1$; per esempio in $x = 1$ risulta $(g \circ f)(1) = 4 \neq 2 = (f \circ g)(1)$, dunque $g \circ f \neq f \circ g$. \qedbox
+\end{enumerate}
+
+\soluzione{0.4}{Composizione di tre funzioni e dominio massimale}
+\begin{enumerate}[label=\alph*)]
+  \item I domini naturali sono $\dom(f) = \co{-2}{+\infty}$, $\dom(g) = \R$, $\dom(h) = \R^*$. Affinché $x$ appartenga al dominio di $h \circ g \circ f$ devono valere simultaneamente:
+  \begin{enumerate}[label=\arabic*.]
+    \item $x \in \dom(f) \iff x + 2 \ge 0 \iff x \ge -2$;
+    \item $f(x) \in \dom(g) = \R$ (sempre verificata per $x \ge -2$), con $g(f(x)) = (\sqrt{x+2})^2 - 3 = x + 2 - 3 = x - 1$;
+    \item $g(f(x)) \in \dom(h) = \R^* \iff x - 1 \neq 0 \iff x \neq 1$.
+  \end{enumerate}
+  Dunque il dominio massimale è $A = \co{-2}{1} \cup \oo{1}{+\infty}$ e l'espressione analitica è
+  \[
+    (h \circ g \circ f)(x) = \frac{1}{x - 1} \qquad \forall x \in \co{-2}{1} \cup \oo{1}{+\infty}.
+  \]
+  \item \textbf{No:} l'espressione algebrica semplificata $\varphi(x) = \dfrac{1}{x - 1}$ ha dominio naturale $\R \setminus \{1\}$, che contiene strettamente $A$. Per $x < -2$ la funzione interna $f(x) = \sqrt{x+2}$ non è definita in $\R$, quindi la semplificazione $(\sqrt{x+2})^2 = x + 2$ è lecita soltanto per $x \ge -2$. \qedbox
+\end{enumerate}
+
+\soluzione{0.5}{Maggioranti, minoranti, insiemi limitati e relazione tra $\sup$ e $\max$}
+\begin{enumerate}[label=\alph*)]
+  \item Un sottoinsieme non vuoto $A \subset \R$ si dice:
+  \begin{itemize}
+    \item \textbf{limitato superiormente} se $\exists M \in \R$ t.c.\ $\forall x \in A : x \le M$;
+    \item \textbf{limitato inferiormente} se $\exists m \in \R$ t.c.\ $\forall x \in A : m \le x$;
+    \item \textbf{limitato} se è limitato sia superiormente sia inferiormente, ovvero equivalentemente $\exists C \in \R_+$ t.c.\ $\forall x \in A : |x| \le C$.
+  \end{itemize}
+  \item L'unica affermazione sempre vera è la \textbf{2)}.
+  \begin{itemize}
+    \item \textbf{2) Vera:} Se $M_1, M_2 \in A$ sono entrambi massimi di $A$, allora $M_1 \le M_2$ (perché $M_2$ è maggiorante e $M_1 \in A$) e $M_2 \le M_1$ (perché $M_1$ è maggiorante e $M_2 \in A$), quindi $M_1 = M_2$ per antisimmetria. Inoltre $M$ è un maggiorante di $A$, quindi $\sup A \le M$; d'altra parte, per ogni maggiorante $K$ di $A$, essendo $M \in A$, si ha $M \le K$, quindi $M \le \sup A$. Pertanto $\sup A = M$.
+    \item \textbf{1) Falsa:} Controesempio: $A = \oo{0}{1}$ è non vuoto e limitato ($|x| \le 1$ $\forall x \in A$), ma ha $\inf A = 0 \notin A$ e $\sup A = 1 \notin A$, quindi non ha né minimo né massimo.
+    \item \textbf{3) Falsa:} Controesempio: $A = \cc{0}{1}$ ha $\sup A = 1$; il numero $b = -5$ soddisfa $b < 1$, ma $-5 \notin A$. (La seconda proprietà caratteristica garantisce solo che \emph{esiste} $x \in A$ con $x > b$, non che $b \in A$.)
+    \item \textbf{4) Falsa:} Controesempio: $A = \oo{0}{1}$ non ha massimo, ma è limitato superiormente (es.\ da $1$). \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{0.6}{Estremi di insiemi definiti da intervalli e disequazioni}
+\begin{itemize}
+  \item $A = \oo{-3}{2} \cup \{5\}$: per ogni $x \in A$ vale $-3 < x \le 5$. Inoltre per ogni $\varepsilon > 0$ esiste $x \in \oo{-3}{2} \subset A$ con $x < -3 + \varepsilon$, quindi $\inf A = -3$; poiché $-3 \notin A$, \textbf{non esiste $\min A$}. Poiché $5 \in A$ è maggiorante di $A$, si ha $\sup A = \max A = 5$.
+  \item $B = \oc{-1}{4} \cap \oo{0}{7} = \oc{0}{4}$: per ogni $x \in B$ vale $0 < x \le 4$. Si ha $\inf B = 0 \notin B$ (dunque \textbf{non esiste $\min B$}) e $\sup B = \max B = 4$ (poiché $4 \in B$).
+  \item $C = \{x \in \R \mid x^2 < 9\} = \{x \in \R \mid |x| < 3\} = \oo{-3}{3}$: si ha $\inf C = -3 \notin C$ e $\sup C = 3 \notin C$, quindi \textbf{non esistono né $\min C$ né $\max C$}. \qedbox
+\end{itemize}
+
+\soluzione{0.7}{Funzioni limitate, massimo assoluto e punti di massimo}
+\begin{enumerate}[label=\alph*)]
+  \item $f : A \to \R$ è \textbf{limitata} se esiste $C \in \R_+$ tale che $\forall x \in A : |f(x)| \le C$. Un numero $M \in \R$ è il \textbf{massimo assoluto} di $f$ su $A$ ($M = \max_A f$) se $\forall x \in A : f(x) \le M$ e $\exists \bar{x} \in A$ tale che $f(\bar{x}) = M$. Ogni elemento $\bar{x} \in A$ tale che $f(\bar{x}) = \max_A f$ (cioè $\forall x \in A : f(x) \le f(\bar{x})$) si dice \textbf{punto di massimo assoluto} di $f$.
+  \item Il massimo assoluto $M = \max_A f$ è un valore del codominio ed è \textbf{unico} (se esiste); i punti di massimo assoluto appartengono al dominio $A$ e possono non essere unici (possono essere più d'uno o anche infiniti).
+  \item Esempi:
+  \begin{itemize}
+    \item $f : \R \to \R$, $f(x) = \cos x$ è limitata ($|\cos x| \le 1$) e ha $\max_\R f = 1$, assunto negli infiniti punti di massimo assoluto $x_k = 2k\pi$ ($k \in \Z$).
+    \item $g : \R \to \R$, $g(x) = \arctg x$ è limitata ($|\arctg x| < \frac{\pi}{2}$) con $\inf_\R g = -\frac{\pi}{2}$ e $\sup_\R g = \frac{\pi}{2}$, ma non assume mai tali valori, quindi non ammette né minimo né massimo assoluto. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{0.8}{Dominio naturale di una somma di funzioni elementari}
+Le condizioni di esistenza simultanee sono:
+\[
+  \begin{cases}
+    4 - x^2 > 0 & (\text{argomento del logaritmo strettamente positivo}), \\
+    x + 1 \ge 0 & (\text{radicando di indice pari positivo}).
+  \end{cases}
+  \iff
+  \begin{cases}
+    -2 < x < 2, \\
+    x \ge -1.
+  \end{cases}
+\]
+L'intersezione fornisce il dominio massimale $A = \co{-1}{2}$. Esso è un intervallo limitato (semiaperto a destra), con $\min A = \inf A = -1$ (poiché $-1 \in A$) e $\sup A = 2$, mentre \textbf{non esiste $\max A$} (poiché $2 \notin A$). \qedbox
+
+\soluzione{0.9}{Funzioni pari, dispari e periodiche}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $f : A \to \R$ ($A \subset \R$):
+  \begin{itemize}
+    \item se $A$ è simmetrico rispetto a $0$ ($\forall x \in A : -x \in A$), $f$ è \textbf{pari} se $\forall x \in A : f(-x) = f(x)$, ed è \textbf{dispari} se $\forall x \in A : f(-x) = -f(x)$;
+    \item se $\forall x \in A : x \pm p \in A$ (con $p > 0$), $f$ è \textbf{periodica di periodo $p$} se $\forall x \in A : f(x + p) = f(x)$.
+  \end{itemize}
+  \item Se $f$ è dispari e $0 \in A$, valutando la definizione in $x = 0$ si ottiene $f(-0) = -f(0)$, cioè $f(0) = -f(0)$, da cui $2f(0) = 0$ e quindi $f(0) = 0$.
+  \item Siano $f, g : \R \to \R$ entrambe dispari. Per ogni $x \in \R$:
+  \begin{itemize}
+    \item $(f + g)(-x) = f(-x) + g(-x) = -f(x) - g(x) = -(f + g)(x)$, quindi \textbf{la somma è dispari};
+    \item $(fg)(-x) = f(-x)g(-x) = (-f(x))(-g(x)) = f(x)g(x) = (fg)(x)$, quindi \textbf{il prodotto è pari}. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{0.10}{Analisi di simmetrie e periodicità}
+\begin{itemize}
+  \item $f_1(x) = \dfrac{x^3 \cos x}{1 + x^4}$: poiché $1 + x^4 \ge 1 > 0$ per ogni $x \in \R$, il dominio è $\R$ (simmetrico). Per ogni $x \in \R$,
+  \[
+    f_1(-x) = \frac{(-x)^3 \cos(-x)}{1 + (-x)^4} = \frac{-x^3 \cos x}{1 + x^4} = -f_1(x),
+  \]
+  quindi $f_1$ è \textbf{dispari}. Non è periodica: se avesse periodo $p > 0$, poiché $\lim_{x \to +\infty} f_1(x) = 0$ (infatti $|f_1(x)| \le \frac{|x|^3}{1+x^4} \to 0$) si avrebbe per ogni $x \in \R$ che $f_1(x) = \lim_{n \to +\infty} f_1(x + np) = 0$, contraddicendo $f_1(1) = \frac{\cos 1}{2} \neq 0$.
+  \item $f_2(x) = \log\!\left(x + \sqrt{x^2 + 1}\right)$: per ogni $x \in \R$ vale $\sqrt{x^2 + 1} > \sqrt{x^2} = |x| \ge -x$, dunque $x + \sqrt{x^2 + 1} > 0$ e il dominio è $\R$. Per ogni $x \in \R$, razionalizzando l'argomento:
+  \[
+    \left(-x + \sqrt{x^2 + 1}\right)\left(x + \sqrt{x^2 + 1}\right) = (x^2 + 1) - x^2 = 1 \implies -x + \sqrt{x^2 + 1} = \frac{1}{x + \sqrt{x^2 + 1}},
+  \]
+  quindi $f_2(-x) = \log\!\left(\frac{1}{x + \sqrt{x^2 + 1}}\right) = -\log\!\left(x + \sqrt{x^2 + 1}\right) = -f_2(x)$: $f_2$ è \textbf{dispari} (è in effetti $\settsenh x$). Non è periodica perché è strettamente crescente (e illimitata per $x \to +\infty$).
+  \item $f_3(x) = \cos(3x) + \sen^2 x$: dominio $\R$. Per ogni $x \in \R$, $f_3(-x) = \cos(-3x) + (\sen(-x))^2 = \cos(3x) + (-\sen x)^2 = f_3(x)$, dunque $f_3$ è \textbf{pari}. Inoltre $\cos(3x)$ è periodica di periodo $\frac{2\pi}{3}$ e $\sen^2 x = \frac{1 - \cos(2x)}{2}$ è periodica di periodo $\pi$; il minimo comune multiplo dei periodi è $p = 2\pi$: infatti $f_3(x + 2\pi) = \cos(3x + 6\pi) + \sen^2(x + 2\pi) = f_3(x)$. Quindi $f_3$ è \textbf{periodica di periodo $2\pi$} (e di ogni suo multiplo $2k\pi$, $k \in \N^*$). \qedbox
+\end{itemize}
+
+\soluzione{0.11}{Fattoriale e proprietà dei coefficienti binomiali}
+\begin{enumerate}[label=\alph*)]
+  \item Il fattoriale si definisce ricorsivamente su $\N$ tramite $0! = 1$ e $(n+1)! = n!\,(n+1)$. Per $n, k \in \N$ con $0 \le k \le n$, si pone $\displaystyle \binom{n}{k} := \frac{n!}{k!\,(n-k)!}$.
+  \item \textbf{Simmetria:} poiché $n - (n - k) = k$,
+  \[
+    \binom{n}{n-k} = \frac{n!}{(n-k)!\,\big(n - (n-k)\big)!} = \frac{n!}{(n-k)!\,k!} = \binom{n}{k}.
+  \]
+  \textbf{Formula di Stifel ($1 \le k \le n$):} scrivendo $k! = k(k-1)!$ e $(n+1-k)! = (n+1-k)(n-k)!$,
+  \begin{align*}
+    \binom{n}{k-1} + \binom{n}{k} &= \frac{n!}{(k-1)!\,(n-k+1)!} + \frac{n!}{k!\,(n-k)!} \\
+    &= \frac{n!\,k + n!\,(n - k + 1)}{k!\,(n - k + 1)!} = \frac{n!\,(n + 1)}{k!\,(n + 1 - k)!} = \frac{(n+1)!}{k!\,(n+1-k)!} = \binom{n+1}{k}. \qedbox
+  \end{align*}
+\end{enumerate}
+
+\soluzione{0.12}{Manipolazioni di fattoriali e sviluppo binomiale}
+\begin{enumerate}[label=\alph*)]
+  \item Poiché $(n+2)! = (n+2)(n+1)n!$ e $(n+1)! = (n+1)n!$, per ogni $n \in \N$:
+  \[
+    \frac{(n+2)! - (n+1)!}{n!} = \frac{n!\,\big[(n+2)(n+1) - (n+1)\big]}{n!} = (n+1)\big[(n+2) - 1\big] = (n+1)^2.
+  \]
+  Analogamente, $(2(n+1))! = (2n+2)! = (2n+2)(2n+1)(2n)!$, dunque
+  \[
+    \frac{(2(n+1))!}{(2n)!} = (2n+2)(2n+1) = 4n^2 + 6n + 2.
+  \]
+  \item Per il teorema del binomio con $a = 2x$, $b = -\frac{1}{x}$ e $n = 4$:
+  \begin{align*}
+    \left(2x - \frac{1}{x}\right)^4 &= \sum_{k=0}^{4} \binom{4}{k} (2x)^{4-k} \left(-\frac{1}{x}\right)^k \\
+    &= 1\cdot 16x^4 + 4\cdot 8x^3\left(-\frac{1}{x}\right) + 6\cdot 4x^2\left(\frac{1}{x^2}\right) + 4\cdot 2x\left(-\frac{1}{x^3}\right) + 1\cdot\frac{1}{x^4} \\
+    &= 16x^4 - 32x^2 + 24 - \frac{8}{x^2} + \frac{1}{x^4}. \qedbox
+  \end{align*}
+\end{enumerate}
+
+% ============================================================================
+% SOLUZIONI LIVELLO 1
+% ============================================================================
+\sollevelheader{1}{Estremi Semplici, Induzione, Bernoulli, Binomio e Funzioni Elementari}
+
+\soluzione{1.1}{Principio di induzione e sommatorie fondamentali}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{1ª forma:} Sia $A \subset \N$ tale che $0 \in A$ e $(\forall n \in \N)(n \in A \Rightarrow n+1 \in A)$; allora $A = \N$. \textbf{2ª forma:} Sia $P(n)$ un predicato su $\N$; se $P(0)$ è vera e $(\forall n \in \N)(P(n) \Rightarrow P(n+1))$, allora $P(n)$ è vera per ogni $n \in \N$.
+  \item \textbf{Dimostrazione di $\sum_{k=1}^{n} k = \frac{n(n+1)}{2}$ (metodo di Gauss):} scrivendo la somma in ordine crescente e decrescente,
+  \[
+    S = 1 + 2 + \dots + n, \qquad S = n + (n-1) + \dots + 1.
+  \]
+  Sommando membro a membro per colonne (ciascuna delle $n$ colonne somma $n+1$) si ottiene $2S = n(n+1)$, da cui $S = \frac{n(n+1)}{2}$.
+  \item \textbf{Dimostrazione di $\sum_{k=0}^{n} q^k$:} distinguiamo i due casi:
+  \begin{itemize}
+    \item se $q = 1$: tutti gli $n+1$ addendi valgono $1^k = 1$, quindi $\sum_{k=0}^{n} 1^k = n + 1$;
+    \item se $q \neq 1$: posto $s_n = \sum_{k=0}^{n} q^k$, si ha
+    \[
+      q s_n = \sum_{k=0}^{n} q^{k+1} = \sum_{j=1}^{n+1} q^j = \left(\sum_{j=0}^{n} q^j - 1\right) + q^{n+1} = s_n - 1 + q^{n+1}.
+    \]
+    Riordinando: $(1 - q)s_n = 1 - q^{n+1}$. Poiché $q \neq 1$ si ha $1 - q \neq 0$, quindi $s_n = \dfrac{1 - q^{n+1}}{1 - q}$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{1.2}{Dimostrazioni per induzione: identità e disuguaglianze}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $P(n)$ l'identità $\sum_{k=1}^{n} (3k^2 - 3k + 1) = n^3$ per $n \in \N^*$.
+  \begin{itemize}
+    \item \emph{Base ($n = 1$):} il primo membro è $3(1)^2 - 3(1) + 1 = 1 = 1^3$. Quindi $P(1)$ è vera.
+    \item \emph{Passo induttivo ($P(n) \Rightarrow P(n+1)$):} supponendo vera $P(n)$,
+    \begin{align*}
+      \sum_{k=1}^{n+1} (3k^2 - 3k + 1) &= \sum_{k=1}^{n} (3k^2 - 3k + 1) + \big(3(n+1)^2 - 3(n+1) + 1\big) \\
+      &= n^3 + 3(n^2 + 2n + 1) - 3n - 3 + 1 = n^3 + 3n^2 + 3n + 1 = (n+1)^3.
+    \end{align*}
+  \end{itemize}
+  Per il principio di induzione (con base $n_0 = 1$), $P(n)$ vale per ogni $n \in \N^*$.
+  \item Sia $Q(n)$ la disuguaglianza $3^n \ge 1 + 2n$ per $n \in \N$.
+  \begin{itemize}
+    \item \emph{Base ($n = 0$):} $3^0 = 1 \ge 1 + 0 = 1$, vera.
+    \item \emph{Passo induttivo ($Q(n) \Rightarrow Q(n+1)$):} supponendo $3^n \ge 1 + 2n$ e moltiplicando per $3 > 0$,
+    \[
+      3^{n+1} = 3 \cdot 3^n \ge 3(1 + 2n) = 3 + 6n = 1 + 2(n + 1) + 4n \ge 1 + 2(n + 1),
+    \]
+    poiché $4n \ge 0$ per ogni $n \in \N$. Dunque $Q(n+1)$ è vera.
+  \end{itemize}
+  Per induzione, $3^n \ge 1 + 2n$ per ogni $n \in \N$. \qedbox
+\end{enumerate}
+
+\soluzione{1.3}{Disuguaglianza di Bernoulli}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Enunciato:} Sia $x \in \R$ con $x \ge -1$ (con la convenzione $0^0 = 1$). Allora $\forall n \in \N : (1 + x)^n \ge 1 + nx$.\\
+  \textbf{Dimostrazione (per induzione su $n \in \N$):}
+  \begin{itemize}
+    \item \emph{Base ($n = 0$):} $(1+x)^0 = 1 = 1 + 0\cdot x$, quindi vera.
+    \item \emph{Passo induttivo:} fissato $n \in \N$, assumiamo $(1+x)^n \ge 1 + nx$. Poiché $x \ge -1$, risulta $1 + x \ge 0$; moltiplicando entrambi i membri per $1 + x \ge 0$ il verso si conserva:
+    \[
+      (1+x)^{n+1} = (1+x)(1+x)^n \ge (1+x)(1+nx) = 1 + (n+1)x + \underbrace{n x^2}_{\ge 0} \ge 1 + (n+1)x.
+    \]
+  \end{itemize}
+  Per il principio di induzione la tesi vale per ogni $n \in \N$.
+  \item L'ipotesi $x \ge -1$ equivale a $1 + x \ge 0$, indispensabile per moltiplicare la disuguaglianza induttiva per $1 + x$ senza invertirne il verso. Controesempio per $x < -1$: scegliendo $x = -3$ e $n = 5$ si ha $(1 + (-3))^5 = (-2)^5 = -32$, mentre $1 + 5(-3) = -14$, e risulta $-32 < -14$. \qedbox
+\end{enumerate}
+
+\soluzione{1.4}{Teorema del binomio e identità combinatorie}
+\begin{enumerate}[label=\alph*)]
+  \item Per il teorema del binomio:
+  \[
+    \left(x^2 - \frac{2}{x}\right)^6 = \sum_{k=0}^{6} \binom{6}{k} (x^2)^{6-k} (-2 x^{-1})^k = \sum_{k=0}^{6} \binom{6}{k} (-2)^k x^{12 - 3k}.
+  \]
+  Imponendo $12 - 3k = 3$ si trova $k = 3 \in \{0, \dots, 6\}$. Il coefficiente richiesto è
+  \[
+    \binom{6}{3}(-2)^3 = \frac{6 \cdot 5 \cdot 4}{3!} \cdot (-8) = 20 \cdot (-8) = -160.
+  \]
+  \item Applicando il teorema del binomio $(a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$:
+  \begin{itemize}
+    \item ponendo $a = 1$ e $b = -1$: $\displaystyle \sum_{k=0}^{n} (-1)^k \binom{n}{k} = (1 - 1)^n = 0^n = \begin{cases} 1 & \text{se } n = 0, \\ 0 & \text{se } n \ge 1; \end{cases}$
+    \item ponendo $a = 1$ e $b = 2$: $\displaystyle \sum_{k=0}^{n} 2^k \binom{n}{k} = (1 + 2)^n = 3^n$ per ogni $n \in \N$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{1.5}{Assioma di completezza di $\R$ e proprietà di Archimede}
+\begin{enumerate}[label=\alph*)]
+  \item Le tre forme equivalenti dell'assioma di completezza in $\R$ sono:
+  \begin{enumerate}[label=\arabic*)]
+    \item ogni sottoinsieme non vuoto e limitato superiormente di $\R$ ammette estremo superiore in $\R$;
+    \item ogni sottoinsieme non vuoto e limitato inferiormente di $\R$ ammette estremo inferiore in $\R$;
+    \item ogni coppia $(A, B)$ di sottoinsiemi non vuoti e separati di $\R$ ($A \le B$) ammette almeno un elemento separatore $\lambda \in \R$ ($A \le \lambda \le B$).
+  \end{enumerate}
+  \textbf{Proprietà di Archimede:} $\N$ non è limitato superiormente in $\R$, cioè $\forall x \in \R\ \exists n \in \N$ t.c.\ $n > x$; equivalentemente, $\forall a \in \R,\ \forall u \in \R_+^*\ \exists n \in \N$ t.c.\ $nu > a$.
+  \item Si consideri $A = \{x \in \Q \mid x \le 0 \lor x^2 < 2\} \subset \Q$. Esso è non vuoto ($0 \in A$) e limitato superiormente in $\Q$ (es.\ da $2$, poiché se $q \ge 2$ allora $q^2 \ge 4 > 2$). In $\R$ il suo estremo superiore è $\sqrt{2}$, che però non appartiene a $\Q$; nessun razionale $r > \sqrt{2}$ può essere il minimo dei maggioranti razionali di $A$ (poiché tra $\sqrt{2}$ e $r$ cade sempre un altro razionale $r'$ che è ancora maggiorante di $A$), e nessun $r < \sqrt{2}$ è maggiorante di $A$. Quindi $A$ non ha estremo superiore in $\Q$. \qedbox
+\end{enumerate}
+
+\soluzione{1.6}{Estremi di una successione razionale monotona}
+La risposta corretta è \textbf{b)}. Riscriviamo il termine generale $a_n$ per ogni $n \in \N$:
+\[
+  a_n = \frac{3n + 2}{n + 1} = \frac{3(n + 1) - 1}{n + 1} = 3 - \frac{1}{n + 1}.
+\]
+Poiché $n + 1 \ge 1$ cresce strettamente al crescere di $n \in \N$, $\frac{1}{n+1}$ decresce strettamente e dunque $(a_n)_{n \in \N}$ è \textbf{strettamente crescente}.
+\begin{itemize}
+  \item Per ogni $n \in \N$ vale $a_n \ge a_0 = 3 - 1 = 2$, e tale valore è assunto per $n = 0$: quindi $\min A = \inf A = 2$.
+  \item Per ogni $n \in \N$ vale $a_n = 3 - \frac{1}{n+1} < 3$, quindi $3$ è un maggiorante di $A$ mai raggiunto da alcun elemento di $A$. Poiché $\lim_{n \to +\infty} a_n = 3$ (oppure direttamente: fissato $\varepsilon > 0$, per la proprietà di Archimede esiste $n \in \N$ con $n + 1 > \frac{1}{\varepsilon}$, da cui $a_n = 3 - \frac{1}{n+1} > 3 - \varepsilon$), si ottiene $\sup A = 3 \notin A$, quindi \textbf{non esiste $\max A$}.
+\end{itemize}
+Le opzioni a) e c) sono false perché $3 \notin A$ (nessun massimo) e $2 \in A$ (esiste il minimo); d) è falsa perché $a_n \ge 2 > 0$. \qedbox
+
+\soluzione{1.7}{Funzioni monotone, composizione e invertibilità}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $f : A \subset \R \to \R$: $f$ è \textbf{crescente} (risp.\ \textbf{strettamente crescente}) se $\forall x_1, x_2 \in A$, $x_1 < x_2 \Rightarrow f(x_1) \le f(x_2)$ (risp.\ $<$); $f$ è \textbf{decrescente} (risp.\ \textbf{strettamente decrescente}) se $\forall x_1, x_2 \in A$, $x_1 < x_2 \Rightarrow f(x_1) \ge f(x_2)$ (risp.\ $>$).
+  \item Siano $f : A \to \R$ e $g : B \to \R$ con $f(A) \subset B$: se $f$ e $g$ sono monotone dello stesso tipo (entrambe crescenti o entrambe decrescenti), $g \circ f$ è crescente; se sono di tipo opposto, $g \circ f$ è decrescente. Lo stesso vale con la stretta monotonia.
+  \item Supponiamo $f$ strettamente decrescente. Siano $x_1, x_2 \in A$ con $x_1 \neq x_2$: se $x_1 < x_2$ allora $f(x_1) > f(x_2)$, se $x_1 > x_2$ allora $f(x_1) < f(x_2)$; in ogni caso $f(x_1) \neq f(x_2)$, quindi $f$ è \textbf{iniettiva} e invertibile su $f(A)$. Siano ora $y_1, y_2 \in f(A)$ con $y_1 < y_2$, e poniamo $x_1 = f^{-1}(y_1)$, $x_2 = f^{-1}(y_2)$ (così $f(x_1) = y_1 < y_2 = f(x_2)$). Procedendo per assurdo: se fosse $x_1 \le x_2$, dalla decrescenza di $f$ seguirebbe $f(x_1) \ge f(x_2)$, ossia $y_1 \ge y_2$, contraddizione. Dunque $x_1 > x_2$, cioè $f^{-1}(y_1) > f^{-1}(y_2)$: $f^{-1}$ è strettamente decrescente. \qedbox
+\end{enumerate}
+
+\soluzione{1.8}{Dominio massimale con logaritmo di base minore di $1$}
+Le condizioni di esistenza sono:
+\[
+  \begin{cases}
+    2x - 3 > 0 & (\text{argomento del logaritmo}), \\
+    \log_{1/2}(2x - 3) \ge 0 & (\text{radicando positivo}).
+  \end{cases}
+\]
+Poiché la base del logaritmo è $a = \frac{1}{2} \in \oo{0}{1}$, la funzione $\log_{1/2}$ è \textbf{strettamente decrescente} su $\R_+^*$, dunque il verso della disequazione si inverte passando all'esponenziale:
+\[
+  \log_{1/2}(2x - 3) \ge 0 = \log_{1/2}(1) \iff 0 < 2x - 3 \le 1 \iff 3 < 2x \le 4 \iff \frac{3}{2} < x \le 2.
+\]
+Il dominio massimale è $A = \oc{\frac{3}{2}}{2}$. Esso ammette $\max A = 2 \in A$, mentre $\inf A = \frac{3}{2} \notin A$, quindi \textbf{non esiste $\min A$}. \qedbox
+
+\soluzione{1.9}{Funzioni elementari: potenze reali, esponenziali, logaritmi e iperboliche}
+\begin{enumerate}[label=\alph*)]
+  \item Per $\alpha \in \R \setminus \Z$ ($p_\alpha(x) = x^\alpha = e^{\alpha \log x}$ per $x > 0$):
+  \begin{itemize}
+    \item se $\alpha > 0$: $\dom(p_\alpha) = \R_+ = \co{0}{+\infty}$ (con $0^\alpha = 0$), immagine $\R_+$, strettamente crescente;
+    \item se $\alpha < 0$: $\dom(p_\alpha) = \R_+^* = \oo{0}{+\infty}$, immagine $\R_+^*$, strettamente decrescente.
+  \end{itemize}
+  Per $\log_a : \R_+^* \to \R$ ($a > 0$, $a \neq 1$): dominio $\R_+^*$, immagine $\R$ (bigettiva), strettamente crescente se $a > 1$ e strettamente decrescente se $0 < a < 1$.
+  \item Definizioni su tutto $\R$:
+  \[
+    \cosh x = \frac{e^x + e^{-x}}{2}, \qquad \senh x = \frac{e^x - e^{-x}}{2}, \qquad \tgh x = \frac{\senh x}{\cosh x} = \frac{e^x - e^{-x}}{e^x + e^{-x}}.
+  \]
+  Identità fondamentale: $\cosh^2 x - \senh^2 x = 1$. Funzioni inverse:
+  \begin{itemize}
+    \item $\settsenh : \R \to \R$, $\settsenh x = \log\!\left(x + \sqrt{x^2 + 1}\right)$ (immagine $\R$);
+    \item $\settcosh = (\cosh|_{\R_+})^{-1} : \co{1}{+\infty} \to \R_+$, $\settcosh x = \log\!\left(x + \sqrt{x^2 - 1}\right)$ (immagine $\co{0}{+\infty}$). \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{1.10}{Equazioni iperboliche e identità trigonometriche inverse}
+\begin{enumerate}[label=\alph*)]
+  \item Sostituendo le definizioni esponenziali di $\cosh x$ e $\senh x$:
+  \[
+    \frac{e^x + e^{-x}}{2} - 2\cdot\frac{e^x - e^{-x}}{2} = 1 \iff -\frac{1}{2}e^x + \frac{3}{2}e^{-x} = 1.
+  \]
+  Moltiplicando per $-2e^x$ (sempre non nullo): $e^{2x} + 2e^x - 3 = 0$. Posto $t = e^x > 0$, si ottiene $t^2 + 2t - 3 = (t + 3)(t - 1) = 0$. L'unica soluzione positiva è $t = 1$, ossia $e^x = 1 \iff x = 0$.
+  \item \begin{itemize}
+    \item Posto $\theta = \arcsen(-3/5)$, si ha $\theta \in \cc{-\frac{\pi}{2}}{0}$ e $\sen\theta = -\frac{3}{5}$. Essendo $\cos\theta \ge 0$ su $\cc{-\frac{\pi}{2}}{\frac{\pi}{2}}$, risulta $\cos\theta = \sqrt{1 - \sen^2\theta} = \sqrt{1 - \frac{9}{25}} = \frac{4}{5}$, da cui $\tg\theta = \dfrac{\sen\theta}{\cos\theta} = -\dfrac{3}{4}$.
+    \item Posto $\alpha = \arctg(2) \in \oo{0}{\frac{\pi}{2}}$, si ha $\tg\alpha = 2$ e $\cos\alpha > 0$. Dall'identità $\frac{1}{\cos^2\alpha} = 1 + \tg^2\alpha = 1 + 4 = 5$ segue $\cos(\arctg 2) = \dfrac{1}{\sqrt{5}} = \dfrac{\sqrt{5}}{5}$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{1.11}{Funzioni trigonometriche inverse e restrizioni di invertibilità}
+\begin{enumerate}[label=\alph*)]
+  \item \begin{itemize}
+    \item $\arcsen : \cc{-1}{1} \to \cc{-\frac{\pi}{2}}{\frac{\pi}{2}}$: strettamente crescente, dispari;
+    \item $\arccos : \cc{-1}{1} \to \cc{0}{\pi}$: strettamente decrescente, né pari né dispari;
+    \item $\arctg : \R \to \oo{-\frac{\pi}{2}}{\frac{\pi}{2}}$: strettamente crescente, dispari.
+  \end{itemize}
+  \item Poiché $\arcsen$ è l'inversa di $\sen|_{\cc{-\pi/2}{\pi/2}}$:
+  \begin{itemize}
+    \item $\sen(\arcsen x) = x$ vale per \textbf{ogni} $x \in \cc{-1}{1}$ (intero dominio di $\arcsen$);
+    \item $\arcsen(\sen x) = x$ vale \textbf{soltanto} per $x \in \cc{-\frac{\pi}{2}}{\frac{\pi}{2}}$ (non su tutto $\R$, perché $\sen$ non è iniettiva su $\R$).
+  \end{itemize}
+  In particolare, $\frac{5\pi}{6} \notin \cc{-\frac{\pi}{2}}{\frac{\pi}{2}}$; poiché $\sen\frac{5\pi}{6} = \frac{1}{2} = \sen\frac{\pi}{6}$ e $\frac{\pi}{6} \in \cc{-\frac{\pi}{2}}{\frac{\pi}{2}}$, risulta $\arcsen\!\left(\sen\frac{5\pi}{6}\right) = \dfrac{\pi}{6}$. \qedbox
+\end{enumerate}
+
+\soluzione{1.12}{Dominio massimale con arcoseno di funzione razionale}
+Affinché $f(x) = \arcsen\!\left(\frac{x-1}{2x+1}\right)$ sia definita devono valere $2x + 1 \neq 0$ e $-1 \le \frac{x-1}{2x+1} \le 1$, ossia il sistema:
+\[
+  \begin{cases}
+    \dfrac{x - 1}{2x + 1} \le 1, \\[8pt]
+    \dfrac{x - 1}{2x + 1} \ge -1.
+  \end{cases}
+  \iff
+  \begin{cases}
+    \dfrac{x - 1 - (2x + 1)}{2x + 1} \le 0, \\[8pt]
+    \dfrac{x - 1 + (2x + 1)}{2x + 1} \ge 0.
+  \end{cases}
+  \iff
+  \begin{cases}
+    \dfrac{x + 2}{2x + 1} \ge 0, \\[8pt]
+    \dfrac{3x}{2x + 1} \ge 0.
+  \end{cases}
+\]
+La prima disequazione è risolta per $x \le -2$ oppure $x > -\frac{1}{2}$; la seconda per $x < -\frac{1}{2}$ oppure $x \ge 0$. Intersecando i due insiemi di soluzioni (escludendo automaticamente $x = -\frac{1}{2}$), si ottiene il dominio massimale:
+\[
+  A = \oc{-\infty}{-2} \cup \co{0}{+\infty}. \qedbox
+\]
+
+\soluzione{1.13}{Insiemi separati ed elementi separatori in $\R$}
+\begin{enumerate}[label=\alph*)]
+  \item $A, B \subset \R$ non vuoti si dicono \textbf{separati} ($A \le B$) se $\forall a \in A,\ \forall b \in B : a \le b$. Un numero $\lambda \in \R$ è un \textbf{elemento separatore} tra $A$ e $B$ se $\forall a \in A,\ \forall b \in B : a \le \lambda \le b$.
+  \item Poiché $B \neq \emptyset$, fissato $b_0 \in B$ si ha $\forall a \in A : a \le b_0$, quindi $A$ è limitato superiormente; analogamente $B$ è limitato inferiormente da ogni $a_0 \in A$. Per l'assioma di completezza di $\R$ esistono finiti $\sup A \in \R$ e $\inf B \in \R$. Ogni $b \in B$ è un maggiorante di $A$, dunque $\forall b \in B : \sup A \le b$; ciò mostra che $\sup A$ è un minorante di $B$, e quindi $\sup A \le \inf B$. Infine:
+  \begin{itemize}
+    \item se $A \le \lambda \le B$, allora $\lambda$ è maggiorante di $A$ ($\sup A \le \lambda$) e minorante di $B$ ($\lambda \le \inf B$), cioè $\lambda \in \cc{\sup A}{\inf B}$;
+    \item viceversa, se $\sup A \le \lambda \le \inf B$, per ogni $a \in A$ e $b \in B$ si ha $a \le \sup A \le \lambda \le \inf B \le b$, quindi $\lambda$ è elemento separatore.
+  \end{itemize}
+  \item \textbf{No:} possono avere un elemento in comune (al più uno, che sarà $\max A = \min B$). Esempio: $A = \cc{0}{1}$ e $B = \cc{1}{3}$ soddisfano $A \le B$ e $A \cap B = \{1\}$. \qedbox
+\end{enumerate}
+
+\soluzione{1.14}{Estremi di una funzione fratta su una semiretta}
+La risposta corretta è \textbf{1)}. Riscriviamo $f(x)$ per ogni $x > 0$:
+\[
+  f(x) = \frac{4x + 3}{2x + 5} = \frac{2(2x + 5) - 7}{2x + 5} = 2 - \frac{7}{2x + 5}.
+\]
+Al crescere di $x \in \oo{0}{+\infty}$, $2x + 5$ cresce strettamente da $5$ a $+\infty$, quindi $\frac{7}{2x+5}$ decresce strettamente da $\frac{7}{5}$ a $0$ e $f(x)$ è \textbf{strettamente crescente} su $\oo{0}{+\infty}$. Per ogni $x > 0$ vale
+\[
+  \frac{3}{5} = 2 - \frac{7}{5} < f(x) < 2.
+\]
+Per il teorema sui limiti delle funzioni monotone (o per verifica diretta), $\inf_{\oo{0}{+\infty}} f = \lim_{x \to 0^+} f(x) = \frac{3}{5}$ e $\sup_{\oo{0}{+\infty}} f = \lim_{x \to +\infty} f(x) = 2$. Poiché le disuguaglianze sono strette per ogni $x > 0$, né $\frac{3}{5}$ né $2$ sono assunti. Le alternative 2), 3) e 4) sono false perché $0 \notin \dom(f)$ (quindi $\frac{3}{5}$ non è minimo), $f(x) > \frac{3}{5} > 0$, e $f(x) < 2$ (quindi $f$ è limitata superiormente). \qedbox
+
+% ============================================================================
+% SOLUZIONI LIVELLO 2
+% ============================================================================
+\sollevelheader{2}{Topologia di $\R$, Limiti Diretti, Rapporto Incrementale e Tangenti}
+
+\soluzione{2.1}{Punti di accumulazione, punti isolati, aderenza e insiemi chiusi}
+\begin{enumerate}[label=\alph*)]
+  \item Gli intorni di $x_0 \in \Rbar$ sono: gli intervalli sferici $B_r(x_0) = \oo{x_0 - r}{x_0 + r}$ ($r > 0$) se $x_0 \in \R$; gli intervalli $\oc{\alpha}{+\infty}$ ($\alpha \in \R$) se $x_0 = +\infty$; gli intervalli $\co{-\infty}{\alpha}$ ($\alpha \in \R$) se $x_0 = -\infty$.
+  \item Sia $A \subset \R$:
+  \begin{itemize}
+    \item $x_0 \in \Rbar$ è \textbf{punto di accumulazione} per $A$ se $\forall U$ intorno di $x_0$, $U \cap (A \setminus \{x_0\}) \neq \emptyset$;
+    \item $x_0 \in A$ è \textbf{punto isolato} di $A$ se $\exists U$ intorno di $x_0$ tale che $U \cap A = \{x_0\}$;
+    \item $x \in \R$ è \textbf{punto aderente} ad $A$ se $\forall U$ intorno di $x$, $U \cap A \neq \emptyset$;
+    \item la \textbf{chiusura} di $A$ è $\overline{A} = \{x \in \R \mid x \text{ è aderente ad } A\}$; $A$ è \textbf{chiuso} se $A = \overline{A}$.
+  \end{itemize}
+  \item Vale l'identità $\overline{A} = A \cup \Dr(A)$ (dove $\Dr(A) \subset \R$ è l'insieme dei punti di accumulazione \emph{finiti} di $A$). I punti che appartengono a $\overline{A}$ ma non a $\Dr(A)$ sono esattamente i \textbf{punti isolati} di $A$. \qedbox
+\end{enumerate}
+
+\soluzione{2.2}{Calcolo di derivato, punti isolati e chiusura}
+Analizziamo i due contributi di $A = \big(\cc{-1}{2} \setminus \{0\}\big) \cup \big\{3 + \frac{(-1)^n}{n} \mid n \in \N^*\big\}$. Notiamo che per $n = 1$ si ha $3 - 1 = 2 \in \cc{-1}{2}$, mentre per $n \ge 2$ tutti i punti $x_n = 3 + \frac{(-1)^n}{n}$ cadono in $\cc{\frac{8}{3}}{\frac{7}{2}}$, separati da $\cc{-1}{2}$, e convergono a $3$ con $x_n \neq 3$.
+\begin{itemize}
+  \item \textbf{Punti di accumulazione finiti:} ogni punto di $\cc{-1}{2}$ (incluso $0$ ed incluso $2$) è di accumulazione per $\cc{-1}{2}\setminus\{0\}$; inoltre $3$ è di accumulazione per la successione $(x_n)_{n \ge 2}$. Nessun punto $x_n$ con $n \ge 2$ è di accumulazione (avendo distanza positiva dal resto di $A$). Pertanto $\Dr(A) = \cc{-1}{2} \cup \{3\}$.
+  \item \textbf{Punti isolati di $A$:} sono esattamente i punti di $A \setminus \Dr(A)$, cioè $\left\{3 + \frac{(-1)^n}{n} \;\middle|\; n \in \N,\; n \ge 2\right\}$ (attenzione: $x_1 = 2$ \emph{non} è isolato perché appartiene a $\Dr(A)$).
+  \item \textbf{Chiusura:} $\overline{A} = A \cup \Dr(A) = \cc{-1}{2} \cup \{3\} \cup \left\{3 + \frac{(-1)^n}{n} \;\middle|\; n \ge 2\right\}$.
+  \item \textbf{Chiusura di $A$:} $A$ \textbf{non è chiuso}, poiché $0 \in \overline{A} \setminus A$ e $3 \in \overline{A} \setminus A$ ($A \neq \overline{A}$). \qedbox
+\end{itemize}
+
+\soluzione{2.3}{Definizione generale di limite e teorema di unicità del limite}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Definizione generale:} $\lim_{x \to x_0} f(x) = \ell$ se per ogni intorno $V$ di $\ell$ in $\Rbar$ esiste un intorno $U$ di $x_0$ in $\Rbar$ tale che $\forall x \in U \cap A_{x_0} : f(x) \in V$ (dove $A_{x_0} = A \setminus \{x_0\}$).\\
+  \textbf{Caso $x_0 \in \R,\ \ell = +\infty$:} $\forall M \in \R\ \exists \delta > 0$ tale che $\forall x \in A : 0 < |x - x_0| < \delta \implies f(x) > M$.\\
+  \textbf{Caso $x_0 = -\infty,\ \ell \in \R$:} $\forall \varepsilon > 0\ \exists K \in \R$ tale che $\forall x \in A : x < K \implies |f(x) - \ell| < \varepsilon$.
+  \item \textbf{Teorema di unicità del limite:} Siano $A \subset \R$, $f : A \to \R$ e $x_0 \in \Rbar$ di accumulazione per $A$. Esiste al più un $\ell \in \Rbar$ tale che $\lim_{x \to x_0} f(x) = \ell$.\\
+  \textbf{Dimostrazione:} Procediamo per assurdo supponendo che esistano $\ell_1, \ell_2 \in \Rbar$ con $\ell_1 \neq \ell_2$ tali che $\lim_{x \to x_0} f(x) = \ell_1$ e $\lim_{x \to x_0} f(x) = \ell_2$. Per la proprietà di separazione (Hausdorff) in $\Rbar$, esistono un intorno $V_1$ di $\ell_1$ e un intorno $V_2$ di $\ell_2$ tali che $V_1 \cap V_2 = \emptyset$. Per la definizione generale di limite esistono due intorni $U_1, U_2$ di $x_0$ tali che:
+  \[
+    \forall x \in U_1 \cap A_{x_0} : f(x) \in V_1, \qquad \forall x \in U_2 \cap A_{x_0} : f(x) \in V_2.
+  \]
+  Posto $U := U_1 \cap U_2$, che è ancora un intorno di $x_0$, poiché $x_0$ è \textbf{punto di accumulazione} per $A$, l'insieme $U \cap A_{x_0}$ è non vuoto. Preso $\bar{x} \in U \cap A_{x_0}$, si avrebbe $f(\bar{x}) \in V_1 \cap V_2$, contraddicendo $V_1 \cap V_2 = \emptyset$. Dunque $\ell_1 = \ell_2$. (Senza l'ipotesi che $x_0$ sia di accumulazione, $U \cap A_{x_0}$ potrebbe essere vuoto e la condizione di limite sarebbe vacuamente vera per ogni $\ell \in \Rbar$.) \qedbox
+\end{enumerate}
+
+\soluzione{2.4}{Verifica diretta di limiti mediante la definizione}
+\begin{enumerate}[label=\alph*)]
+  \item Fissato arbitrariamente $\varepsilon > 0$, valutiamo $|(3x - 1) - 5| = |3x - 6| = 3|x - 2|$. Scegliendo $\delta := \dfrac{\varepsilon}{3} > 0$, per ogni $x \in \R$ tale che $0 < |x - 2| < \delta$ si ha
+  \[
+    |(3x - 1) - 5| = 3|x - 2| < 3\delta = \varepsilon,
+  \]
+  che dimostra $\lim_{x \to 2} (3x - 1) = 5$.
+  \item Fissato arbitrariamente $\varepsilon > 0$, per ogni $n \in \N$ si ha
+  \[
+    \left|\frac{2n + 1}{n + 3} - 2\right| = \left|\frac{2n + 1 - 2n - 6}{n + 3}\right| = \frac{5}{n + 3}.
+  \]
+  La disuguaglianza $\dfrac{5}{n + 3} < \varepsilon$ equivale a $n + 3 > \dfrac{5}{\varepsilon}$, cioè $n > \dfrac{5}{\varepsilon} - 3$. Per la proprietà di Archimede esiste $\nu \in \N$ tale che $\nu \ge \dfrac{5}{\varepsilon} - 3$ (ad es.\ $\nu = \max\!\big\{0,\; \lfloor 5/\varepsilon - 3 \rfloor\big\}$): allora per ogni $n > \nu$ vale $\left|\frac{2n+1}{n+3} - 2\right| < \varepsilon$, provando $\lim_{n \to +\infty}\frac{2n+1}{n+3} = 2$. \qedbox
+\end{enumerate}
+
+\soluzione{2.5}{Restrizioni, limiti unilaterali e criterio di non esistenza}
+\begin{enumerate}[label=\alph*)]
+  \item Se $\lim_{x \to x_0} f(x) = \ell$ e $B \subset A$ ha ancora $x_0$ come punto di accumulazione, allora $\lim_{x \to x_0} f|_B(x) = \ell$. \textbf{Criterio di non esistenza:} se esistono due sottoinsiemi $B_1, B_2 \subset A$, entrambi con $x_0$ punto di accumulazione, tali che $\lim_{x \to x_0} f|_{B_1}(x) \neq \lim_{x \to x_0} f|_{B_2}(x)$ (oppure almeno uno dei due limiti non esiste), allora $\lim_{x \to x_0} f(x)$ non esiste.
+  \item Il \textbf{limite destro} (risp.\ \textbf{sinistro}) di $f$ in $x_0 \in \R$ è il limite della restrizione di $f$ ad $A_{x_0}^+ = \{x \in A \mid x > x_0\}$ (risp.\ $A_{x_0}^- = \{x \in A \mid x < x_0\}$), purché $x_0$ sia punto di accumulazione per $A_{x_0}^+$ (risp.\ $A_{x_0}^-$). Se $x_0$ è punto di accumulazione sia a destra sia a sinistra per $A$, allora $\lim_{x \to x_0} f(x) = \ell \iff \lim_{x \to x_0^-} f(x) = \lim_{x \to x_0^+} f(x) = \ell$. \qedbox
+\end{enumerate}
+
+\soluzione{2.6}{Calcolo di limiti algebrici, con radicali e unilaterali}
+\begin{enumerate}[label=\alph*)]
+  \item Scomponendo numeratore (differenza di cubi) e denominatore (differenza di quadrati), per $x \neq \pm 2$:
+  \[
+    \lim_{x \to 2} \frac{x^3 - 8}{x^2 - 4} = \lim_{x \to 2} \frac{(x - 2)(x^2 + 2x + 4)}{(x - 2)(x + 2)} = \lim_{x \to 2} \frac{x^2 + 2x + 4}{x + 2} = \frac{4 + 4 + 4}{4} = 3.
+  \]
+  \item Razionalizzando (moltiplicando e dividendo per $\sqrt{n^2 + 5n} + n > 0$ per $n \ge 1$):
+  \[
+    \lim_{n \to +\infty} \left(\sqrt{n^2 + 5n} - n\right) = \lim_{n \to +\infty} \frac{(n^2 + 5n) - n^2}{\sqrt{n^2 + 5n} + n} = \lim_{n \to +\infty} \frac{5n}{n\left(\sqrt{1 + \frac{5}{n}} + 1\right)} = \frac{5}{1 + 1} = \frac{5}{2}.
+  \]
+  \item Per $x \to 1$, il numeratore tende a $3 > 0$, mentre $x^2 - 1 = (x-1)(x+1) \to 0$ con segno positivo per $x > 1$ e negativo per $x \in \oo{-1}{1}$. Dunque:
+  \[
+    \lim_{x \to 1^+} \frac{x + 2}{x^2 - 1} = \frac{3}{0^+} = +\infty, \qquad \lim_{x \to 1^-} \frac{x + 2}{x^2 - 1} = \frac{3}{0^-} = -\infty.
+  \]
+  (Di conseguenza il limite bilatero per $x \to 1$ non esiste.) \qedbox
+\end{enumerate}
+
+\soluzione{2.7}{Successioni convergenti, sottosuccessioni e limitatezza}
+\begin{enumerate}[label=\alph*)]
+  \item Una successione $(a_n)_{n \in \N}$ si dice: \textbf{convergente} se esiste $\ell \in \R$ tale che $\forall \varepsilon > 0\ \exists \nu \in \N$ t.c.\ $\forall n > \nu : |a_n - \ell| < \varepsilon$; \textbf{limitata} se $\exists C \in \R_+$ t.c.\ $\forall n \in \N : |a_n| \le C$; una \textbf{sottosuccessione} (o estratta) di $(a_n)_{n \in \N}$ è una successione della forma $(a_{n_k})_{k \in \N}$ dove $(n_k)_{k \in \N}$ è una successione strettamente crescente di numeri naturali ($n_0 < n_1 < n_2 < \dots$).
+  \item \textbf{Dimostrazione:} Supponiamo $\lim_{n \to +\infty} a_n = \ell \in \R$. Applicando la definizione di limite con $\varepsilon = 1 > 0$, esiste $\nu \in \N$ tale che $\forall n > \nu : |a_n - \ell| < 1$. Per la disuguaglianza triangolare, per ogni $n > \nu$ si ottiene
+  \[
+    |a_n| = |(a_n - \ell) + \ell| \le |a_n - \ell| + |\ell| < 1 + |\ell|.
+  \]
+  L'insieme finito $\{|a_0|, |a_1|, \dots, |a_\nu|, 1 + |\ell|\}$ ammette massimo; posto $C := \max\{|a_0|, \dots, |a_\nu|, 1 + |\ell|\} \in \R_+$, si ha $|a_n| \le C$ sia per $n \le \nu$ (per definizione di massimo) sia per $n > \nu$ (poiché $|a_n| < 1 + |\ell| \le C$). Quindi $(a_n)$ è limitata.
+  \item Controesempio: $a_n = (-1)^n$ è limitata ($|a_n| = 1 \le 1\ \forall n \in \N$), ma non è convergente perché le sottosuccessioni $a_{2k} = 1 \to 1$ e $a_{2k+1} = -1 \to -1$ hanno limiti distinti. \qedbox
+\end{enumerate}
+
+\soluzione{2.8}{Dimostrazione della non esistenza di limiti tramite restrizioni e sottosuccessioni}
+\begin{enumerate}[label=\alph*)]
+  \item Consideriamo le due successioni di punti di $\R^*$:
+  \[
+    x_n = \frac{1}{2n\pi} \quad (n \in \N^*), \qquad y_n = \frac{1}{\pi + 2n\pi} \quad (n \in \N).
+  \]
+  Entrambe convergono a $0$, ma $\cos(1/x_n) = \cos(2n\pi) = 1 \to 1$ mentre $\cos(1/y_n) = \cos(\pi + 2n\pi) = -1 \to -1$. Per il teorema ponte (o il criterio delle restrizioni), $\lim_{x \to 0} \cos(1/x)$ non esiste.
+  \item Consideriamo le due sottosuccessioni di indici pari e dispari di $a_n = (-1)^n \frac{2n}{n+1}$:
+  \[
+    a_{2k} = \frac{4k}{2k + 1} = \frac{4}{2 + \frac{1}{k}} \xrightarrow[k \to +\infty]{} 2, \qquad
+    a_{2k+1} = -\frac{4k + 2}{2k + 2} = -\frac{4 + \frac{2}{k}}{2 + \frac{2}{k}} \xrightarrow[k \to +\infty]{} -2.
+  \]
+  Poiché ogni sottosuccessione di una successione regolare deve tendere allo stesso limite, $(a_n)$ è irregolare e il limite non esiste. \qedbox
+\end{enumerate}
+
+\soluzione{2.9}{Operazioni con i limiti in $\Rbar$ e forme indeterminate}
+\begin{enumerate}[label=\alph*)]
+  \item Le sette forme indeterminate in $\Rbar$ sono: $+\infty - \infty$, $0 \cdot \infty$, $\dfrac{0}{0}$, $\dfrac{\infty}{\infty}$, $0^0$, $\infty^0$, $1^\infty$.
+  \item L'unica implicazione sempre vera è la \textbf{2)}.
+  \begin{itemize}
+    \item \textbf{2) Vera:} Poiché $(b_n)$ è limitata, esiste $C \ge 0$ tale che $|b_n| \le C$ per ogni $n \in \N$. Dunque $0 \le |a_n b_n| = |a_n|\,|b_n| \le C|a_n|$. Poiché $a_n \to 0$, si ha $C|a_n| \to 0$, e per il teorema dei carabinieri $|a_n b_n| \to 0$, quindi $a_n b_n \to 0$.
+    \item \textbf{1) Falsa:} Controesempio: $a_n = n \to +\infty$, $b_n = \frac{1}{n} \to 0$, ma $a_n b_n = 1 \to 1 \neq 0$.
+    \item \textbf{3) Falsa:} Controesempio: $a_n = 2n \to +\infty$, $b_n = -n \to -\infty$, ma $a_n + b_n = n \to +\infty \neq 0$.
+    \item \textbf{4) Falsa:} Controesempio: $a_n = 1 + \frac{1}{n} \to 1$, $b_n = n \to +\infty$, ma $(a_n)^{b_n} = \left(1 + \frac{1}{n}\right)^n \to e \neq 1$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{2.10}{Calcolo diretto della derivata mediante il rapporto incrementale}
+\begin{enumerate}[label=\alph*)]
+  \item Per $x \neq -\frac{1}{2}$ e $h \neq 0$ tale che $2(x+h)+1 \neq 0$:
+  \[
+    \frac{f(x+h) - f(x)}{h} = \frac{1}{h}\left(\frac{1}{2x + 2h + 1} - \frac{1}{2x + 1}\right) = \frac{1}{h}\cdot \frac{(2x + 1) - (2x + 2h + 1)}{(2x + 2h + 1)(2x + 1)} = \frac{-2}{(2x + 2h + 1)(2x + 1)}.
+  \]
+  Passando al limite per $h \to 0$:
+  \[
+    f'(x) = \lim_{h \to 0} \frac{-2}{(2x + 2h + 1)(2x + 1)} = -\frac{2}{(2x + 1)^2}.
+  \]
+  \item Per $x > -\frac{1}{3}$ e $h \neq 0$ abbastanza piccolo affinché $3(x+h)+1 > 0$, razionalizziamo:
+  \[
+    \frac{g(x+h) - g(x)}{h} = \frac{\sqrt{3x + 3h + 1} - \sqrt{3x + 1}}{h} = \frac{(3x + 3h + 1) - (3x + 1)}{h\big(\sqrt{3x + 3h + 1} + \sqrt{3x + 1}\big)} = \frac{3}{\sqrt{3x + 3h + 1} + \sqrt{3x + 1}}.
+  \]
+  Passando al limite per $h \to 0$ (per continuità della radice):
+  \[
+    g'(x) = \frac{3}{2\sqrt{3x + 1}}. \qedbox
+  \]
+\end{enumerate}
+
+\soluzione{2.11}{Definizione di derivata, continuità e retta tangente}
+\begin{enumerate}[label=\alph*)]
+  \item $f : A \to \R$ è \textbf{derivabile} in $x_0 \in A$ (di accumulazione per $A$) se esiste finito il limite
+  \[
+    f'(x_0) := \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} \in \R.
+  \]
+  L'equazione della retta tangente al grafico di $f$ nel punto $(x_0, f(x_0))$ è $y = f(x_0) + f'(x_0)(x - x_0)$.
+  \item \textbf{Dimostrazione:} Per ogni $x \in A \setminus \{x_0\}$ vale l'identità
+  \[
+    f(x) = f(x_0) + \frac{f(x) - f(x_0)}{x - x_0}\,(x - x_0).
+  \]
+  Poiché $f$ è derivabile in $x_0$, il rapporto incrementale tende al numero finito $f'(x_0) \in \R$ per $x \to x_0$, mentre $x - x_0 \to 0$. Per l'algebra dei limiti:
+  \[
+    \lim_{x \to x_0} f(x) = f(x_0) + f'(x_0)\cdot 0 = f(x_0),
+  \]
+  dunque $f$ è continua in $x_0$.
+  \item Esempio: $f(x) = |x|$ su $\R$. È continua in $0$ perché $\lim_{x \to 0} |x| = 0 = f(0)$. Tuttavia il rapporto incrementale in $0$ è $\frac{|x|}{x} = \sgn(x)$, che ha limite destro $1$ e limite sinistro $-1$; poiché $1 \neq -1$, il limite non esiste e $f$ non è derivabile in $0$. \qedbox
+\end{enumerate}
+
+\soluzione{2.12}{Calcolo di rette tangenti}
+\begin{enumerate}[label=\alph*)]
+  \item Per $f(x) = e^{2x-2} + \log(x^2)$ (definita su $\R^*$, derivabile in $x_0 = 1$):
+  \[
+    f(1) = e^0 + \log 1 = 1, \qquad f'(x) = 2e^{2x-2} + \frac{2x}{x^2} = 2e^{2x-2} + \frac{2}{x} \implies f'(1) = 2 + 2 = 4.
+  \]
+  Equazione della retta tangente in $(1, 1)$: $y = 1 + 4(x - 1) = 4x - 3$.
+  \item Per $g(x) = x\arctg x$ (derivabile su $\R$):
+  \[
+    g(1) = 1 \cdot \arctg 1 = \frac{\pi}{4}, \qquad g'(x) = \arctg x + \frac{x}{1 + x^2} \implies g'(1) = \frac{\pi}{4} + \frac{1}{2}.
+  \]
+  Equazione della retta tangente in $\left(1, \frac{\pi}{4}\right)$:
+  \[
+    y = \frac{\pi}{4} + \left(\frac{\pi}{4} + \frac{1}{2}\right)(x - 1) = \left(\frac{\pi}{4} + \frac{1}{2}\right)x - \frac{1}{2}. \qedbox
+  \]
+\end{enumerate}
+
+\soluzione{2.13}{Regole di derivazione: somma, prodotto, composta e inversa}
+\begin{enumerate}[label=\alph*)]
+  \item Se $f, g : A \to \R$ sono derivabili in $x_0$: $(\alpha f + \beta g)'(x_0) = \alpha f'(x_0) + \beta g'(x_0)$; $(fg)'(x_0) = f'(x_0)g(x_0) + f(x_0)g'(x_0)$; se $g(x) \neq 0$ in un intorno di $x_0$, $(f/g)'(x_0) = \frac{f'(x_0)g(x_0) - f(x_0)g'(x_0)}{[g(x_0)]^2}$. Se $f : A \to B$ è derivabile in $x_0$ e $g : B \to \R$ è derivabile in $f(x_0)$ (con $f(x_0)$ di accumulazione per $B$), allora $(g \circ f)'(x_0) = g'(f(x_0))\,f'(x_0)$.
+  \item \textbf{Teorema di derivazione della funzione inversa:} Sia $f : A \to \R$ iniettiva, $x_0 \in A$ di accumulazione per $A$ e $g = f^{-1} : f(A) \to \R$. Se $f$ è derivabile in $x_0$ con \textbf{$f'(x_0) \neq 0$} e $g$ è continua in $y_0 = f(x_0)$ (automatico se $f$ è continua su un intervallo), allora $g$ è derivabile in $y_0$ e $g'(y_0) = \dfrac{1}{f'(x_0)} = \dfrac{1}{f'(g(y_0))}$.\\
+  \textbf{Applicazione a $\arctg$:} $f(x) = \tg x$ su $\oo{-\frac{\pi}{2}}{\frac{\pi}{2}}$ è continua, strettamente crescente (con immagine $\R$) e derivabile con $f'(x) = 1 + \tg^2 x \ge 1 > 0$. Posto $x = \arctg y$ (così $\tg x = y$), si ottiene per ogni $y \in \R$:
+  \[
+    D(\arctg y) = \frac{1}{1 + \tg^2(\arctg y)} = \frac{1}{1 + y^2}. \qedbox
+  \]
+\end{enumerate}
+
+\soluzione{2.14}{Derivata della funzione inversa senza inversione esplicita}
+\begin{enumerate}[label=\alph*)]
+  \item La funzione $f(x) = x^3 + 2x + e^x$ è continua e derivabile su $\R$ con derivata
+  \[
+    f'(x) = 3x^2 + 2 + e^x > 2 > 0 \qquad \forall x \in \R.
+  \]
+  Poiché $f'(x) > 0$ sull'intervallo $\R$, $f$ è \textbf{strettamente crescente} e quindi \textbf{iniettiva} (dunque invertibile) su $\R$. Inoltre $\lim_{x \to -\infty} f(x) = -\infty$ e $\lim_{x \to +\infty} f(x) = +\infty$; per il teorema dei valori intermedi di Bolzano (2ª forma), l'immagine $f(\R)$ è un intervallo di estremi $-\infty$ e $+\infty$, cioè $f(\R) = \R$.
+  \item Cerchiamo l'unico $x_0 \in \R$ tale che $f(x_0) = 1$. Per ispezione diretta $f(0) = 0 + 0 + e^0 = 1$, quindi $f^{-1}(1) = 0$. Poiché $f$ è continua e iniettiva sull'intervallo $\R$, $f^{-1}$ è continua su $\R$; inoltre $f'(0) = 0 + 2 + 1 = 3 \neq 0$. Per il teorema di derivazione della funzione inversa:
+  \[
+    (f^{-1})'(1) = \frac{1}{f'(0)} = \frac{1}{3}.
+  \]
+  La retta tangente al grafico di $f^{-1}$ nel punto $(1, 0)$ ha equazione $y = 0 + \dfrac{1}{3}(x - 1) = \dfrac{1}{3}x - \dfrac{1}{3}$. \qedbox
+\end{enumerate}

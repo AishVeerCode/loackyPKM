@@ -1,0 +1,604 @@
+% ============================================================================
+% SOLUZIONI LIVELLO 3
+% ============================================================================
+\sollevelheader{3}{Proprietà di $\sup/\inf$, Contiguità, Limiti Notevoli e Continuità}
+
+\soluzione{3.1}{Proprietà caratteristiche di $\sup$ e $\inf$ e conseguenze strutturali}
+\begin{enumerate}[label=\alph*)]
+  \item L'\textbf{estremo superiore} $\sup A$ è il minimo dell'insieme dei maggioranti di $A$: $\sup A := \min\{M \in \R \mid \forall x \in A : x \le M\}$. Un numero $\lambda \in \R$ coincide con $\sup A$ se e solo se verifica le due \textbf{proprietà caratteristiche}:
+  \[
+    \begin{cases}
+      1)\;\; \forall x \in A : x \le \lambda, \\
+      2)\;\; \forall \varepsilon > 0\ \exists x \in A \text{ t.c. } x > \lambda - \varepsilon \quad \big(\text{equiv.: } \forall b \in \R,\; b < \lambda \Rightarrow \exists x \in A \text{ t.c. } x > b\big).
+    \end{cases}
+  \]
+  \item Se esiste $a \in A$ con $a > 7$, per la prima proprietà caratteristica dell'estremo superiore vale $\sup A \ge a$; per transitività segue la disuguaglianza \textbf{stretta} $\sup A > 7$.
+  \item Se per ogni $a \in A$ esiste $x \in A$ con $x > a$, nessun elemento di $A$ è maggiorante di $A$. Pertanto \textbf{$A$ non ammette massimo} ($\max A$ non esiste) e, poiché $A$ è limitato superiormente, si ha necessariamente $\sup A \notin A$. \qedbox
+\end{enumerate}
+
+\soluzione{3.2}{Verifica di $\inf$ e $\sup$ mediante le proprietà caratteristiche}
+Per ogni $n \in \N^*$ riscriviamo il termine generico di $A$:
+\[
+  a_n = \frac{n^2 + 2}{n^2 + 1} = 1 + \frac{1}{n^2 + 1}.
+\]
+\begin{itemize}
+  \item \textbf{Verifica di $\sup A = \max A = \frac{3}{2}$:} per ogni $n \in \N^*$ si ha $n \ge 1 \implies n^2 + 1 \ge 2 \implies \frac{1}{n^2+1} \le \frac{1}{2} \implies a_n \le \frac{3}{2}$ (prima proprietà: $\frac{3}{2}$ è maggiorante). Inoltre per $n = 1$ vale $a_1 = \frac{3}{2} \in A$, il che soddisfa automaticamente la seconda proprietà caratteristica (per ogni $\varepsilon > 0$, $a_1 = \frac{3}{2} > \frac{3}{2} - \varepsilon$) e prova che $\max A = \sup A = \frac{3}{2}$.
+  \item \textbf{Verifica di $\inf A = 1$ (nessun minimo):}
+  \begin{enumerate}[label=\arabic*)]
+    \item per ogni $n \in \N^*$ si ha $\frac{1}{n^2+1} > 0$, quindi $a_n = 1 + \frac{1}{n^2+1} > 1$: dunque $1$ è un minorante di $A$ e $1 \notin A$;
+    \item fissato arbitrariamente $\varepsilon > 0$, cerchiamo $n \in \N^*$ tale che $1 + \frac{1}{n^2+1} < 1 + \varepsilon \iff n^2 + 1 > \frac{1}{\varepsilon}$. Per la proprietà di Archimede esiste $n \in \N^*$ tale che $n > \frac{1}{\varepsilon}$; poiché $n^2 + 1 > n > \frac{1}{\varepsilon}$, si ottiene $a_n < 1 + \varepsilon$.
+  \end{enumerate}
+  Sono verificate entrambe le proprietà caratteristiche, dunque $\inf A = 1$. Poiché $1 \notin A$, \textbf{non esiste $\min A$}. \qedbox
+\end{itemize}
+
+\soluzione{3.3}{Insiemi contigui e caratterizzazione della contiguità in $\R$}
+\begin{enumerate}[label=\alph*)]
+  \item Due sottoinsiemi non vuoti e separati $A, B \subset \R$ ($A \le B$) si dicono \textbf{contigui} se $\sup A = \inf B$, ovvero se ammettono un \textbf{unico} elemento separatore.
+  \item \textbf{Proposizione:} Siano $A, B \subset \R$ non vuoti con $A \le B$. Sono equivalenti: (i) $A$ e $B$ sono contigui ($\sup A = \inf B$); (ii) $\forall \varepsilon > 0\ \exists a \in A,\ \exists b \in B$ tali che $b - a < \varepsilon$.\\
+  \textbf{Dimostrazione:} Poiché $A \le B$, esistono finiti $\sup A, \inf B \in \R$ con $\forall a \in A,\ \forall b \in B : a \le \sup A \le \inf B \le b$.
+  \begin{itemize}
+    \item $(i) \Rightarrow (ii)$: posto $\lambda := \sup A = \inf B$, fissiamo $\varepsilon > 0$. Per la seconda proprietà caratteristica del $\sup$, esiste $a \in A$ con $a > \lambda - \frac{\varepsilon}{2}$ (cioè $-a < \frac{\varepsilon}{2} - \lambda$). Per la seconda proprietà caratteristica dell'$\inf$, esiste $b \in B$ con $b < \lambda + \frac{\varepsilon}{2}$. Sommando membro a membro: $b - a < \left(\lambda + \frac{\varepsilon}{2}\right) + \left(\frac{\varepsilon}{2} - \lambda\right) = \varepsilon$.
+    \item $(ii) \Rightarrow (i)$: fissiamo arbitrariamente $\varepsilon > 0$. Per $(ii)$ esistono $a \in A$ e $b \in B$ con $b - a < \varepsilon$. Essendo $a \le \sup A \le \inf B \le b$, segue $0 \le \inf B - \sup A \le b - a < \varepsilon$. Poiché $x := \inf B - \sup A \ge 0$ soddisfa $0 \le x < \varepsilon$ per \emph{ogni} $\varepsilon > 0$, deve essere $x = 0$ (altrimenti per $\varepsilon = x/2 > 0$ si avrebbe la contraddizione $x < x/2$). Dunque $\sup A = \inf B$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{3.4}{Verifica di contiguità e determinazione dell'elemento separatore}
+Siano $a_n = 2 - \frac{3}{n+1} \in A$ e $b_m = 2 + \frac{1}{2^m} \in B$ ($n, m \in \N$).
+\begin{itemize}
+  \item \textbf{Separazione:} per ogni $n, m \in \N$ si ha $\frac{3}{n+1} > 0$ e $\frac{1}{2^m} > 0$, quindi $a_n < 2 < b_m$. Dunque $A \le B$ e $2$ è un elemento separatore.
+  \item \textbf{Contiguità:} fissato arbitrariamente $\varepsilon > 0$, cerchiamo $n, m \in \N$ tali che $b_m - a_n = \frac{1}{2^m} + \frac{3}{n+1} < \varepsilon$. Per la proprietà di Archimede:
+  \begin{itemize}
+    \item esiste $n \in \N$ con $n + 1 > \frac{6}{\varepsilon}$, da cui $\frac{3}{n+1} < \frac{\varepsilon}{2}$;
+    \item esiste $m \in \N$ con $m > \frac{2}{\varepsilon}$; per la disuguaglianza di Bernoulli ($2^m = (1+1)^m \ge 1 + m > m > \frac{2}{\varepsilon}$), si ha $\frac{1}{2^m} < \frac{\varepsilon}{2}$.
+  \end{itemize}
+  Pertanto $b_m - a_n < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon$. Per la caratterizzazione della contiguità, $A$ e $B$ sono contigui. Poiché $2$ è già stato verificato elemento separatore, esso è l'\textbf{unico elemento separatore} ($\sup A = \inf B = 2$). \qedbox
+\end{itemize}
+
+\soluzione{3.5}{Permanenza e prolungamento delle disuguaglianze}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Permanenza delle disuguaglianze:} Siano $f, g : A \to \R$, $x_0 \in \Rbar$ di accumulazione per $A$, $\lim_{x \to x_0} f(x) = \ell$ e $\lim_{x \to x_0} g(x) = m$ in $\Rbar$ con $\ell > m$. Allora esiste un intorno $U$ di $x_0$ tale che $\forall x \in A \cap U_{x_0} : f(x) > g(x)$.\\
+  \textbf{Dimostrazione:} Poiché $\ell > m$ in $\Rbar$, esistono due intorni $V_1$ di $\ell$ e $V_2$ di $m$ disgiunti e strettamente separati tali che $\forall y_1 \in V_1,\ \forall y_2 \in V_2 : y_1 > y_2$ (es.\ se $\ell, m \in \R$, $r = \frac{\ell - m}{2} > 0$, $V_1 = \oo{\ell-r}{\ell+r}$, $V_2 = \oo{m-r}{m+r}$; analogamente nei casi con $\pm\infty$). Dalla definizione di limite esistono due intorni $U_1, U_2$ di $x_0$ tali che $\forall x \in A \cap (U_1)_{x_0} : f(x) \in V_1$ e $\forall x \in A \cap (U_2)_{x_0} : g(x) \in V_2$. Posto $U := U_1 \cap U_2$, per ogni $x \in A \cap U_{x_0}$ si ha $f(x) \in V_1$ e $g(x) \in V_2$, quindi $f(x) > g(x)$.
+  \item \textbf{Prolungamento delle disuguaglianze:} Se esistono $\lim_{x \to x_0} f(x) = \ell$ e $\lim_{x \to x_0} g(x) = m$ in $\Rbar$ e $f(x) \le g(x)$ in un intorno $U_1$ di $x_0$ (per $x \in A \cap (U_1)_{x_0}$), allora $\ell \le m$.\\
+  \textbf{Dimostrazione (per assurdo):} Se fosse $\ell > m$, per il teorema della permanenza delle disuguaglianze esisterebbe un intorno $U_2$ di $x_0$ tale che $\forall x \in A \cap (U_2)_{x_0} : f(x) > g(x)$. Posto $U := U_1 \cap U_2$, poiché $x_0$ è di accumulazione per $A$, esiste $\bar{x} \in A \cap U_{x_0}$; in tale punto si avrebbe simultaneamente $f(\bar{x}) \le g(\bar{x})$ e $f(\bar{x}) > g(\bar{x})$, assurdo. Dunque $\ell \le m$.
+  \item Controesempio: $f(x) = x^2$ e $g(x) = |x|$ in un intorno di $x_0 = 0$. Per ogni $x \in \oo{-1}{1}\setminus\{0\}$ vale $x^2 < |x|$, ma $\lim_{x \to 0} x^2 = 0 = \lim_{x \to 0} |x|$. \qedbox
+\end{enumerate}
+
+\soluzione{3.6}{Calcolo di limiti mediante limiti notevoli}
+\begin{enumerate}[label=\alph*)]
+  \item Riscriviamo moltiplicando e dividendo per gli argomenti infinitesimi corrispondenti (per $x \neq 0$ vicino a $0$):
+  \[
+    \frac{\sen(5x)\,\log(1 + 2x)}{(e^{3x} - 1)\,\tg(4x)} = \frac{\sen(5x)}{5x} \cdot \frac{\log(1 + 2x)}{2x} \cdot \frac{3x}{e^{3x} - 1} \cdot \frac{4x}{\tg(4x)} \cdot \frac{5x \cdot 2x}{3x \cdot 4x}.
+  \]
+  Per $x \to 0$, ciascuno dei primi quattro fattori tende a $1$ per i limiti notevoli (e sostituzione $t = kx \to 0$), mentre l'ultimo vale costantemente $\frac{10}{12} = \frac{5}{6}$. Pertanto il limite vale $\dfrac{5}{6}$.
+  \item Per $x > \frac{1}{2}$ riscriviamo la base come $1 + \frac{6}{2x - 1}$:
+  \[
+    \left(\frac{2x + 5}{2x - 1}\right)^{3x} = \left(1 + \frac{6}{2x - 1}\right)^{3x} = \left[\left(1 + \frac{1}{\frac{2x - 1}{6}}\right)^{\frac{2x - 1}{6}}\right]^{\frac{18x}{2x - 1}}.
+  \]
+  Posto $y = \frac{2x - 1}{6}$, per $x \to +\infty$ si ha $y \to +\infty$, dunque $\left(1 + \frac{1}{y}\right)^y \to e$; inoltre l'esponente esterno soddisfa $\lim_{x \to +\infty} \frac{18x}{2x - 1} = \lim_{x \to +\infty}\frac{18}{2 - 1/x} = 9$. Per continuità dell'esponenziale il limite vale $e^9$. \qedbox
+\end{enumerate}
+
+\soluzione{3.7}{Teorema dei carabinieri e limite notevole $\lim_{x \to 0}\frac{\sen x}{x} = 1$}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Enunciato:} Siano $f, g, h : A \to \R$, $x_0 \in \Rbar$ di accumulazione per $A$. Se esiste un intorno $U_0$ di $x_0$ tale che $\forall x \in A \cap (U_0)_{x_0} : f(x) \le g(x) \le h(x)$ e $\lim_{x \to x_0} f(x) = \lim_{x \to x_0} h(x) = \ell \in \Rbar$, allora esiste $\lim_{x \to x_0} g(x) = \ell$.\\
+  \textbf{Dimostrazione:} Sia $V$ un arbitrario intorno di $\ell$ in $\Rbar$. Ogni intorno di $\ell$ in $\Rbar$ è un intervallo, quindi se $y_1, y_2 \in V$ e $y_1 \le y \le y_2$, allora $y \in V$. Per le ipotesi sui limiti di $f$ e $h$, esistono due intorni $U_1, U_2$ di $x_0$ tali che $\forall x \in A \cap (U_1)_{x_0} : f(x) \in V$ e $\forall x \in A \cap (U_2)_{x_0} : h(x) \in V$. Posto $U := U_0 \cap U_1 \cap U_2$, per ogni $x \in A \cap U_{x_0}$ valgono $f(x), h(x) \in V$ e $f(x) \le g(x) \le h(x)$, dunque $g(x) \in V$. Data l'arbitrarietà di $V$, $\lim_{x \to x_0} g(x) = \ell$.
+  \item Sulla circonferenza goniometrica, per $x \in \oo{0}{\frac{\pi}{2}}$, il confronto tra le aree di triangolo iscritto, settore circolare e triangolo circoscritto fornisce $\frac{\sen x}{2} < \frac{x}{2} < \frac{\tg x}{2}$, cioè $\sen x < x < \frac{\sen x}{\cos x}$.
+  \begin{itemize}
+    \item Poiché $\sen$ è dispari, per ogni $x \in \oo{-\frac{\pi}{2}}{\frac{\pi}{2}} \setminus \{0\}$ vale $|\sen x| < |x|$, cioè $-|x| < \sen x < |x|$; per i carabinieri $\lim_{x \to 0} \sen x = 0$.
+    \item Da $\cos x = 1 - 2\sen^2(x/2)$ e $0 \le \sen^2(x/2) \le x^2/4 \to 0$, per i carabinieri e l'algebra dei limiti segue $\lim_{x \to 0} \cos x = 1$.
+    \item Per $x \in \oo{0}{\frac{\pi}{2}}$, dividendo $\sen x < x < \frac{\sen x}{\cos x}$ per $\sen x > 0$ e passando ai reciproci si ottiene $\cos x < \frac{\sen x}{x} < 1$. Poiché sia $\cos x$ sia $\frac{\sen x}{x}$ sono funzioni pari, la doppia disuguaglianza $\cos x < \frac{\sen x}{x} < 1$ vale per ogni $x \in \oo{-\frac{\pi}{2}}{\frac{\pi}{2}} \setminus \{0\}$. Poiché $\lim_{x \to 0} \cos x = 1 = \lim_{x \to 0} 1$, per il teorema dei carabinieri si conclude $\lim_{x \to 0} \frac{\sen x}{x} = 1$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{3.8}{Gerarchie di infinitesimi e di infiniti}
+\begin{enumerate}[label=\alph*)]
+  \item L'ordine corretto dall'infinitesimo di ordine inferiore (più lento) all'ordine superiore (più veloce) è:
+  \[
+    b_n = \frac{1}{(\log n)^3}, \qquad d_n = \frac{1}{\sqrt{n}}, \qquad a_n = \frac{\log n}{n}, \qquad e_n = \frac{n^4}{2^n}, \qquad c_n = \frac{2^n}{n!}.
+  \]
+  Giustificazione dei rapporti per $n \to +\infty$ tramite le gerarchie di infiniti ($\log^\beta n \ll n^\alpha \ll a^n \ll n!$ per $\alpha, \beta > 0$, $a > 1$):
+  \begin{itemize}
+    \item $\dfrac{d_n}{b_n} = \dfrac{(\log n)^3}{n^{1/2}} = \left(\dfrac{\log n}{n^{1/6}}\right)^3 \to 0 \implies d_n = o(b_n)$;
+    \item $\dfrac{a_n}{d_n} = \dfrac{\log n}{\sqrt{n}} \to 0 \implies a_n = o(d_n)$;
+    \item $\dfrac{e_n}{a_n} = \dfrac{n^5}{2^n \log n} \le \dfrac{n^5}{2^n} \to 0 \implies e_n = o(a_n)$;
+    \item $\dfrac{c_n}{e_n} = \dfrac{4^n}{n^4 \, n!} \le \dfrac{4^n}{n!} \to 0 \implies c_n = o(e_n)$ (poiché $\frac{4^n}{n!} \to 0$).
+  \end{itemize}
+  \item Raccogliendo l'infinito di ordine superiore $3^x$ a numeratore e denominatore:
+  \[
+    \lim_{x \to +\infty} \frac{(\log x)^5 + 2^x}{x^{10} + 3^x} = \lim_{x \to +\infty} \frac{3^x\left(\frac{(\log x)^5}{3^x} + \left(\frac{2}{3}\right)^x\right)}{3^x\left(\frac{x^{10}}{3^x} + 1\right)} = \frac{0 + 0}{0 + 1} = 0,
+  \]
+  poiché per la gerarchia di infiniti $\frac{(\log x)^5}{3^x} \to 0$, $\frac{x^{10}}{3^x} \to 0$, e $(2/3)^x \to 0$ essendo $0 < \frac{2}{3} < 1$. \qedbox
+\end{enumerate}
+
+\soluzione{3.9}{Confronto locale e limiti di funzioni composte}
+\begin{enumerate}[label=\alph*)]
+  \item Supponendo $g(x) \neq 0$ in un intorno forato di $x_0$:
+  \begin{itemize}
+    \item $f = o(g)$ per $x \to x_0$ se $\displaystyle \lim_{x \to x_0} \frac{f(x)}{g(x)} = 0$;
+    \item $f \asymp g$ (stesso ordine) se esistono $c_1, c_2 > 0$ tali che $c_1 |g(x)| \le |f(x)| \le c_2 |g(x)|$ in un intorno forato di $x_0$ (in particolare se $\lim_{x \to x_0} \frac{f(x)}{g(x)} = \ell \in \R^*$);
+    \item $f \sim g$ ($f$ asintotica a $g$) se $\displaystyle \lim_{x \to x_0} \frac{f(x)}{g(x)} = 1$.
+  \end{itemize}
+  \item \textbf{Teorema sul limite delle funzioni composte:} Siano $f : A \to B$, $g : B \to \R$, $x_0 \in \Rbar$ di accumulazione per $A$, $y_0 \in \Rbar$ di accumulazione per $B$. Se $\lim_{x \to x_0} f(x) = y_0$, $\lim_{y \to y_0} g(y) = \ell$ e vale \emph{una delle due} condizioni: (1) $f(x) \neq y_0$ in un intorno forato di $x_0$, oppure (2) $y_0 \in B$ e $g$ è continua in $y_0$ (con $\ell = g(y_0)$), allora $\lim_{x \to x_0} g(f(x)) = \ell$.
+  \item Poiché $\sen(x^3) \sim x^3$ per $x \to 0$:
+  \begin{itemize}
+    \item $f(x) = x^4$ verifica $\frac{x^4}{\sen(x^3)} = x \cdot \frac{x^3}{\sen(x^3)} \to 0 \cdot 1 = 0$, quindi $x^4 = o(\sen(x^3))$;
+    \item $g(x) = x^2$ verifica $\frac{\sen(x^3)}{x^2} = x \cdot \frac{\sen(x^3)}{x^3} \to 0 \cdot 1 = 0$, quindi $\sen(x^3) = o(x^2)$. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{3.10}{Continuità parametrica di una funzione definita a tratti}
+Su $\oo{-\frac{1}{2}}{0}$ e su $\oo{0}{+\infty}$ la funzione $f$ è continua per ogni $a, b \in \R$ come composizione e quoziente di funzioni continue con denominatori non nulli (poiché $1 + 2x \in \oo{0}{1} \Rightarrow \log(1+2x) < 0$, e $x^2 > 0$ per $x > 0$). Resta da imporre la continuità nel punto $x_0 = 0$: $\lim_{x \to 0^-} f(x) = f(0) = \lim_{x \to 0^+} f(x)$.
+\begin{itemize}
+  \item \textbf{Limite sinistro:} se $a = 0$, il numeratore è identicamente nullo e il limite è $0 = \frac{a}{2}$. Per $a \neq 0$, usando i limiti notevoli $\frac{e^{ax}-1}{ax} \to 1$ e $\frac{\log(1+2x)}{2x} \to 1$:
+  \[
+    \lim_{x \to 0^-} \frac{e^{ax} - 1}{\log(1 + 2x)} = \lim_{x \to 0^-} \left(\frac{e^{ax} - 1}{ax} \cdot \frac{2x}{\log(1 + 2x)} \cdot \frac{a}{2}\right) = 1 \cdot 1 \cdot \frac{a}{2} = \frac{a}{2}.
+  \]
+  Quindi per ogni $a \in \R$ si ha $\lim_{x \to 0^-} f(x) = \dfrac{a}{2}$.
+  \item \textbf{Limite destro:} ponendo $t = 2x \to 0^+$ e usando $\lim_{t \to 0} \frac{1 - \cos t}{t^2} = \frac{1}{2}$:
+  \[
+    \lim_{x \to 0^+} \left(\frac{1 - \cos(2x)}{x^2} + a\right) = \lim_{x \to 0^+} \left(4 \cdot \frac{1 - \cos(2x)}{(2x)^2} + a\right) = 4 \cdot \frac{1}{2} + a = 2 + a.
+  \]
+\end{itemize}
+Uguagliando i due limiti a $f(0) = b$:
+\[
+  \begin{cases}
+    \dfrac{a}{2} = 2 + a, \\[6pt]
+    b = \dfrac{a}{2}
+  \end{cases}
+  \iff
+  \begin{cases}
+    -\dfrac{a}{2} = 2 \iff a = -4, \\[6pt]
+    b = -2.
+  \end{cases}
+\]
+La funzione $f$ è continua su tutto $\oo{-\frac{1}{2}}{+\infty}$ se e solo se $a = -4$ e $b = -2$. \qedbox
+
+\soluzione{3.11}{Teorema sui limiti unilaterali delle funzioni monotone e numero di Nepero}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Enunciato:} Sia $f : A \to \R$ crescente (risp.\ decrescente). (i) Se $x_0 \in \Rbar$ è di accumulazione a sinistra per $A$, allora $\lim_{x \to x_0^-} f(x) = \sup_{A_{x_0}^-} f$ (risp.\ $\inf_{A_{x_0}^-} f$). (ii) Se $x_0$ è di accumulazione a destra per $A$, allora $\lim_{x \to x_0^+} f(x) = \inf_{A_{x_0}^+} f$ (risp.\ $\sup_{A_{x_0}^+} f$).\\
+  \textbf{Dimostrazione:} (i) Caso $f$ crescente: posto $\ell := \sup_{A_{x_0}^-} f \in \oc{-\infty}{+\infty}$, sia $V$ un intorno di $\ell$ con estremo sinistro $\lambda \in \R$ ($\lambda < \ell$ e $\oc{\lambda}{\ell} \cap \R \subset V$). Per la seconda proprietà caratteristica del $\sup$, esiste $a \in A_{x_0}^-$ ($a < x_0$) con $f(a) > \lambda$. Per crescenza di $f$, per ogni $x \in \oo{a}{x_0} \cap A$ vale $\lambda < f(a) \le f(x) \le \ell$, quindi $f(x) \in V$. Scelto $U = \oo{x_0 - (x_0 - a)}{x_0 + (x_0 - a)}$ se $x_0 \in \R$ oppure $U = \oc{a}{+\infty}$ se $x_0 = +\infty$, si ha $U \cap A_{x_0}^- = \oo{a}{x_0} \cap A$, provando $\lim_{x \to x_0^-} f(x) = \ell$. Il caso $f$ decrescente si ottiene applicando il precedente a $-f$ (poiché $\sup(-f) = -\inf f$).\\
+  (ii) Caso $f$ crescente: posto $\ell := \inf_{A_{x_0}^+} f \in \co{-\infty}{+\infty}$ e preso un intorno $V$ di $\ell$ con estremo destro $\lambda > \ell$, per la seconda proprietà caratteristica dell'$\inf$ esiste $b \in A_{x_0}^+$ ($b > x_0$) con $f(b) < \lambda$. Per ogni $x \in \oo{x_0}{b} \cap A$ risulta $\ell \le f(x) \le f(b) < \lambda \Rightarrow f(x) \in V$, provando $\lim_{x \to x_0^+} f(x) = \ell$. Il caso decrescente segue applicando questo a $-f$.
+  \item \textbf{Corollario per successioni ($A = \N,\ x_0 = +\infty$):} ogni successione crescente converge o diverge a $\sup_{n \in \N} a_n$; ogni successione decrescente tende a $\inf_{n \in \N} a_n$. Il \textbf{numero di Nepero} $e$ si definisce come il limite della successione $e_n = \left(1 + \frac{1}{n}\right)^n$ ($n \in \N^*$), che è strettamente crescente e limitata superiormente (da $3$), quindi convergente a $e = \sup_{n \in \N^*} \left(1 + \frac{1}{n}\right)^n \in \oo{2}{3}$. \qedbox
+\end{enumerate}
+
+\soluzione{3.12}{Prolungamento per continuità e classificazione delle discontinuità}
+\begin{enumerate}[label=\alph*)]
+  \item Poiché $1 \notin \dom(f) = \R \setminus \{1\}$, $f$ non è discontinua in $1$, ma è di accumulazione per $\dom(f)$. Calcoliamo il limite usando $x^2 - 1 = (x - 1)(x + 1)$ e il limite notevole $\frac{\sen t}{t} \to 1$ per $t = x^2 - 1 \to 0$:
+  \[
+    \lim_{x \to 1} \frac{\sen(x^2 - 1)}{x - 1} = \lim_{x \to 1} \frac{\sen(x^2 - 1)}{x^2 - 1} \cdot (x + 1) = 1 \cdot 2 = 2 \in \R.
+  \]
+  Dunque $f$ è \textbf{prolungabile per continuità} in $x_0 = 1$ ponendo $\bar{f}(1) = 2$.
+  \item In $x_0 = 2 \in \dom(g) = \R$: per $x \to 2^+$ si ha $\frac{1}{x-2} \to +\infty$, quindi $\lim_{x \to 2^+} g(x) = \frac{\pi}{2}$; per $x \to 2^-$ si ha $\frac{1}{x-2} \to -\infty$, quindi $\lim_{x \to 2^-} g(x) = -\frac{\pi}{2}$. I due limiti unilaterali esistono finiti ma sono distinti: $x_0 = 2$ è una \textbf{discontinuità di prima specie (di salto)} con salto $\frac{\pi}{2} - \left(-\frac{\pi}{2}\right) = \pi$.
+  \item In $x_0 = 0 \in \dom(h) = \R$: $\lim_{x \to 0^+} e^{1/x} = +\infty$ (poiché $1/x \to +\infty$), mentre $\lim_{x \to 0^-} e^{1/x} = 0$ (poiché $1/x \to -\infty$). Essendo infinito il limite destro, $x_0 = 0$ è una \textbf{discontinuità di seconda specie}. \qedbox
+\end{enumerate}
+
+\soluzione{3.13}{Funzioni continue, continuità delle composte e continuità delle monotone}
+\begin{enumerate}[label=\alph*)]
+  \item $f : A \to \R$ è \textbf{continua} in $x_0 \in A$ se per ogni intorno $V$ di $f(x_0)$ esiste un intorno $U$ di $x_0$ tale che $\forall x \in U \cap A : f(x) \in V$. Se $x_0 \in A$ è un \textbf{punto isolato} di $A$, esiste un intorno $U$ di $x_0$ con $U \cap A = \{x_0\}$; poiché $f(x_0) \in V$ per ogni intorno $V$ di $f(x_0)$, $f$ è \textbf{sempre continua} in ogni punto isolato di $A$.
+  \item \textbf{Teorema:} Siano $f : A \to B$ continua in $x_0 \in A$ e $g : B \to \R$ continua in $y_0 = f(x_0) \in B$; allora $g \circ f : A \to \R$ è continua in $x_0$.\\
+  \textbf{Dimostrazione:} Sia $W$ un intorno arbitrario di $g(f(x_0))$. Poiché $g$ è continua in $f(x_0)$, esiste un intorno $V$ di $f(x_0)$ tale che $\forall y \in V \cap B : g(y) \in W$. Poiché $f$ è continua in $x_0$, in corrispondenza dell'intorno $V$ esiste un intorno $U$ di $x_0$ tale che $\forall x \in U \cap A : f(x) \in V$. Essendo $f(A) \subset B$, per ogni $x \in U \cap A$ si ha $f(x) \in V \cap B$ e dunque $(g \circ f)(x) = g(f(x)) \in W$. Per l'arbitrarietà di $W$, $g \circ f$ è continua in $x_0$.
+  \item Se $f : A \to \R$ è monotona e la sua immagine $f(A)$ è un \textbf{intervallo}, allora $f$ è continua su $A$ (Teorema 3.4, Lez.\ 20). In generale, i punti di discontinuità di una funzione monotona possono essere solo \textbf{eliminabili o di prima specie} (mai di seconda specie, poiché i limiti unilaterali in ogni punto di accumulazione interno esistono sempre finiti). \qedbox
+\end{enumerate}
+
+\soluzione{3.14}{Limite parametrico a $0^+$ mediante equivalenze asintotiche}
+La risposta corretta è \textbf{2) $0 < \alpha \le 1$}. Per $x \to 0^+$, applicando i limiti notevoli $\frac{(1+t)^{1/2}-1}{t} \to \frac{1}{2}$ (con $t = 4x \to 0^+$) e $\frac{\sen u}{u} \to 1$ (con $u = x^\alpha \to 0^+$, poiché $\alpha > 0$):
+\[
+  \sqrt{1 + 4x} - 1 = \frac{(1 + 4x)^{1/2} - 1}{4x} \cdot 4x \sim \frac{1}{2}\cdot 4x = 2x, \qquad \sen(x^\alpha) \sim x^\alpha.
+\]
+Per il principio di sostituzione nei rapporti:
+\[
+  \lim_{x \to 0^+} \frac{\sqrt{1 + 4x} - 1}{\sen(x^\alpha)} = \lim_{x \to 0^+} \frac{2x}{x^\alpha} = \lim_{x \to 0^+} 2x^{1 - \alpha} =
+  \begin{cases}
+    0 & \text{se } 0 < \alpha < 1, \\
+    2 & \text{se } \alpha = 1, \\
+    +\infty & \text{se } \alpha > 1.
+  \end{cases}
+\]
+Pertanto il limite esiste finito se e solo se $0 < \alpha \le 1$. Le opzioni 1) e 4) sono incomplete (omettono rispettivamente $0 < \alpha < 1$ e $\alpha = 1$), mentre la 3) è falsa perché per $\alpha > 1$ il limite diverge a $+\infty$. \qedbox
+
+% ============================================================================
+% SOLUZIONI LIVELLO 4
+% ============================================================================
+\sollevelheader{4}{Teoremi di Continuità Globale, Serie Base e Integrali Fondamentali}
+
+\soluzione{4.1}{Proprietà topologiche mediante successioni (Teorema Ponte)}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Caratterizzazione dei limiti (Teorema 2.1, Lez.\ 21):} Siano $f : A \to \R$, $x_0 \in \Rbar$ di accumulazione per $A$, $\ell \in \Rbar$. Sono equivalenti: (i) $\lim_{x \to x_0} f(x) = \ell$; (ii) per ogni successione $(a_n)$ in $A_{x_0} = A \setminus \{x_0\}$ con $a_n \to x_0$, si ha $f(a_n) \to \ell$.\\
+  \emph{Dimostrazione:} $(i) \Rightarrow (ii)$: fissato un intorno $V$ di $\ell$, esiste un intorno $U$ di $x_0$ con $f(U \cap A_{x_0}) \subset V$; poiché $a_n \to x_0$, esiste $\nu \in \N$ t.c.\ $\forall n > \nu : a_n \in U \cap A_{x_0}$, dunque $f(a_n) \in V$.\\
+  $(ii) \Rightarrow (i)$ (per assurdo): negando $(i)$, esiste un intorno $V$ di $\ell$ tale che per ogni intorno $U$ di $x_0$ esiste $a \in U \cap A_{x_0}$ con $f(a) \notin V$. Scelti gli intorni $U_n = \oo{x_0 - \frac{1}{n+1}}{x_0 + \frac{1}{n+1}}$ se $x_0 \in \R$ (risp.\ $\oc{n}{+\infty}$ se $x_0=+\infty$, $\co{-\infty}{-n}$ se $x_0=-\infty$), otteniamo una successione $(a_n)$ in $A_{x_0}$ con $a_n \in U_n$ e $f(a_n) \notin V$ per ogni $n \in \N$. Per i carabinieri $a_n \to x_0$, ma $f(a_n) \not\to \ell$, contraddicendo $(ii)$.\\[4pt]
+  \textbf{Caratterizzazione della continuità (Teorema 2.2, Lez.\ 21):} $f : A \to \R$ è continua in $x_0 \in A$ $\iff$ per ogni successione $(a_n)$ in $A$ con $a_n \to x_0$ si ha $f(a_n) \to f(x_0)$. La dimostrazione ricalca la precedente sostituendo $A_{x_0}$ con $A$ e $\ell$ con $f(x_0)$ (con $U_n = \oo{x_0 - \frac{1}{n+1}}{x_0 + \frac{1}{n+1}}$).
+  \item Nel Teorema 2.1 (limiti) le successioni devono assumere valori in $A_{x_0} = A \setminus \{x_0\}$ ($a_n \neq x_0$), mentre nel Teorema 2.2 (continuità) possono assumere anche il valore $x_0$. Inoltre (Proposizioni 2.3--2.4, Lez.\ 21): $x \in \overline{A} \iff \exists (a_n) \in A^\N$ con $a_n \to x$; di conseguenza $A$ è chiuso $\iff$ ogni successione convergente di elementi di $A$ ha limite in $A$. \qedbox
+\end{enumerate}
+
+\soluzione{4.2}{Localizzazione di zeri con Bolzano e stima delle bisezioni}
+\begin{enumerate}[label=\alph*)]
+  \item La risposta corretta è \textbf{2) $\cc{0}{1}$}. Consideriamo $f(x) = e^{2x} + x - 3$ su $\R$: essa è continua e derivabile su $\R$ con $f'(x) = 2e^{2x} + 1 > 0$ per ogni $x \in \R$, quindi è \textbf{strettamente crescente} (e ammette al più uno zero in tutto $\R$). Valutiamo $f$ negli estremi degli intervalli (ricordando $2 < e < 3 \implies 4 < e^2 < 9$):
+  \begin{align*}
+    f(-1) &= e^{-2} - 4 < 0, & f(0) &= 1 + 0 - 3 = -2 < 0, \\
+    f(1) &= e^2 + 1 - 3 = e^2 - 2 > 4 - 2 = 2 > 0, & f(2) &= e^4 - 1 > 0.
+  \end{align*}
+  Poiché $f$ è continua sull'intervallo $\cc{0}{1}$ e $f(0)f(1) < 0$, per il teorema degli zeri di Bolzano esiste $x_0 \in \oo{0}{1}$ tale che $f(x_0) = 0$. Essendo $f$ strettamente crescente, $f(x) < f(0) < 0$ su $\cc{-1}{0}$ e $f(x) > f(1) > 0$ su $\cc{1}{2}$, quindi le opzioni 1), 3) e 4) sono false.
+  \item Al passo $n$-esimo del metodo di bisezione su $\cc{a}{b} = \cc{0}{1}$, l'errore degli estremi soddisfa $|x_0 - a_n|, |b_n - x_0| \le \dfrac{b - a}{2^n} = \dfrac{1}{2^n}$. Imponiamo:
+  \[
+    \frac{1}{2^n} < 10^{-3} = \frac{1}{1000} \iff 2^n > 1000.
+  \]
+  Poiché $2^9 = 512 < 1000 < 1024 = 2^{10}$, il minimo numero di suddivisioni è \textbf{$n = 10$}. \qedbox
+\end{enumerate}
+
+\soluzione{4.3}{Teoremi di Bolzano (zeri e valori intermedi) e loro conseguenze}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Teorema degli zeri:} Sia $I \subset \R$ un intervallo, $f : I \to \R$ continua, $a, b \in I$ con $a < b$ e $f(a)f(b) < 0$. Allora $\exists x_0 \in \oo{a}{b}$ tale che $f(x_0) = 0$.\\
+  \textbf{Dimostrazione (bisezione):} Poniamo $I_0 = \cc{a_0}{b_0} = \cc{a}{b}$. Induttivamente, dato $I_n = \cc{a_n}{b_n}$ con $f(a_n)f(b_n) < 0$, sia $c_n = \frac{a_n + b_n}{2}$: se $f(c_n) = 0$ abbiamo concluso; altrimenti poniamo $I_{n+1} = \cc{a_n}{c_n}$ se $f(a_n)f(c_n) < 0$, oppure $I_{n+1} = \cc{c_n}{b_n}$ se $f(c_n)f(b_n) < 0$. Se il procedimento non termina, otteniamo $(a_n)$ crescente e limitata da $b$, $(b_n)$ decrescente e limitata da $a$, con $b_n - a_n = \frac{b-a}{2^n} \to 0$ e $f(a_n)f(b_n) < 0$. Per il teorema sulle successioni monotone esistono $x_0 = \lim a_n \in \cc{a}{b}$ e $x_1 = \lim b_n \in \cc{a}{b}$; da $b_n - a_n \to 0$ segue $x_0 = x_1$. Per continuità di $f$ in $x_0$ (Teorema Ponte), $f(a_n)f(b_n) \to f(x_0)^2$. Dal prolungamento delle disuguaglianze segue $f(x_0)^2 \le 0$, quindi $f(x_0) = 0$. Poiché $f(a), f(b) \neq 0$, si ha $x_0 \in \oo{a}{b}$.
+  \item \textbf{Teorema dei valori intermedi (1ª forma):} Sia $f : I \to \R$ continua sull'intervallo $I$, con $m = \inf_I f$, $M = \sup_I f$. (1) Se $a, b \in I$ con $f(a) < f(b)$ e $y \in \oo{f(a)}{f(b)}$, la funzione continua $g(x) = f(x) - y$ ha $g(a) < 0 < g(b)$, quindi per il teorema degli zeri esiste $x$ compreso tra $a$ e $b$ (in $I$) con $g(x) = 0 \iff f(x) = y$ (dunque $\cc{f(a)}{f(b)} \subset f(I)$). (2) Se $y \in \oo{m}{M}$, per le seconde proprietà caratteristiche esistono $a, b \in I$ con $m \le f(a) < y < f(b) \le M$; per (1) esiste $x \in I$ con $f(x) = y$, dunque $\oo{m}{M} \subset f(I)$.\\
+  \textbf{2ª forma:} Poiché $\oo{m}{M} \subset f(I) \subset \cc{m}{M} \cap \R$, l'immagine $f(I)$ è necessariamente uno degli intervalli di estremi $m$ e $M$, dunque un intervallo di $\R$.
+  \item \textbf{Conseguenze:} Se $I \subset \R$ è un intervallo e $f : I \to \R$ è continua: (1) $f$ è iniettiva $\iff f$ è strettamente monotona; (2) se $f$ è iniettiva, la sua inversa $f^{-1} : f(I) \to \R$ è continua. \qedbox
+\end{enumerate}
+
+\soluzione{4.4}{Esistenza e unicità del punto fisso di una funzione trigonometrica}
+Consideriamo $g : \cc{0}{1} \to \R$ definita da $g(x) = \cos\!\left(\frac{x}{2}\right)$. Poiché $x \in \cc{0}{1} \implies \frac{x}{2} \in \cc{0}{\frac{1}{2}} \subset \cc{0}{\frac{\pi}{2}}$ (essendo $\frac{\pi}{2} > 1{,}5 > \frac{1}{2}$) e $\cos$ è strettamente decrescente su $\cc{0}{\frac{\pi}{2}}$, per ogni $x \in \cc{0}{1}$ vale
+\[
+  0 < \cos\!\left(\frac{1}{2}\right) \le \cos\!\left(\frac{x}{2}\right) \le \cos(0) = 1.
+\]
+Pertanto $g(\cc{0}{1}) \subset \cc{0}{1}$ ed essendo $g$ continua sull'intervallo chiuso e limitato $\cc{0}{1}$, per il \textbf{teorema sull'esistenza di punti fissi} esiste almeno un punto $x_0 \in \cc{0}{1}$ tale che $g(x_0) = x_0$, cioè $\cos(x_0/2) = x_0$.\\
+\textbf{Unicità:} consideriamo $h(x) = \cos\!\left(\frac{x}{2}\right) - x$ su $\cc{0}{1}$. Essa è derivabile su $\cc{0}{1}$ con
+\[
+  h'(x) = -\frac{1}{2}\sen\!\left(\frac{x}{2}\right) - 1 \le -1 < 0 \qquad \forall x \in \cc{0}{1}
+\]
+(poiché $\sen(x/2) \ge 0$ per $x/2 \in \cc{0}{1/2}$). Dunque $h$ è strettamente decrescente e iniettiva su $\cc{0}{1}$, per cui l'equazione $h(x) = 0$ ammette \textbf{esattamente una} soluzione in $\cc{0}{1}$. \qedbox
+
+\soluzione{4.5}{Teorema dei punti fissi, insiemi compatti, Bolzano--Weierstrass e Heine--Borel}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Enunciato:} Se $g : \cc{a}{b} \to \cc{a}{b}$ ($a < b$) è continua, esiste almeno un $x_0 \in \cc{a}{b}$ tale che $g(x_0) = x_0$.\\
+  \textbf{Dimostrazione:} Definiamo $f : \cc{a}{b} \to \R$ tramite $f(x) := g(x) - x$, continua su $\cc{a}{b}$. Poiché $g(\cc{a}{b}) \subset \cc{a}{b}$, si ha $f(a) = g(a) - a \ge 0$ e $f(b) = g(b) - b \le 0$. Se $f(a) = 0$ oppure $f(b) = 0$, allora rispettivamente $x_0 = a$ oppure $x_0 = b$ è un punto fisso di $g$. Altrimenti $f(a) > 0$ e $f(b) < 0$, ossia $f(a)f(b) < 0$: per il teorema degli zeri di Bolzano esiste $x_0 \in \oo{a}{b}$ tale che $f(x_0) = 0 \iff g(x_0) = x_0$.
+  \item Un insieme non vuoto $A \subset \R$ è \textbf{compatto} se da ogni successione in $A$ si può estrarre una sottosuccessione convergente a un punto \textbf{di $A$}. \textbf{Bolzano--Weierstrass:} ogni successione limitata in $\R$ ammette una sottosuccessione convergente. \textbf{Heine--Borel:} un insieme non vuoto $A \subset \R$ è compatto $\iff A$ è chiuso e limitato.\\
+  \textbf{Due esempi di compatti non intervalli:} (1) $K_1 = \cc{0}{1} \cup \cc{2}{3}$ (unione finita di chiusi limitati); (2) $K_2 = \{0\} \cup \left\{\frac{1}{n} \mid n \in \N^*\right\}$ (limitato in $\cc{0}{1}$ e chiuso poiché contiene il suo unico punto di accumulazione $0$). \qedbox
+\end{enumerate}
+
+\soluzione{4.6}{Somme esatte di serie telescopiche e geometriche}
+\begin{enumerate}[label=\alph*)]
+  \item Scomponendo il termine generale per $k \in \N^*$:
+  \[
+    \frac{2}{(2k - 1)(2k + 1)} = \frac{(2k + 1) - (2k - 1)}{(2k - 1)(2k + 1)} = \frac{1}{2k - 1} - \frac{1}{2k + 1}.
+  \]
+  Si tratta di una serie telescopica con $b_k = \frac{1}{2k - 1}$ ($b_{k+1} = \frac{1}{2k+1}$). La somma parziale $n$-esima vale:
+  \[
+    s_n = \sum_{k=1}^{n} \left(\frac{1}{2k - 1} - \frac{1}{2k + 1}\right) = \left(1 - \frac{1}{3}\right) + \left(\frac{1}{3} - \frac{1}{5}\right) + \dots + \left(\frac{1}{2n - 1} - \frac{1}{2n + 1}\right) = 1 - \frac{1}{2n + 1}.
+  \]
+  Passando al limite: $\lim_{n \to +\infty} s_n = 1 - 0 = 1 \in \R$. La serie \textbf{converge} con somma $1$.
+  \item Riscriviamo la serie raccogliendo le costanti e traslando l'indice $k = n - 2$:
+  \[
+    \sum_{n=2}^{+\infty} \frac{3^n}{4^{n+1}} = \frac{1}{4}\sum_{n=2}^{+\infty} \left(\frac{3}{4}\right)^n = \frac{1}{4}\left(\frac{3}{4}\right)^2 \sum_{k=0}^{+\infty} \left(\frac{3}{4}\right)^k.
+  \]
+  La serie $\sum_{k=0}^{+\infty} (3/4)^k$ è geometrica di ragione $q = \frac{3}{4}$ con $|q| < 1$, dunque converge con somma $\frac{1}{1 - 3/4} = 4$. Pertanto la serie data \textbf{converge} con somma $\dfrac{1}{4} \cdot \dfrac{9}{16} \cdot 4 = \dfrac{9}{16}$. \qedbox
+\end{enumerate}
+
+\soluzione{4.7}{Serie telescopiche, serie di Mengoli e serie geometrica}
+\begin{enumerate}[label=\alph*)]
+  \item Per $\sum_{n=0}^{+\infty} (b_n - b_{n+1})$, la somma parziale è $s_n = \sum_{k=0}^{n} (b_k - b_{k+1}) = (b_0 - b_1) + \dots + (b_n - b_{n+1}) = b_0 - b_{n+1}$. Dunque: se $b_n \to \ell \in \R$ la serie converge con somma $b_0 - \ell$; se $b_n \to -\infty$ (risp.\ $+\infty$) diverge a $+\infty$ (risp.\ $-\infty$); se $(b_n)$ è irregolare, la serie è indeterminata.\\
+  \textbf{Serie di Mengoli:} $\frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1}$ ($k \ge 1$), quindi $s_n = \sum_{k=1}^{n}\left(\frac{1}{k} - \frac{1}{k+1}\right) = 1 - \frac{1}{n+1} \xrightarrow{n \to +\infty} 1$: converge con somma $1$.
+  \item \textbf{Serie geometrica $\sum_{n=0}^{+\infty} q^n$:} dalla formula delle somme parziali (Esercizio 1.1c), $s_n = n + 1$ se $q = 1$ e $s_n = \frac{1 - q^{n+1}}{1 - q}$ se $q \neq 1$:
+  \begin{itemize}
+    \item se $q = 1$: $s_n = n + 1 \to +\infty$ (diverge positivamente);
+    \item se $|q| < 1$: $q^{n+1} \to 0 \implies s_n \to \dfrac{1}{1 - q}$ (converge con somma $\frac{1}{1-q}$);
+    \item se $q > 1$: $q^{n+1} \to +\infty$ e $1 - q < 0$, quindi $s_n = \frac{q^{n+1} - 1}{q - 1} \to +\infty$ (diverge positivamente);
+    \item se $q \le -1$: $q^{n+1}$ oscilla cambiando segno con $|q^{n+1}| \ge 1$ (non ammette limite), quindi anche $s_n = \frac{1}{1-q} - \frac{1}{1-q} q^{n+1}$ non ammette limite (indeterminata). \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{4.8}{Studio del carattere di serie mediante condizione necessaria e confronto}
+\begin{enumerate}[label=\alph*)]
+  \item Verifichiamo la condizione necessaria di convergenza per $a_n = \frac{n^2 + 1}{3n^2 + 5}$:
+  \[
+    \lim_{n \to +\infty} \frac{n^2 + 1}{3n^2 + 5} = \lim_{n \to +\infty} \frac{1 + \frac{1}{n^2}}{3 + \frac{5}{n^2}} = \frac{1}{3} \neq 0.
+  \]
+  Poiché $a_n \not\to 0$, la serie non può convergere. Essendo inoltre $a_n > 0$ per ogni $n \in \N^*$, per la regolarità delle serie a termini positivi essa \textbf{diverge positivamente}.
+  \item Poiché $-1 \le \cos n \le 1$, per ogni $n \in \N^*$ vale $2 + \cos n \in \cc{1}{3}$ (quindi la serie è a termini strettamente positivi) e $n^2 + 3n > n^2 > 0$, da cui:
+  \[
+    0 < \frac{2 + \cos n}{n^2 + 3n} \le \frac{3}{n^2}.
+  \]
+  Poiché la serie armonica generalizzata $\sum_{n=1}^{+\infty} \frac{1}{n^2}$ converge (con $p = 2 > 1$), per linearità converge $3\sum_{n=1}^{+\infty} \frac{1}{n^2}$ e, per il criterio del confronto, la serie data è \textbf{convergente}. \qedbox
+\end{enumerate}
+
+\soluzione{4.9}{Condizione necessaria di convergenza, serie positive, serie resto e associatività}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Condizione necessaria:} Se $\sum_{n=0}^{+\infty} a_n$ converge, allora $\lim_{n \to +\infty} a_n = 0$.\\
+  \emph{Dimostrazione:} Detto $s_n = \sum_{k=0}^{n} a_k$, per ogni $n \ge 1$ si ha $a_n = s_n - s_{n-1}$. Poiché la serie converge, esiste finito $s = \lim_{n \to +\infty} s_n \in \R$, e anche $\lim_{n \to +\infty} s_{n-1} = s$. Per linearità del limite, $\lim_{n \to +\infty} a_n = s - s = 0$.\\
+  \emph{Controesempio al viceversa:} $\sum_{n=1}^{+\infty} \frac{1}{\sqrt{n}}$ ha $\frac{1}{\sqrt{n}} \to 0$, ma per ogni $n \in \N^*$ vale $s_n = \sum_{k=1}^{n}\frac{1}{\sqrt{k}} \ge \sum_{k=1}^{n}\frac{1}{\sqrt{n}} = \frac{n}{\sqrt{n}} = \sqrt{n} \to +\infty$, dunque diverge.
+  \item \textbf{Regolarità delle serie a termini positivi:} Se $\forall n \in \N : a_n \ge 0$, allora per ogni $n \in \N$ si ha $s_{n+1} = s_n + a_{n+1} \ge s_n \ge 0$: la successione $(s_n)$ è crescente e positiva. Per il teorema sulle successioni monotone, $\lim_{n \to +\infty} s_n = \sup_n s_n \in \cc{0}{+\infty}$, dunque la serie è sempre regolare (converge oppure diverge a $+\infty$).
+  \item \textbf{Serie resto:} $\sum_{n=0}^{+\infty} a_n$ e $\sum_{n=m+1}^{+\infty} a_n$ hanno lo stesso carattere; se la serie converge, $R_m = \sum_{n=m+1}^{+\infty} a_n \to 0$ per $m \to +\infty$. \textbf{Associatività:} se $\sum a_n$ è regolare e $(n_k)$ è strettamente crescente con $n_0 = 0$, posto $b_k = \sum_{i=n_k}^{n_{k+1}-1} a_i$, allora $\sum b_k$ è regolare con la stessa somma. \emph{Controesempio per serie irregolare:} $\sum_{n=0}^{+\infty} (-1)^n$ è irregolare, ma $(1-1)+(1-1)+\dots = 0 \neq 1 = 1 + (-1+1) + (-1+1) + \dots$. \qedbox
+\end{enumerate}
+
+\soluzione{4.10}{Integrali indefiniti per sostituzione diretta}
+\begin{enumerate}[label=\alph*)]
+  \item Poniamo $t = 1 + e^{2x}$ ($t > 1$), da cui $dt = 2e^{2x}\dx \iff e^{2x}\dx = \frac{1}{2}\dt$:
+  \[
+    \int \frac{e^{2x}}{\sqrt{1 + e^{2x}}} \dx = \frac{1}{2} \int t^{-1/2} \dt = \frac{1}{2} \cdot \frac{t^{1/2}}{1/2} + C = \sqrt{t} + C = \sqrt{1 + e^{2x}} + C.
+  \]
+  (Verifica: $D\sqrt{1+e^{2x}} = \frac{2e^{2x}}{2\sqrt{1+e^{2x}}} = \frac{e^{2x}}{\sqrt{1+e^{2x}}}$.)
+  \item Poniamo $t = \arctg x$, da cui $dt = \dfrac{1}{1 + x^2}\dx$:
+  \[
+    \int \frac{\arctg x}{1 + x^2} \dx = \int t \dt = \frac{t^2}{2} + C = \frac{(\arctg x)^2}{2} + C.
+  \]
+  (Verifica: $D\left[\frac{1}{2}(\arctg x)^2\right] = \frac{\arctg x}{1+x^2}$.) \qedbox
+\end{enumerate}
+
+\soluzione{4.11}{Convergenza elementare di $\sum \frac{1}{n!}$ e $\sum \frac{1}{n^2}$}
+Entrambe le serie sono a termini positivi, quindi regolari.
+\begin{itemize}
+  \item \textbf{Convergenza di $\sum_{n=0}^{+\infty}\frac{1}{n!}$:} staccando $n = 0$ ($0! = 1$) e traslando l'indice, $\sum_{n=0}^{+\infty}\frac{1}{n!} = 1 + \sum_{n=0}^{+\infty}\frac{1}{(n+1)!}$. Per ogni $n \in \N$ vale $(n+1)! = (n+1)n\cdots 2\cdot 1 \ge 2^n$ (facilmente verificabile per induzione: $1! = 1 = 2^0$ e $(n+2)! = (n+2)(n+1)! \ge 2 \cdot 2^n = 2^{n+1}$). Passando ai reciproci: $0 < \frac{1}{(n+1)!} \le \left(\frac{1}{2}\right)^n$. Poiché la serie geometrica $\sum_{n=0}^{+\infty} (1/2)^n$ converge a $\frac{1}{1 - 1/2} = 2$, per il criterio del confronto la serie data converge e
+  \[
+    \sum_{n=0}^{+\infty} \frac{1}{n!} \le 1 + \sum_{n=0}^{+\infty} \left(\frac{1}{2}\right)^n = 1 + 2 = 3.
+  \]
+  \item \textbf{Convergenza di $\sum_{n=1}^{+\infty}\frac{1}{n^2}$:} staccando $n = 1$ e traslando l'indice, $\sum_{n=1}^{+\infty}\frac{1}{n^2} = 1 + \sum_{n=1}^{+\infty}\frac{1}{(n+1)^2}$. Per ogni $n \in \N^*$ vale $n + 1 > n > 0 \implies \frac{1}{n+1} < \frac{1}{n}$, e moltiplicando per $\frac{1}{n+1} > 0$:
+  \[
+    0 < \frac{1}{(n + 1)^2} < \frac{1}{n(n + 1)}.
+  \]
+  Poiché la serie di Mengoli $\sum_{n=1}^{+\infty} \frac{1}{n(n+1)}$ converge con somma $1$, per il criterio del confronto la serie data converge e $\sum_{n=1}^{+\infty} \frac{1}{n^2} \le 1 + 1 = 2$. \qedbox
+\end{itemize}
+
+\soluzione{4.12}{Integrale definito con integrazione per parti}
+Sull'intervallo $\cc{1}{e}$ la funzione $x^2 \log x$ è continua. Integriamo per parti scegliendo $f(x) = \log x$ (fattore finito) e $g'(x) = x^2 = D\!\left(\frac{x^3}{3}\right)$ (fattore differenziale):
+\begin{align*}
+  \int_{1}^{e} x^2 \log x \dx &= \left[\frac{x^3}{3}\log x\right]_{1}^{e} - \int_{1}^{e} \frac{x^3}{3} \cdot \frac{1}{x} \dx \\
+  &= \left(\frac{e^3}{3}\cdot 1 - \frac{1}{3}\cdot 0\right) - \frac{1}{3}\int_{1}^{e} x^2 \dx = \frac{e^3}{3} - \frac{1}{3}\left[\frac{x^3}{3}\right]_{1}^{e} \\
+  &= \frac{e^3}{3} - \frac{e^3 - 1}{9} = \frac{2e^3 + 1}{9}. \qedbox
+\end{align*}
+
+\soluzione{4.13}{Integrali definiti di funzioni pari e dispari}
+\begin{enumerate}[label=\alph*)]
+  \item Per l'additività dell'integrale su $\cc{-a}{a}$: $\int_{-a}^{a} f(x)\dx = \int_{-a}^{0} f(x)\dx + \int_{0}^{a} f(x)\dx$. Nel primo integrale operiamo la sostituzione $x = -t$ ($\dx = -\dt$, $x = -a \mapsto t = a$, $x = 0 \mapsto t = 0$):
+  \[
+    \int_{-a}^{0} f(x)\dx = -\int_{a}^{0} f(-t)\dt = \int_{0}^{a} f(-t)\dt.
+  \]
+  Dunque $\int_{-a}^{a} f(x)\dx = \int_{0}^{a} \big(f(-t) + f(t)\big)\dt$.
+  \begin{itemize}
+    \item Se $f$ è dispari, $f(-t) + f(t) = 0$, quindi $\int_{-a}^{a} f(x)\dx = 0$.
+    \item Se $f$ è pari, $f(-t) + f(t) = 2f(t)$, quindi $\int_{-a}^{a} f(x)\dx = 2\int_{0}^{a} f(t)\dt$.
+  \end{itemize}
+  \item Si ha $\displaystyle \int_{-a}^{a} |f(x)|\dx > 0$ (strettamente positivo!). Infatti $|f|$ è continua su $\cc{-a}{a}$, $|f(x)| \ge 0$ per ogni $x \in \cc{-a}{a}$, e poiché $f$ non è identicamente nulla esiste $x_0 \in \cc{-a}{a}$ tale che $|f(x_0)| > 0$. Per il teorema della permanenza del segno (usando la continuità di $|f|$ in $x_0$), esiste un sottointervallo proprio $\cc{\alpha}{\beta} \subset \cc{-a}{a}$ ($\alpha < \beta$) su cui $|f(x)| \ge \frac{|f(x_0)|}{2} > 0$. Per additività e monotonia dell'integrale:
+  \[
+    \int_{-a}^{a} |f(x)|\dx \ge \int_{\alpha}^{\beta} |f(x)|\dx \ge \frac{|f(x_0)|}{2}(\beta - \alpha) > 0. \qedbox
+  \]
+\end{enumerate}
+
+\soluzione{4.14}{Integrali definiti mediante simmetrie e sostituzione}
+\begin{enumerate}[label=\alph*)]
+  \item Spezziamo per linearità l'integrale sulla funzione continua su $\cc{-1}{1}$:
+  \[
+    \int_{-1}^{1} \frac{x^3 e^{x^2} + 1}{1 + x^2} \dx = \int_{-1}^{1} \frac{x^3 e^{x^2}}{1 + x^2} \dx + \int_{-1}^{1} \frac{1}{1 + x^2} \dx.
+  \]
+  La funzione $f_1(x) = \frac{x^3 e^{x^2}}{1+x^2}$ è continua e \textbf{dispari} su $\cc{-1}{1}$, quindi il primo integrale vale $0$. La funzione $f_2(x) = \frac{1}{1+x^2}$ è continua e \textbf{pari} su $\cc{-1}{1}$, quindi il secondo vale:
+  \[
+    2\int_{0}^{1} \frac{1}{1 + x^2} \dx = 2\big[\arctg x\big]_{0}^{1} = 2\left(\frac{\pi}{4} - 0\right) = \frac{\pi}{2}.
+  \]
+  \item Poniamo $t = \cos x$, da cui $dt = -\sen x \dx \iff \sen x \dx = -\dt$; per gli estremi, $x = 0 \mapsto t = 1$ e $x = \frac{\pi}{2} \mapsto t = 0$:
+  \[
+    \int_{0}^{\pi/2} \sen x\, e^{\cos x} \dx = -\int_{1}^{0} e^t \dt = \int_{0}^{1} e^t \dt = \big[e^t\big]_{0}^{1} = e - 1. \qedbox
+  \]
+\end{enumerate}
+
+% ============================================================================
+% SOLUZIONI LIVELLO 5
+% ============================================================================
+\sollevelheader{5}{Calcolo Differenziale, Fermat/Rolle/Lagrange e Primi Controesempi}
+
+\soluzione{5.1}{Estremi locali, punti critici e Teorema di Fermat}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $A \subset \R$: $x_0 \in A$ è \textbf{interno} ad $A$ ($x_0 \in \mathring{A}$) se esiste un intorno $U$ di $x_0$ con $U \subset A$; $x_0 \in \R$ è di \textbf{frontiera} per $A$ se ogni intorno di $x_0$ interseca sia $A$ sia $\R \setminus A$. Per $f : A \to \R$: $x_0 \in A$ è di \textbf{massimo locale} (risp.\ \textbf{minimo locale}) se esiste un intorno $U$ di $x_0$ tale che $\forall x \in U \cap A : f(x) \le f(x_0)$ (risp.\ $f(x) \ge f(x_0)$); $x_0 \in A$ è \textbf{punto critico} (o stazionario) se $f$ è derivabile in $x_0$ e $f'(x_0) = 0$.
+  \item \textbf{Teorema di Fermat:} Se $x_0 \in \mathring{A}$ è punto di massimo o minimo locale per $f : A \to \R$ e $f$ è derivabile in $x_0$, allora $f'(x_0) = 0$.\\
+  \textbf{Dimostrazione:} Essendo $x_0 \in \mathring{A}$, esiste un intorno $U_0 \subset A$ di $x_0$, quindi $x_0$ è di accumulazione sia a destra sia a sinistra e $\lim_{x \to x_0^-} \frac{f(x)-f(x_0)}{x-x_0} = f'(x_0) = \lim_{x \to x_0^+} \frac{f(x)-f(x_0)}{x-x_0}$.
+  \begin{itemize}
+    \item Se $x_0$ è di minimo locale, esiste un intorno $U \subset U_0$ con $f(x) - f(x_0) \ge 0$ su $U$; dunque il rapporto incrementale è $\le 0$ per $x < x_0$ e $\ge 0$ per $x > x_0$. Per il teorema del prolungamento delle disuguaglianze si ottiene $f'(x_0) \le 0$ (limite sinistro) e $f'(x_0) \ge 0$ (limite destro), da cui $f'(x_0) = 0$.
+    \item Se $x_0$ è di massimo locale, $f(x) - f(x_0) \le 0$ su $U$, quindi il rapporto incrementale è $\ge 0$ per $x < x_0$ e $\le 0$ per $x > x_0$; per prolungamento delle disuguaglianze $f'(x_0) \ge 0$ e $f'(x_0) \le 0$, da cui $f'(x_0) = 0$.
+  \end{itemize}
+\end{enumerate}
+\sollode (i) \textbf{Frontiera:} $f : \cc{0}{1} \to \R$, $f(x) = x$, ha minimo in $0$ e massimo in $1$ (punti di frontiera), ma $f'(0) = f'(1) = 1 \neq 0$. (ii) \textbf{Non derivabilità:} $f : \R \to \R$, $f(x) = |x|$, ha minimo locale (e globale) nel punto interno $0$, ma non è derivabile in $0$. (iii) \textbf{Stazionario non estremo:} $f : \R \to \R$, $f(x) = (x - 2)^3$, ha $f'(x) = 3(x-2)^2 \implies f'(2) = 0$, ma $f(x) < 0 = f(2)$ per $x < 2$ e $f(x) > 0 = f(2)$ per $x > 2$, quindi $2$ non è estremo locale. \qedbox
+
+\soluzione{5.2}{Derivate destra e sinistra: cuspidi e punti angolosi}
+\begin{enumerate}[label=\alph*)]
+  \item Per $f(x) = \sqrt[3]{(x-1)^2} = (x-1)^{2/3}$: per $x \neq 1$, $f$ è derivabile con $f'(x) = \frac{2}{3\sqrt[3]{x-1}}$. In $x_0 = 1$ (dove $f(1) = 0$), il rapporto incrementale è:
+  \[
+    \frac{f(1 + h) - f(1)}{h} = \frac{\sqrt[3]{h^2}}{h} = \frac{|h|^{2/3}}{h} = \begin{cases} \dfrac{1}{h^{1/3}} & \text{se } h > 0, \\[6pt] -\dfrac{1}{|h|^{1/3}} & \text{se } h < 0. \end{cases}
+  \]
+  Pertanto $f'_+(1) = +\infty$ e $f'_-(1) = -\infty$: $x_0 = 1$ è una \textbf{cuspide} (rivolta verso il basso).
+  \item Per $g(x) = |x^2 - 4|$:
+  \[
+    g(x) = \begin{cases} x^2 - 4 & \text{se } x \le -2 \text{ oppure } x \ge 2, \\ 4 - x^2 & \text{se } -2 < x < 2. \end{cases}
+  \]
+  $g$ è derivabile su $\R \setminus \{-2, 2\}$. Esaminiamo i due punti critici con il rapporto incrementale:
+  \begin{itemize}
+    \item in $x_0 = 2$ ($g(2) = 0$): per $h > 0$, $\frac{(2+h)^2 - 4}{h} = 4 + h \to 4 = g'_+(2)$; per $h \in \oo{-4}{0}$, $\frac{4 - (2+h)^2}{h} = -4 - h \to -4 = g'_-(2)$. Poiché $g'_-(2) = -4 \neq 4 = g'_+(2)$ (entrambi finiti), $x_0 = 2$ è un \textbf{punto angoloso}.
+    \item in $x_0 = -2$ ($g(-2) = 0$): per $h \in \oo{0}{4}$, $\frac{4 - (-2+h)^2}{h} = 4 - h \to 4 = g'_+(-2)$; per $h < 0$, $\frac{(-2+h)^2 - 4}{h} = -4 + h \to -4 = g'_-(-2)$. Poiché $g'_-(-2) = -4 \neq 4 = g'_+(-2)$, anche $x_0 = -2$ è un \textbf{punto angoloso}. \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{5.3}{Teorema di Rolle}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Enunciato:} Sia $f : \cc{a}{b} \to \R$ ($a < b$) continua su $\cc{a}{b}$, derivabile su $\oo{a}{b}$ e tale che $f(a) = f(b)$. Allora esiste almeno un punto $c \in \oo{a}{b}$ tale che $f'(c) = 0$.\\
+  \textbf{Dimostrazione:} Poiché $f$ è continua sul compatto $\cc{a}{b}$, per il teorema di Weierstrass esistono $x_1, x_2 \in \cc{a}{b}$ tali che $\forall x \in \cc{a}{b} : f(x_1) \le f(x) \le f(x_2)$.
+  \begin{itemize}
+    \item Se $x_1, x_2 \in \{a, b\}$, essendo $f(a) = f(b)$ si ha $f(x_1) = f(x_2) = f(a)$, quindi $f$ è costante su $\cc{a}{b}$ e $f'(c) = 0$ per ogni $c \in \oo{a}{b}$.
+    \item Altrimenti almeno uno tra $x_1$ e $x_2$, chiamiamolo $c$, appartiene all'aperto $\oo{a}{b}$. Poiché $c$ è punto interno di estremo globale (dunque locale) e $f$ è derivabile in $c$, per il teorema di Fermat risulta $f'(c) = 0$.
+  \end{itemize}
+\end{enumerate}
+\sollode \textbf{Sì}, tutte e tre le ipotesi di Rolle sono soddisfatte per $f(x) = (x - 2)\sqrt{4 - x^2}$ su $\cc{-2}{2}$:
+\begin{enumerate}[label=\arabic*)]
+  \item $f$ è \textbf{continua su $\cc{-2}{2}$} come prodotto e composizione di funzioni continue (poiché $4 - x^2 \ge 0$ su $\cc{-2}{2}$);
+  \item $f$ è \textbf{derivabile su $\oo{-2}{2}$}, perché su tale aperto $4 - x^2 > 0$, quindi $\sqrt{4 - x^2}$ è derivabile (la non derivabilità agli estremi $\pm 2$ non viola le ipotesi di Rolle, che chiedono derivabilità solo sull'aperto $\oo{-2}{2}$);
+  \item $f(-2) = (-4)\cdot 0 = 0 = 0 \cdot 0 = f(2)$.
+\end{enumerate}
+Calcoliamo $c \in \oo{-2}{2}$: per ogni $x \in \oo{-2}{2}$,
+\[
+  f'(x) = \sqrt{4 - x^2} + (x - 2)\frac{-x}{\sqrt{4 - x^2}} = \frac{4 - x^2 - x^2 + 2x}{\sqrt{4 - x^2}} = \frac{-2(x^2 - x - 2)}{\sqrt{4 - x^2}} = \frac{-2(x - 2)(x + 1)}{\sqrt{4 - x^2}}.
+\]
+Imponendo $f'(c) = 0$ con $c \in \oo{-2}{2}$, si scarta $c = 2 \notin \oo{-2}{2}$ e si ottiene l'unico punto \textbf{$c = -1 \in \oo{-2}{2}$}. \qedbox
+
+\soluzione{5.4}{Applicazione esplicita del Teorema di Lagrange}
+\begin{enumerate}[label=\alph*)]
+  \item La funzione polinomiale $f(x) = x^3 - 3x$ è continua su $\cc{0}{2}$ e derivabile su $\oo{0}{2}$ (anzi su tutto $\R$), quindi soddisfa le ipotesi del teorema di Lagrange. Calcoliamo il rapporto incrementale agli estremi:
+  \[
+    f(0) = 0, \qquad f(2) = 8 - 6 = 2, \qquad \frac{f(2) - f(0)}{2 - 0} = \frac{2 - 0}{2} = 1.
+  \]
+  Poiché $f'(x) = 3x^2 - 3$, imponiamo $f'(c) = 1$:
+  \[
+    3c^2 - 3 = 1 \iff 3c^2 = 4 \iff c^2 = \frac{4}{3} \iff c = \pm\frac{2}{\sqrt{3}}.
+  \]
+  L'unico valore appartenente a $\oo{0}{2}$ è \textbf{$c = \dfrac{2}{\sqrt{3}} = \dfrac{2\sqrt{3}}{3}$} (infatti $\frac{4}{3} < 4 \Rightarrow 0 < \frac{2}{\sqrt{3}} < 2$).
+  \item In $c = \frac{2\sqrt{3}}{3}$ si ha $f'(c) = 1$ e $f(c) = c(c^2 - 3) = \frac{2\sqrt{3}}{3}\left(\frac{4}{3} - 3\right) = -\frac{10\sqrt{3}}{9}$. La retta tangente ha equazione:
+  \[
+    y = -\frac{10\sqrt{3}}{9} + 1\cdot\left(x - \frac{2\sqrt{3}}{3}\right) = x - \frac{16\sqrt{3}}{9}. \qedbox
+  \]
+\end{enumerate}
+
+\soluzione{5.5}{Teorema di Lagrange e Criterio di costanza}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Teorema di Lagrange:} Sia $f : \cc{a}{b} \to \R$ continua su $\cc{a}{b}$ e derivabile su $\oo{a}{b}$; allora esiste $c \in \oo{a}{b}$ tale che $f'(c) = \frac{f(b) - f(a)}{b - a}$.\\
+  \textbf{Dimostrazione:} Definiamo la funzione ausiliaria $g : \cc{a}{b} \to \R$ tramite
+  \[
+    g(x) := f(x) - f(a) - \frac{f(b) - f(a)}{b - a}(x - a).
+  \]
+  $g$ è continua su $\cc{a}{b}$, derivabile su $\oo{a}{b}$ con $g'(x) = f'(x) - \frac{f(b)-f(a)}{b-a}$, e verifica $g(a) = 0 = g(b)$. Per il teorema di Rolle esiste $c \in \oo{a}{b}$ tale che $g'(c) = 0$, ossia $f'(c) = \frac{f(b) - f(a)}{b - a}$.
+  \item \textbf{Criterio di costanza:} Sia $I \subset \R$ un intervallo, $f : I \to \R$ continua su $I$ e derivabile su $\mathring{I}$. Allora $f$ è costante su $I \iff \forall x \in \mathring{I} : f'(x) = 0$.\\
+  \textbf{Dimostrazione diretta da Lagrange:} ($\Rightarrow$) Se $f(x) \equiv k$, il rapporto incrementale è nullo quindi $f'(x) = 0$ in $\mathring{I}$. ($\Leftarrow$) Siano $x, y \in I$ con $x < y$. Poiché $I$ è un intervallo, $\cc{x}{y} \subset I$ e $\oo{x}{y} \subset \mathring{I}$. Applicando Lagrange a $f|_{\cc{x}{y}}$, esiste $c \in \oo{x}{y} \subset \mathring{I}$ tale che $\frac{f(y) - f(x)}{y - x} = f'(c) = 0$, dunque $f(y) = f(x)$. Per arbitrarietà di $x, y \in I$, $f$ è costante su $I$.
+\end{enumerate}
+\sollode Consideriamo $h : \cc{-1}{1} \to \R$, $h(x) = \arcsen x + \arccos x$. Essa è continua sull'intervallo $\cc{-1}{1}$ e derivabile sull'interno $\oo{-1}{1}$ con derivata
+\[
+  h'(x) = \frac{1}{\sqrt{1 - x^2}} - \frac{1}{\sqrt{1 - x^2}} = 0 \qquad \forall x \in \oo{-1}{1}.
+\]
+Poiché $\cc{-1}{1}$ è un intervallo, per il criterio di costanza $h$ è costante su tutto $\cc{-1}{1}$: dunque per ogni $x \in \cc{-1}{1}$ vale $h(x) = h(0) = \arcsen 0 + \arccos 0 = 0 + \dfrac{\pi}{2} = \dfrac{\pi}{2}$. \qedbox
+
+\soluzione{5.6}{Serie a termini positivi con confronto asintotico}
+\begin{enumerate}[label=\alph*)]
+  \item Per ogni $n \in \N^*$, $\frac{1}{\sqrt{n}} > 0 \implies \log\!\left(1 + \frac{1}{\sqrt{n}}\right) > 0$, quindi la serie è a termini strettamente positivi. Poiché $\frac{1}{\sqrt{n}} \to 0$ per $n \to +\infty$, dal limite notevole $\frac{\log(1+t)}{t} \to 1$ segue:
+  \[
+    a_n = \frac{\log\!\left(1 + \frac{1}{\sqrt{n}}\right)}{n} \sim \frac{1/\sqrt{n}}{n} = \frac{1}{n^{3/2}} \qquad (n \to +\infty).
+  \]
+  Poiché la serie armonica generalizzata $\sum_{n=1}^{+\infty} \frac{1}{n^{3/2}}$ converge ($p = \frac{3}{2} > 1$), per il criterio del confronto asintotico la serie data è \textbf{convergente}.
+  \item Per ogni $n \ge 2$, $\frac{1}{n} \in \oc{0}{\frac{1}{2}} \implies 1 - \cos\frac{1}{n} > 0$, quindi la serie è a termini strettamente positivi. Dal limite notevole $\frac{1 - \cos t}{t^2} \to \frac{1}{2}$ per $t = \frac{1}{n} \to 0$:
+  \[
+    b_n = n\left(1 - \cos\frac{1}{n}\right) \sim n \cdot \frac{1}{2n^2} = \frac{1}{2n} \qquad (n \to +\infty).
+  \]
+  Poiché la serie armonica $\sum_{n=2}^{+\infty} \frac{1}{n}$ diverge, per il criterio del confronto asintotico la serie data \textbf{diverge positivamente}. \qedbox
+\end{enumerate}
+
+\soluzione{5.7}{Teorema degli accrescimenti finiti e conseguenze di Lagrange}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Teorema degli accrescimenti finiti:} Sia $I \subset \R$ un intervallo, $f : I \to \R$ continua su $I$, derivabile su $\mathring{I}$, ed esista $L \ge 0$ tale che $\forall x \in \mathring{I} : |f'(x)| \le L$. Allora $\forall x, y \in I : |f(x) - f(y)| \le L|x - y|$ ($f$ è Lipschitziana su $I$).\\
+  \textbf{Dimostrazione:} Per $x = y$ la tesi è banale ($0 \le 0$). Assumendo per simmetria $x < y$, poiché $I$ è un intervallo si ha $\cc{x}{y} \subset I$ e $\oo{x}{y} \subset \mathring{I}$. Per Lagrange applicato a $f|_{\cc{x}{y}}$ esiste $c \in \oo{x}{y} \subset \mathring{I}$ tale che $\frac{f(y) - f(x)}{y - x} = f'(c)$. Passando ai moduli: $|f(x) - f(y)| = |f'(c)|\,|x - y| \le L|x - y|$.
+  \item Sia $f : I \to \R$ continua sull'intervallo $I$ e derivabile su $\mathring{I}$:
+  \begin{itemize}
+    \item \textbf{Monotonia:} $f$ è crescente (risp.\ decrescente) su $I \iff \forall x \in \mathring{I} : f'(x) \ge 0$ (risp.\ $\le 0$). $f$ è strettamente crescente (risp.\ decrescente) $\iff f' \ge 0$ (risp.\ $\le 0$) su $\mathring{I}$ e $\{x \in \mathring{I} \mid f'(x) = 0\}$ non contiene intervalli propri (in particolare basta $f' > 0$, risp.\ $< 0$, su $\mathring{I}$).
+    \item \textbf{Estremi locali:} se $x_0 \in \mathring{I}$ ed esiste $\delta > 0$ tale che $f'(x) \le 0$ su $\oo{x_0-\delta}{x_0}$ e $f'(x) \ge 0$ su $\oo{x_0}{x_0+\delta}$ (risp.\ viceversa), allora $x_0$ è punto di minimo locale (risp.\ massimo locale); con disuguaglianze strette l'estremo è proprio.
+    \item \textbf{Criterio di derivabilità:} se $f$ è continua in $x_0 \in I$, derivabile in $U_{x_0} \cap I$ ed esiste $\lim_{x \to x_0} f'(x) = \ell \in \Rbar$, allora $\lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} = \ell$ (quindi se $\ell \in \R$, $f$ è derivabile in $x_0$ con $f'(x_0) = \ell$). \qedbox
+  \end{itemize}
+\end{enumerate}
+
+\soluzione{5.8}{Estremi di una successione non monotona}
+Consideriamo la funzione ausiliaria $f : \co{1}{+\infty} \to \R$ definita da $f(x) = \dfrac{3x}{x^2 + 4}$ (così $a_n = f(n)$ per $n \in \N^*$). Essa è derivabile con
+\[
+  f'(x) = \frac{3(x^2 + 4) - 3x(2x)}{(x^2 + 4)^2} = \frac{3(4 - x^2)}{(x^2 + 4)^2}.
+\]
+Si ha $f'(x) > 0$ per $1 \le x < 2$ e $f'(x) < 0$ per $x > 2$. Pertanto $f$ è strettamente crescente su $\cc{1}{2}$ e strettamente decrescente su $\co{2}{+\infty}$, con punto di massimo assoluto su $\co{1}{+\infty}$ in $x = 2 \in \N^*$. Ne segue che:
+\begin{itemize}
+  \item per ogni $n \in \N^*$, $a_n \le a_2 = \dfrac{3 \cdot 2}{2^2 + 4} = \dfrac{6}{8} = \dfrac{3}{4} \in A$: dunque \textbf{$\max A = \sup A = \dfrac{3}{4}$};
+  \item per ogni $n \in \N^*$, $a_n = \dfrac{3n}{n^2 + 4} > 0$, e $\displaystyle \lim_{n \to +\infty} a_n = \lim_{n \to +\infty} \frac{3/n}{1 + 4/n^2} = 0$: dunque \textbf{$\inf A = 0$}, e poiché $0 \notin A$, \textbf{non esiste $\min A$}. \qedbox
+\end{itemize}
+
+\soluzione{5.9}{Teorema di Weierstrass e necessità delle ipotesi}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Enunciato:} Se $A \subset \R$ è compatto (non vuoto, chiuso e limitato) e $f : A \to \R$ è continua, allora $f$ ammette minimo e massimo assoluti su $A$ (in particolare è limitata).\\
+  \textbf{Dimostrazione (massimo):} Poniamo $M := \sup_{x \in A} f(x) \in \oc{-\infty}{+\infty}$. Definiamo $b_n := M - \frac{1}{n+1}$ se $M < +\infty$, oppure $b_n := n$ se $M = +\infty$: in entrambi i casi $b_n < M$ e $b_n \to M$. Per la seconda proprietà caratteristica del $\sup$, per ogni $n \in \N$ esiste $a_n \in A$ con $b_n < f(a_n) \le M$; per i carabinieri segue $f(a_n) \to M$. Poiché $A$ è compatto, esiste una sottosuccessione $(a_{n_k})$ convergente a un punto $x_2 \in A$. Da un lato, per continuità di $f$ in $x_2$ (Teorema Ponte), $f(a_{n_k}) \to f(x_2) \in \R$; dall'altro, come sottosuccessione di $(f(a_n))$, $f(a_{n_k}) \to M$. Per unicità del limite, $M = f(x_2) \in \R$: quindi $M$ è finito ed è il massimo assoluto di $f$.\\
+  \textbf{Dimostrazione (minimo):} Applicando il risultato appena provato alla funzione continua $-f : A \to \R$, esiste $x_1 \in A$ punto di massimo di $-f$, che è dunque punto di minimo assoluto di $f$ su $A$ ($\min_A f = -\max_A(-f) = f(x_1)$).
+\end{enumerate}
+\sollode Controesempi rigorosi per ciascuna ipotesi:
+\begin{enumerate}[label=\arabic*)]
+  \item \textbf{$A$ non chiuso:} $f : \oc{0}{1} \to \R$, $f(x) = x^2$ è continua su un insieme limitato ma non chiuso; ha $\inf f = 0 \notin f(\oc{0}{1})$, quindi non ammette minimo.
+  \item \textbf{$A$ non limitato:} $f : \co{0}{+\infty} \to \R$, $f(x) = e^{-x}$ è continua su un insieme chiuso ma non limitato; ha $\inf f = 0$ ma $e^{-x} > 0$ ovunque, quindi non ammette minimo.
+  \item \textbf{$f$ non continua:} $f : \cc{0}{1} \to \R$ definita da $f(x) = x^2$ per $x \in \oc{0}{1}$ e $f(0) = 1$, è definita su un compatto, è discontinua solo in $0$, ha $\inf f = 0$ ma non assume mai $0$, quindi non ammette minimo. \qedbox
+\end{enumerate}
+
+\soluzione{5.10}{Integrale definito con integrazione per parti ciclica}
+Poniamo $I := \int_{0}^{\pi/2} e^{-x} \cos(2x)\dx$. Integriamo per parti due volte usando $e^{-x} = D(-e^{-x})$:
+\begin{align*}
+  I &= \Big[-e^{-x}\cos(2x)\Big]_{0}^{\pi/2} - \int_{0}^{\pi/2} (-e^{-x})(-2\sen(2x))\dx \\
+  &= \big(-e^{-\pi/2}(-1) - (-1\cdot 1)\big) - 2\int_{0}^{\pi/2} e^{-x}\sen(2x)\dx \\
+  &= 1 + e^{-\pi/2} - 2\left(\Big[-e^{-x}\sen(2x)\Big]_{0}^{\pi/2} - \int_{0}^{\pi/2} (-e^{-x})(2\cos(2x))\dx\right) \\
+  &= 1 + e^{-\pi/2} - 2\big((0 - 0) + 2I\big) = 1 + e^{-\pi/2} - 4I.
+\end{align*}
+Portando $-4I$ al primo membro si ottiene $5I = 1 + e^{-\pi/2}$, da cui
+\[
+  I = \frac{1 + e^{-\pi/2}}{5}. \qedbox
+\]
+
+\soluzione{5.11}{Asintoti, convessità e punti di flesso}
+\begin{enumerate}[label=\alph*)]
+  \item Sia $f : A \to \R$: la retta $x = x_0$ ($x_0 \in \R$) è \textbf{asintoto verticale} (destro/sinistro) se $\lim_{x \to x_0^+} f(x) = \pm\infty$ (risp.\ $x \to x_0^-$); la retta $y = \ell$ ($\ell \in \R$) è \textbf{asintoto orizzontale} per $x \to +\infty$ (risp.\ $-\infty$) se $\lim_{x \to +\infty} f(x) = \ell$ (risp.\ $-\infty$); la retta $y = mx + q$ ($m \neq 0$) è \textbf{asintoto obliquo} per $x \to +\infty$ (risp.\ $-\infty$) se $\lim_{x \to +\infty} \big(f(x) - mx - q\big) = 0$, il che equivale all'esistenza finita di $m = \lim_{x \to +\infty} \frac{f(x)}{x} \neq 0$ e $q = \lim_{x \to +\infty} \big(f(x) - mx\big)$ (analogamente per $-\infty$).
+  \item $f : I \to \R$ è \textbf{convessa} sull'intervallo $I$ se $\forall x_1, x_2 \in I,\ \forall t \in \cc{0}{1} : f\big((1-t)x_1 + t x_2\big) \le (1-t)f(x_1) + t f(x_2)$. Operazioni che preservano la convessità: somma $f + g$, prodotto $\lambda f$ ($\lambda \ge 0$), massimo puntuale $f \vee g$. Ogni funzione convessa su $I$ è derivabile a sinistra e destra e \textbf{continua} in ogni $x \in \mathring{I}$. \textbf{Criteri:} per $f$ derivabile su $I$, $f$ è convessa $\iff f'$ è crescente (equiv.\ il grafico sta sopra ogni tangente); per $f \in C^1(I)$ derivabile due volte in $\mathring{I}$, $f$ convessa $\iff f'' \ge 0$ su $\mathring{I}$. Un punto $x_0 \in \mathring{I}$ è di \textbf{flesso} se $f$ cambia da strettamente convessa a strettamente concava (o viceversa) attraversando $x_0$: per $f$ derivabile, ciò equivale a $x_0$ estremo locale proprio per $f'$; per $f$ due volte derivabile, condizione necessaria è $f''(x_0) = 0$ e condizione sufficiente è che $f''$ cambi segno in un intorno di $x_0$. \qedbox
+\end{enumerate}
+
+\soluzione{5.12}{Studio di funzione razionale con asintoto obliquo}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Dominio:} $A = \R \setminus \{1\}$. \textbf{Simmetrie:} né pari né dispari (dominio non simmetrico). \textbf{Segno e zeri:} poiché $x^2 + 3 > 0$ per ogni $x \in \R$, $f$ non ha zeri, $f(x) > 0 \iff x > 1$ e $f(x) < 0 \iff x < 1$; inoltre $f(0) = -3$.\\
+  \textbf{Limiti alla frontiera e asintoti:}
+  \[
+    \lim_{x \to 1^+} \frac{x^2 + 3}{x - 1} = \frac{4}{0^+} = +\infty, \qquad \lim_{x \to 1^-} \frac{x^2 + 3}{x - 1} = \frac{4}{0^-} = -\infty \implies x = 1 \text{ è asintoto verticale bilatero.}
+  \]
+  Per $x \to \pm\infty$, eseguendo la divisione euclidea: $f(x) = \dfrac{(x-1)(x+1) + 4}{x - 1} = x + 1 + \dfrac{4}{x - 1}$. Ne segue $\lim_{x \to \pm\infty} f(x) = \pm\infty$ e
+  \[
+    \lim_{x \to \pm\infty} \big(f(x) - (x + 1)\big) = \lim_{x \to \pm\infty} \frac{4}{x - 1} = 0,
+  \]
+  quindi la retta \textbf{$y = x + 1$} è \textbf{asintoto obliquo} sia a $+\infty$ sia a $-\infty$ (dunque $f$ è illimitata sia superiormente sia inferiormente e non ha estremi assoluti).\\
+  \textbf{Derivata prima e monotonia:} per $x \neq 1$,
+  \[
+    f'(x) = 1 - \frac{4}{(x - 1)^2} = \frac{(x - 1)^2 - 4}{(x - 1)^2} = \frac{(x - 3)(x + 1)}{(x - 1)^2}.
+  \]
+  Poiché $(x - 1)^2 > 0$, si ha $f'(x) > 0 \iff x < -1 \lor x > 3$, e $f'(x) < 0 \iff -1 < x < 1 \lor 1 < x < 3$. Dunque $f$ è strettamente crescente su $\oc{-\infty}{-1}$ e su $\co{3}{+\infty}$, strettamente decrescente su $\co{-1}{1}$ e su $\oc{1}{3}$. I punti critici sono $x = -1$ (\textbf{massimo locale}, $f(-1) = -2$) e $x = 3$ (\textbf{minimo locale}, $f(3) = 6$).
+  \item \textbf{Derivata seconda e concavità:} per $x \neq 1$,
+  \[
+    f''(x) = \frac{8}{(x - 1)^3}.
+  \]
+  Si ha $f''(x) < 0$ per $x < 1$ ($f$ strettamente \textbf{concava} su $\oo{-\infty}{1}$) e $f''(x) > 0$ per $x > 1$ ($f$ strettamente \textbf{convessa} su $\oo{1}{+\infty}$). Non esistono punti di flesso (poiché $1 \notin A$).
+\end{enumerate}
+\sollode L'intersezione tra $x = 1$ e $y = x + 1$ è $C = (1, 2)$. Il punto medio tra $(-1, -2)$ e $(3, 6)$ è $\left(\frac{-1+3}{2}, \frac{-2+6}{2}\right) = (1, 2) = C$. Per verificare la simmetria centrale del grafico rispetto a $C = (1, 2)$ occorre controllare che $\forall t \in \R^*$ risulti $f(1 + t) + f(1 - t) = 2 \cdot 2 = 4$; infatti:
+\[
+  f(1 + t) + f(1 - t) = \left(2 + t + \frac{4}{t}\right) + \left(2 - t - \frac{4}{t}\right) = 4.
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[fdmplot, xmin=-5.5, xmax=7.5, ymin=-10.5, ymax=14.5, xtick={-1,1,3}, ytick={-2,2,6}, x tick label style={fill=white, inner sep=1pt}, y tick label style={fill=white, inner sep=1pt}]
+  \addplot[domain=-5.3:7.3, dashed, tealaccent, line width=0.6pt] {x + 1};
+  \draw[dashed, tealaccent, line width=0.6pt] (axis cs:1,-10.5) -- (axis cs:1,14.5);
+  \addplot[domain=-5.3:0.65, thick, navy] {(x^2 + 3)/(x - 1)};
+  \addplot[domain=1.35:7.3, thick, navy] {(x^2 + 3)/(x - 1)};
+  \addplot[only marks, mark=*, mark size=1.8pt, lodecolor] coordinates {(-1,-2) (3,6)};
+  \addplot[only marks, mark=o, mark size=2pt, tealaccent] coordinates {(1,2)};
+  \node[below, font=\scriptsize, lodecolor, fill=white, inner sep=1pt] at (axis cs:-1.3,-2.5) {max loc.};
+  \node[above, font=\scriptsize, lodecolor, fill=white, inner sep=1pt] at (axis cs:3.2,6.5) {min loc.};
+  \node[right, font=\scriptsize, tealaccent, fill=white, inner sep=1pt] at (axis cs:1.2,1.9) {$C(1,2)$};
+  \node[below right, font=\scriptsize, tealaccent] at (axis cs:4.9,5.6) {$y=x+1$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\qedbox
+
+\soluzione{5.13}{Teorema di Cauchy e Teoremi di De l'Hôpital (quadro teorico)}
+\begin{enumerate}[label=\alph*)]
+  \item \textbf{Teorema di Cauchy:} Siano $f, g : \cc{a}{b} \to \R$ continue su $\cc{a}{b}$, derivabili su $\oo{a}{b}$ con $\forall x \in \oo{a}{b} : g'(x) \neq 0$. Allora $g(a) \neq g(b)$ ed esiste $c \in \oo{a}{b}$ tale che $\dfrac{f(b) - f(a)}{g(b) - g(a)} = \dfrac{f'(c)}{g'(c)}$.\\
+  \textbf{De l'Hôpital (forma $0/0$):} Sia $I$ un intervallo, $x_0 \in \Rbar$ di accumulazione per $I$, $f, g : I_{x_0} \to \R$ derivabili su $I_{x_0}$ tali che: (1) $\lim_{x \to x_0} f(x) = \lim_{x \to x_0} g(x) = 0$; (2) $\forall x \in I_{x_0} : g'(x) \neq 0$; (3) esiste $\lim_{x \to x_0} \frac{f'(x)}{g'(x)} = \ell \in \Rbar$. Allora $g(x) \neq 0$ su $I_{x_0}$ e $\lim_{x \to x_0} \frac{f(x)}{g(x)} = \ell$.\\
+  \textbf{De l'Hôpital (forma $\cdot/\infty$):} Stesso ambiente, ma sostituendo (1) con $\lim_{x \to x_0} |g(x)| = +\infty$ (nessuna ipotesi sul limite di $f$); allora $g(x) \neq 0$ in un intorno forato di $x_0$ e $\lim_{x \to x_0} \frac{f(x)}{g(x)} = \ell$.
+  \item \textbf{Controesempio (forma $\infty/\infty$):} Siano $f(x) = 2x - \sen x$ e $g(x) = 2x + \sen x$ per $x \to +\infty$. Si ha $g(x) \to +\infty$, $g'(x) = 2 + \cos x \ge 1 > 0$, e
+  \[
+    \lim_{x \to +\infty} \frac{f(x)}{g(x)} = \lim_{x \to +\infty} \frac{2 - \frac{\sen x}{x}}{2 + \frac{\sen x}{x}} = \frac{2 - 0}{2 + 0} = 1,
+  \]
+  ma il rapporto delle derivate $\dfrac{f'(x)}{g'(x)} = \dfrac{2 - \cos x}{2 + \cos x}$ oscilla tra $\frac{1}{3}$ (per $x = 2k\pi$) e $3$ (per $x = \pi + 2k\pi$), quindi non ammette limite per $x \to +\infty$. \qedbox
+\end{enumerate}
+
+\soluzione{5.14}{Integrale definito con sostituzione e integrazione per parti}
+Sull'intervallo $\cc{0}{4}$ la funzione $\arctg(\sqrt{x})$ è continua. Eseguiamo la sostituzione $t = \sqrt{x} \iff x = t^2$ ($t \in \cc{0}{2}$), da cui $\dx = 2t\dt$, $x = 0 \mapsto t = 0$, $x = 4 \mapsto t = 2$:
+\[
+  \int_{0}^{4} \arctg(\sqrt{x}) \dx = \int_{0}^{2} 2t \arctg t \dt.
+\]
+Integriamo per parti scegliendo come fattore finito $\arctg t$ e come fattore differenziale $2t = D(t^2 + 1)$ (aggiungendo la costante $+1$ alla primitiva di $2t$ per semplificare il denominatore di $D(\arctg t)$):
+\begin{align*}
+  \int_{0}^{2} 2t \arctg t \dt &= \Big[(t^2 + 1)\arctg t\Big]_{0}^{2} - \int_{0}^{2} (t^2 + 1)\cdot \frac{1}{1 + t^2} \dt \\
+  &= \big(5\arctg 2 - 0\big) - \int_{0}^{2} 1 \dt = 5\arctg 2 - 2. \qedbox
+\end{align*}

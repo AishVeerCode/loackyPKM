@@ -1,0 +1,329 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[italian]{babel}
+\usepackage[top=2.1cm, bottom=2.2cm, left=2.0cm, right=2.0cm, headheight=18pt, footskip=22pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,longtable,tabularx,multirow}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{shapes.geometric,arrows.meta,calc}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage[colorlinks=true,linkcolor=navy,urlcolor=tealaccent,citecolor=navy,bookmarksopen=true]{hyperref}
+
+% --- Palette accademica pulita ---
+\definecolor{navy}{HTML}{16325C}
+\definecolor{tealaccent}{HTML}{1E607A}
+\definecolor{lodecolor}{HTML}{8B1E3F}
+\definecolor{goldstar}{HTML}{C68B00}
+\definecolor{softbg}{HTML}{F4F6F9}
+\definecolor{lodebg}{HTML}{FCF6F7}
+\definecolor{bordergray}{HTML}{D0D7E2}
+\definecolor{mutedtext}{HTML}{4A5568}
+
+% --- Prevenzione Overfull \hbox ---
+\tolerance=1000
+\emergencystretch=1.8em
+\hbadness=2500
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% --- Notazione fedele al Prof. Saverio Salzo (FdM Lessons 2025) ---
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Rbar}{\overline{\mathbb{R}}}
+\newcommand{\sen}{\operatorname{sen}}
+\newcommand{\tg}{\operatorname{tg}}
+\newcommand{\ctg}{\operatorname{ctg}}
+\newcommand{\arcsen}{\operatorname{arcsen}}
+\newcommand{\arctg}{\operatorname{arctg}}
+\newcommand{\senh}{\operatorname{senh}}
+\newcommand{\tgh}{\operatorname{tgh}}
+\newcommand{\ctgh}{\operatorname{ctgh}}
+\newcommand{\settsenh}{\operatorname{settsenh}}
+\newcommand{\settcosh}{\operatorname{settcosh}}
+\newcommand{\setttgh}{\operatorname{setttgh}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Dr}{\operatorname{Dr}}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\Riem}{\mathcal{R}}
+% Intervalli con parentesi quadre verso l'esterno ]a, b[
+\newcommand{\oo}[2]{\mathopen{]}#1,\,#2\mathclose{[}}
+\newcommand{\co}[2]{\mathopen{[}#1,\,#2\mathclose{[}}
+\newcommand{\oc}[2]{\mathopen{]}#1,\,#2\mathclose{]}}
+\newcommand{\cc}[2]{\mathopen{[}#1,\,#2\mathclose{]}}
+\newcommand{\dx}{\,dx}
+\newcommand{\dt}{\,dt}
+\newcommand{\du}{\,du}
+
+% --- Liste compatte ---
+\setlist[enumerate]{leftmargin=1.8em, itemsep=2.5pt, topsep=3pt, parsep=1pt}
+\setlist[itemize]{leftmargin=1.5em, itemsep=2pt, topsep=2pt, parsep=1pt}
+
+% --- Intestazioni e piè di pagina ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\scriptsize\textcolor{mutedtext}{Fondamenti di Matematica --- Palestra $0$--$10$ Stelle (Sapienza, Canale I)}}
+\fancyhead[R]{\scriptsize\textcolor{mutedtext}{\nouppercase{\leftmark}}}
+\fancyfoot[C]{\footnotesize\textcolor{mutedtext}{\thepage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{bordergray}\leaders\hrule height \headrulewidth\hfill}}
+
+% --- Stile sezioni e parti ---
+\titleformat{\section}{\Large\bfseries\color{navy}}{\thesection}{0.7em}{}[\vspace{-4pt}\textcolor{navy}{\rule{\textwidth}{0.7pt}}]
+\titleformat{\subsection}{\large\bfseries\color{tealaccent}}{\thesubsection}{0.6em}{}
+\renewcommand{\partname}{Parte}
+
+% --- Stelle vettoriali TikZ (0..10) ---
+\newcommand{\levelstars}[1]{%
+  \begin{tikzpicture}[baseline=-0.5ex, x=3.6mm]
+    \foreach \i in {1,...,10} {%
+      \ifnum\i>#1\relax
+        \node[star, star points=5, star point ratio=2.25, draw=gray!55, fill=gray!12, inner sep=0.95pt, line width=0.45pt] at (\i,0) {};
+      \else
+        \node[star, star points=5, star point ratio=2.25, draw=goldstar!85!black, fill=goldstar, inner sep=0.95pt, line width=0.45pt] at (\i,0) {};
+      \fi
+    }%
+  \end{tikzpicture}%
+}
+
+% --- Intestazione Livello ---
+\newcommand{\levelheader}[5]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{section}{Livello #1 --- #2}
+  \markboth{Livello #1 (Esercizi)}{}
+  \noindent
+  \begin{tcolorbox}[
+    colback=navy, colframe=navy, coltext=white,
+    arc=2pt, boxrule=0pt, left=10pt, right=10pt, top=8pt, bottom=8pt
+  ]
+    \begin{minipage}[c]{0.66\linewidth}
+      {\large\bfseries LIVELLO #1 --- #2}\\[3pt]
+      {\footnotesize #3 Teoria $\cdot$ #4 Pratica \ifnum#5>0 $\cdot$ #5 \textit{[Opzionale --- Lode]}\fi}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.33\linewidth}
+      \raggedleft\levelstars{#1}
+    \end{minipage}
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% --- Box Concetto ---
+\newtcolorbox{concettobox}{
+  breakable,
+  enhanced,
+  colback=softbg,
+  colframe=navy,
+  boxrule=0pt,
+  leftrule=3pt,
+  arc=1pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  before skip=4pt, after skip=8pt
+}
+
+% --- Tag discreti ---
+\newcommand{\tagteoria}{\tcbox[on line, arc=2pt, colback=navy!10, colframe=navy!45, boxrule=0.4pt, left=3.5pt, right=3.5pt, top=1pt, bottom=1pt, boxsep=0pt]{\scriptsize\bfseries\textcolor{navy}{Teoria}}}
+\newcommand{\tagpratica}{\tcbox[on line, arc=2pt, colback=tealaccent!10, colframe=tealaccent!45, boxrule=0.4pt, left=3.5pt, right=3.5pt, top=1pt, bottom=1pt, boxsep=0pt]{\scriptsize\bfseries\textcolor{tealaccent}{Pratica}}}
+\newcommand{\tagmeta}[1]{\tcbox[on line, arc=2pt, colback=gray!10, colframe=gray!40, boxrule=0.35pt, left=3.5pt, right=3.5pt, top=1pt, bottom=1pt, boxsep=0pt]{\scriptsize\textcolor{mutedtext}{#1}}}
+\newcommand{\taglode}{\tcbox[on line, arc=2pt, colback=lodecolor!10, colframe=lodecolor!55, boxrule=0.45pt, left=4pt, right=4pt, top=1pt, bottom=1pt, boxsep=0pt]{\scriptsize\bfseries\textcolor{lodecolor}{Opzionale --- Lode}}}
+
+% --- Ambiente Esercizio (senza box rigidi per flussi pagina puliti, zero titoli orfani) ---
+\newcommand{\esercizio}[5]{%
+  % #1 = ID (es. 0.1), #2 = Titolo, #3 = T o P, #4 = Slot, #5 = Riferimento Liste
+  \par\vspace{7pt}\needspace{5\baselineskip}\noindent
+  \begin{minipage}{\linewidth}
+    \setlength{\parskip}{0pt}%
+    \phantomsection\label{ex:#1}%
+    \nointerlineskip\noindent\textcolor{navy}{\rule{\linewidth}{0.55pt}}\par\vspace{3pt}%
+    \noindent\textbf{\textcolor{navy}{#1 --- #2}}{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil\mbox{\if T#3\tagteoria\else\tagpratica\fi\hspace{2pt}\tagmeta{#4}\hspace{2pt}\tagmeta{#5}}\parfillskip=0pt\finalhyphendemerits=0\par}\vspace{2.5pt}%
+    \nointerlineskip\noindent\textcolor{bordergray}{\rule{\linewidth}{0.35pt}}
+  \end{minipage}%
+  \par\nobreak\vspace{3pt}\nobreak
+}
+
+% --- Sottodomanda Opzionale Lode ---
+\newcommand{\lodeitem}[1]{%
+  \par\vspace{3pt}\noindent
+  \begin{tcolorbox}[
+    breakable, enhanced, colback=lodebg, colframe=lodecolor,
+    boxrule=0pt, leftrule=2.4pt, arc=1pt,
+    left=7pt, right=7pt, top=4pt, bottom=4pt,
+    before skip=3pt, after skip=3pt
+  ]
+    \textbf{\textcolor{lodecolor}{[Opzionale --- Lode]}} #1
+  \end{tcolorbox}
+}
+
+% --- Intestazione Sezione Soluzioni di un Livello ---
+\newcommand{\sollevelheader}[2]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{section}{Soluzioni del Livello #1 --- #2}
+  \markboth{Soluzioni del Livello #1}{}
+  \noindent
+  \begin{tcolorbox}[
+    colback=softbg, colframe=navy, coltext=navy,
+    arc=2pt, boxrule=0.8pt, leftrule=4pt, left=10pt, right=10pt, top=7pt, bottom=7pt
+  ]
+    \begin{minipage}[c]{0.68\linewidth}
+      {\large\bfseries SOLUZIONI DEL LIVELLO #1 --- #2}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.30\linewidth}
+      \raggedleft\levelstars{#1}
+    \end{minipage}
+  \end{tcolorbox}
+  \vspace{3pt}
+}
+
+% --- Intestazione singola Soluzione (zero titoli orfani) ---
+\newcommand{\soluzione}[2]{%
+  \par\vspace{6pt}\needspace{5\baselineskip}\noindent
+  \begin{minipage}{\linewidth}
+    \phantomsection\label{sol:#1}%
+    \textbf{\textcolor{navy}{Soluzione #1 --- #2}} \hfill \mbox{\scriptsize\hyperref[ex:#1]{\textcolor{mutedtext}{[Torna al testo #1]}}}\\[-3pt]
+    \textcolor{bordergray}{\rule{\linewidth}{0.4pt}}
+  \end{minipage}%
+  \par\nobreak\vspace{2pt}\nobreak
+}
+
+\newcommand{\sollode}{\textbf{\textcolor{lodecolor}{[Soluzione Opzionale --- Lode]}} }
+\newcommand{\qedbox}{\ifmmode\tag*{$\blacksquare$}\else\hfill$\blacksquare$\fi}
+
+% --- Stile grafici PGFPlots per studi di funzione ---
+\pgfplotsset{
+  fdmplot/.style={
+    axis lines=middle,
+    axis line style={->, >=stealth, line width=0.65pt, color=navy!80},
+    xlabel={$x$}, ylabel={$y$},
+    xlabel style={at={(ticklabel* cs:1.01)}, anchor=west, font=\small},
+    ylabel style={at={(ticklabel* cs:1.01)}, anchor=south, font=\small},
+    tick label style={font=\scriptsize},
+    grid=major,
+    grid style={dashed, gray!25},
+    samples=160,
+    width=0.78\textwidth,
+    height=5.8cm,
+    clip=true
+  }
+}
+
+\begin{document}
+
+% ============================================================================
+% FRONTESPIZIO ACCADEMICO
+% ============================================================================
+\thispagestyle{empty}
+\begin{center}
+  \vspace*{0.6cm}
+  {\small\scshape\textcolor{mutedtext}{Sapienza Università di Roma $\cdot$ Dipartimento di Ingegneria Informatica, Automatica e Gestionale (DIAG)}}\\[4pt]
+  {\small\scshape\textcolor{mutedtext}{Corso di Laurea in Ingegneria Informatica e Automatica --- Canale I $\cdot$ A.A. 2025/2026}}
+
+  \vspace{0.9cm}
+  \textcolor{navy}{\rule{\textwidth}{1.5pt}}\\[0.55cm]
+  {\huge\bfseries\textcolor{navy}{PALESTRA COMPLETA DI\\[6pt] FONDAMENTI DI MATEMATICA}}\\[0.35cm]
+  {\Large\textcolor{tealaccent}{Percorso Progressivo da $0$ a $10$ Stelle per il $30$ e Lode}}\\[0.35cm]
+  \levelstars{10}\\[0.45cm]
+  \textcolor{navy}{\rule{\textwidth}{1.5pt}}
+
+  \vspace{0.6cm}
+  \begin{tcolorbox}[
+    colback=softbg, colframe=bordergray, arc=2pt, boxrule=0.6pt,
+    width=\textwidth, left=6pt, right=6pt, top=10pt, bottom=10pt
+  ]
+    \centering
+    \begin{tabularx}{\linewidth}{@{}>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X@{}}
+      \textbf{\large\textcolor{navy}{154}} & \textbf{\large\textcolor{tealaccent}{77 / 77}} & \textbf{\large\textcolor{lodecolor}{50}} & \textbf{\large\textcolor{navy}{100\%}} \\
+      \footnotesize Esercizi unici ($0$--$10$ stelle) &
+      \footnotesize Bilanciamento Teoria / Pratica &
+      \footnotesize Domande \textit{[Opzionale --- Lode]} &
+      \footnotesize Copertura Programma ($38+21+16$)
+    \end{tabularx}
+  \end{tcolorbox}
+\end{center}
+
+\vspace{0.4cm}
+
+\section*{Come usare questa Palestra}
+
+Questo eserciziario è progettato integralmente sulle convenzioni, sulle definizioni e sullo standard dimostrativo delle dispense ufficiali \emph{Lezioni di Fondamenti di Matematica 2025/2026} (Prof.\ Saverio Salzo) e delle soluzioni d'esame ufficiali. Ogni esercizio è originale e verificato simbolicamente e numericamente.
+
+\begin{tcolorbox}[
+  colback=white, colframe=navy, boxrule=0.7pt, leftrule=3.5pt, arc=1.5pt,
+  left=10pt, right=10pt, top=8pt, bottom=8pt
+]
+  \textbf{\textcolor{navy}{Regole inderogabili di allenamento per il 30 e Lode:}}
+  \begin{enumerate}
+    \item \textbf{Progressione rigorosa da $0\bigstar$ a $10\bigstar$:} non saltare i livelli bassi; gli errori che costano la lode all'esame nascono quasi sempre da quantificatori imprecisi, ipotesi dimenticate o domini letti di fretta.
+    \item \textbf{Simulazione realistica senza calcolatrice e senza sbirciare:} svolgi ogni blocco con carta, penna e il solo \emph{Formulario Ufficiale d'Esame} alle pagine seguenti. Nessuna consegna contiene indizi o suggerimenti: riconoscere autonomamente la tecnica corretta è parte integrante dell'esame.
+    \item \textbf{Divieto assoluto della regola di De l'Hôpital nel calcolo dei limiti:} ogni limite (anche negli studi di funzione, nelle serie e negli integrali impropri) va risolto esclusivamente con limiti notevoli, equivalenze asintotiche, sostituzioni, gerarchie di infiniti/infinitesimi, principio di sostituzione e sviluppi di Taylor/McLaurin con resto di Peano.
+    \item \textbf{Autocorrezione sullo standard da 30L:} prima di consultare la sezione finale delle \emph{Soluzioni da 30 e Lode}, controlla di aver verificato esplicitamente tutte le ipotesi di ogni teorema invocato (compattezza, continuità, intervallo, positività dei termini, monotonia in Leibniz) e di aver confutato le opzioni false nei quesiti a scelta multipla.
+  \end{enumerate}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\noindent\textbf{\textcolor{navy}{Convenzioni notazionali adottate (identiche al corso):}}
+$\N = \{0, 1, 2, \dots\}$ include $0$; $\N^* = \N \setminus \{0\}$; $\R^* = \R \setminus \{0\}$; $\R_+ = \co{0}{+\infty}$; $\R_+^* = \oo{0}{+\infty}$; intervalli aperti e semiaperti scritti con parentesi quadre verso l'esterno ($\oo{a}{b}$, $\co{a}{b}$, $\oc{a}{b}$); logaritmo naturale denotato con $\log x$; funzioni trigonometriche e iperboliche $\sen x$, $\tg x$, $\arcsen x$, $\arctg x$, $\senh x$, $\tgh x$, $\settsenh x$, $\settcosh x$; operatore derivata $D$.
+
+\clearpage
+{\small\setlength{\parskip}{1.2pt}\tableofcontents}
+\clearpage
+
+% ============================================================================
+% FORMULARIO UFFICIALE D'ESAME VERIFICATO
+% ============================================================================
+\input{formulario.tex}
+
+% ============================================================================
+% STIMA D'ESAME E MAPPA DI COPERTURA TOTALE
+% ============================================================================
+\input{stima_e_mappa.tex}
+
+% ============================================================================
+% PARTE I: GLI 11 LIVELLI DI ESERCIZI
+% ============================================================================
+\clearpage
+\thispagestyle{empty}
+\vspace*{3.5cm}
+\begin{center}
+  {\large\scshape\textcolor{mutedtext}{Parte Prima}}\\[10pt]
+  {\Huge\bfseries\textcolor{navy}{LA PALESTRA}}\\[10pt]
+  {\Large\textcolor{tealaccent}{154 Esercizi Unici da $0$ a $10$ Stelle}}\\[14pt]
+  \levelstars{10}\\[16pt]
+  {\normalsize\textcolor{mutedtext}{Zero indizi $\cdot$ Zero De l'Hôpital $\cdot$ 50\% Teoria / 50\% Pratica $\cdot$ 50 domande \textit{[Opzionale --- Lode]}}}
+\end{center}
+\addcontentsline{toc}{part}{Parte I --- La Palestra: 11 Livelli (0--10 Stelle)}
+
+\input{livelli_0_2.tex}
+\input{livelli_3_5.tex}
+\input{livelli_6_8.tex}
+\input{livelli_9_10.tex}
+
+% ============================================================================
+% PARTE II: SOLUZIONI DA 30 E LODE
+% ============================================================================
+\clearpage
+\thispagestyle{empty}
+\vspace*{3.5cm}
+\begin{center}
+  {\large\scshape\textcolor{mutedtext}{Parte Seconda}}\\[10pt]
+  {\Huge\bfseries\textcolor{navy}{SOLUZIONI DA 30 E LODE}}\\[10pt]
+  {\Large\textcolor{tealaccent}{Svolgimenti Completi, Ipotesi Esplicite e Grafici Qualitativi}}\\[14pt]
+  \levelstars{10}\\[16pt]
+  {\normalsize\textcolor{mutedtext}{Standard qualitativo ufficiale $\cdot$ Zero scorciatoie $\cdot$ Zero usi di De l'Hôpital}}
+\end{center}
+\addcontentsline{toc}{part}{Parte II --- Soluzioni da 30 e Lode}
+
+\input{soluzioni_0_2.tex}
+\input{soluzioni_3_5.tex}
+\input{soluzioni_6_8.tex}
+\input{soluzioni_9_10.tex}
+
+\end{document}

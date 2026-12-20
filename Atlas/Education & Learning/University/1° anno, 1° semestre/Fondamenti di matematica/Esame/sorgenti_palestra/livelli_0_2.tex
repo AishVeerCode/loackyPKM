@@ -1,0 +1,326 @@
+% ============================================================================
+% LIVELLO 0 (12 esercizi: 6 Teoria, 6 Pratica, 0 Opzionali)
+% ============================================================================
+\levelheader{0}{Fondamenta: Logica, Funzioni, Domini Base e Ordine in $\R$}{6}{6}{0}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} In questo livello si fissano le basi formali indispensabili per l'intero corso: funzioni iniettive, surgettive, bigettive, composte e inverse; domini naturali di funzioni elementari; parità, disparità e periodicità; relazione d'ordine in $\R$ (maggioranti, minoranti, insiemi limitati, $\max$, $\min$, $\sup$, $\inf$); calcolo con fattoriali e coefficienti binomiali.
+\end{concettobox}
+
+\esercizio{0.1}{Iniettività, surgettività, bigettività e funzione inversa}{T}{Slot D1.4}{Punto 1}
+Sia $f : A \to B$ una funzione tra due insiemi non vuoti.
+\begin{enumerate}[label=\alph*)]
+  \item Dare le definizioni formali (usando i quantificatori) di funzione iniettiva, surgettiva e bigettiva.
+  \item Enunciare la caratterizzazione delle funzioni bigettive tramite l'esistenza di una funzione inversa, precisando in che senso una funzione semplicemente iniettiva si dice invertibile.
+  \item Stabilire se la funzione $f : \R \to \R$, $f(x) = x^2 + 1$, è iniettiva e/o surgettiva, giustificando rigorosamente la risposta.
+\end{enumerate}
+
+\esercizio{0.2}{Invertibilità e inversa esplicita di una funzione fratta}{P}{Slot E2.3}{Punto 1}
+Si consideri la funzione $f : \R \setminus \{-3\} \to \R$ definita da
+\[
+  f(x) = \frac{2x - 1}{x + 3}.
+\]
+\begin{enumerate}[label=\alph*)]
+  \item Stabilire se $f$ è iniettiva e determinarne l'insieme immagine $f(\R \setminus \{-3\})$.
+  \item Scrivere l'espressione analitica della funzione inversa $f^{-1}$, specificandone dominio e codominio, e verificare direttamente le identità $(f^{-1} \circ f)(x) = x$ e $(f \circ f^{-1})(y) = y$.
+\end{enumerate}
+
+\esercizio{0.3}{Composizione di funzioni e inversa della composta}{T}{Slot D1.3}{Punto 1}
+\begin{enumerate}[label=\alph*)]
+  \item Date due funzioni $f : A \to B'$ e $g : B \to C$, enunciare la condizione necessaria affinché la funzione composta $g \circ f$ sia ben definita e scrivere la sua definizione.
+  \item Dimostrare che se $f : A \to B$ e $g : B \to C$ sono entrambe bigettive, allora $g \circ f : A \to C$ è bigettiva e vale $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$.
+  \item Mostrare con un esempio esplicito su $\R$ che la composizione di funzioni non è commutativa.
+\end{enumerate}
+
+\esercizio{0.4}{Composizione di tre funzioni e dominio massimale}{P}{Slot E2.3}{Punti 1, 10}
+Date le funzioni reali $f(x) = \sqrt{x + 2}$, $g(x) = x^2 - 3$ e $h(x) = \dfrac{1}{x}$, ciascuna considerata sul proprio dominio naturale:
+\begin{enumerate}[label=\alph*)]
+  \item determinare l'espressione analitica e il dominio massimale $A$ della funzione composta $(h \circ g \circ f)(x) = h(g(f(x)))$;
+  \item stabilire se il dominio massimale di $h \circ g \circ f$ coincide con il dominio naturale dell'espressione semplificata ottenuta, giustificando con precisione la risposta.
+\end{enumerate}
+
+\esercizio{0.5}{Maggioranti, minoranti, insiemi limitati e relazione tra $\sup$ e $\max$}{T}{Slot D1.4}{Punto 3}
+Sia $A \subset \R$ un sottoinsieme non vuoto.
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di insieme limitato superiormente, insieme limitato inferiormente e insieme limitato in $\R$ (fornendo anche la caratterizzazione con il valore assoluto).
+  \item Indicare quale delle seguenti affermazioni è \textbf{sempre vera}, fornendo dimostrazione per quella vera e controesempio esplicito per ciascuna di quelle false:
+  \begin{enumerate}[label=\arabic*)]
+    \item Ogni insieme non vuoto e limitato di $\R$ ammette massimo e minimo.
+    \item Se $A$ ammette massimo $M$, allora $M$ è unico e coincide con $\sup A$.
+    \item Se $A$ è limitato superiormente e $b \in \R$ soddisfa $b < \sup A$, allora $b \in A$.
+    \item Se $A$ non ha massimo, allora $A$ è illimitato superiormente.
+  \end{enumerate}
+\end{enumerate}
+
+\esercizio{0.6}{Estremi di insiemi definiti da intervalli e disequazioni}{P}{Slot E2.3}{Punto 3}
+Per ciascuno dei seguenti sottoinsiemi di $\R$, determinare estremo inferiore, estremo superiore e stabilire se essi siano rispettivamente minimo e/o massimo dell'insieme:
+\[
+  A = \oo{-3}{2} \cup \{5\}, \qquad B = \oc{-1}{4} \cap \oo{0}{7}, \qquad C = \{x \in \R \mid x^2 < 9\}.
+\]
+
+\esercizio{0.7}{Funzioni limitate, massimo assoluto e punti di massimo}{T}{Slot D1.1 / D1.4}{Punti 7, 21}
+Sia $f : A \to \R$ una funzione reale definita in un insieme non vuoto $A \subset \R$.
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di funzione limitata, di massimo assoluto $\max_A f$ e di punto di massimo assoluto di $f$.
+  \item Spiegare la differenza concettuale tra massimo assoluto e punto di massimo assoluto, chiarendo le rispettive proprietà di unicità.
+  \item Esibire un esempio esplicito di funzione $f : \R \to \R$ limitata che ammetta infiniti punti di massimo assoluto e un esempio di funzione limitata su $\R$ che non ammetta né massimo né minimo assoluto.
+\end{enumerate}
+
+\esercizio{0.8}{Dominio naturale di una somma di funzioni elementari}{P}{Slot E2.3}{Punto 10}
+Determinare il dominio massimale $A \subset \R$ della funzione reale
+\[
+  f(x) = \log(4 - x^2) + \sqrt{x + 1},
+\]
+e stabilire se $A$ sia un intervallo limitato, determinandone $\inf A$, $\sup A$, $\min A$ e $\max A$ (qualora esistano).
+
+\esercizio{0.9}{Funzioni pari, dispari e periodiche}{T}{Slot D1.3}{Punto 9}
+\begin{enumerate}[label=\alph*)]
+  \item Dare le definizioni di funzione pari, funzione dispari e funzione periodica di periodo $p > 0$, precisando le condizioni richieste sul dominio $A \subset \R$.
+  \item Dimostrare che se $f : A \to \R$ è dispari e $0 \in A$, allora necessariamente $f(0) = 0$.
+  \item Stabilire se la somma e il prodotto di due funzioni dispari definite su $\R$ sono funzioni pari, dispari o né pari né dispari, dimostrando le proprie affermazioni.
+\end{enumerate}
+
+\esercizio{0.10}{Analisi di simmetrie e periodicità}{P}{Slot E2.5a}{Punto 9}
+Determinare il dominio naturale e studiare l'eventuale parità, disparità e periodicità delle seguenti funzioni:
+\[
+  f_1(x) = \frac{x^3 \cos x}{1 + x^4}, \qquad f_2(x) = \log\!\left(x + \sqrt{x^2 + 1}\right), \qquad f_3(x) = \cos(3x) + \sen^2 x.
+\]
+
+\esercizio{0.11}{Fattoriale e proprietà dei coefficienti binomiali}{T}{Slot D1.4}{Punto 6}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione ricorsiva del fattoriale $n!$ ($n \in \N$) e la definizione del coefficiente binomiale $\binom{n}{k}$ per $n, k \in \N$ con $0 \le k \le n$.
+  \item Dimostrare direttamente dalla definizione la proprietà di simmetria $\binom{n}{k} = \binom{n}{n-k}$ e la formula ricorsiva di Stifel $\binom{n+1}{k} = \binom{n}{k-1} + \binom{n}{k}$ per $1 \le k \le n$.
+\end{enumerate}
+
+\esercizio{0.12}{Manipolazioni di fattoriali e sviluppo binomiale}{P}{Slot E2.2}{Punto 6}
+\begin{enumerate}[label=\alph*)]
+  \item Semplificare per ogni $n \in \N$ l'espressione $\dfrac{(n+2)! - (n+1)!}{n!}$ e scrivere il rapporto $\dfrac{(2(n+1))!}{(2n)!}$ in forma polinomiale in $n$.
+  \item Calcolare lo sviluppo completo di $\left(2x - \dfrac{1}{x}\right)^4$ ($x \in \R^*$) mediante il teorema del binomio.
+\end{enumerate}
+
+% ============================================================================
+% LIVELLO 1 (14 esercizi: 7 Teoria, 7 Pratica, 0 Opzionali)
+% ============================================================================
+\levelheader{1}{Estremi Semplici, Induzione, Bernoulli, Binomio e Funzioni Elementari}{7}{7}{0}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello introduce le prime dimostrazioni strutturate (principio di induzione, sommatorie di Gauss, disuguaglianza di Bernoulli), l'assioma di completezza di $\R$ con la proprietà di Archimede, gli insiemi separati, le funzioni monotone e le proprietà strutturali di potenze reali, esponenziali, logaritmi, funzioni iperboliche e funzioni trigonometriche inverse.
+\end{concettobox}
+
+\esercizio{1.1}{Principio di induzione e sommatorie fondamentali}{T}{Slot D1.1}{Punto 2, Lista 1 \#1}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il principio di induzione nella sua prima e seconda forma.
+  \item Dimostrare che per ogni $n \in \N^*$ vale $\displaystyle \sum_{k=1}^{n} k = \frac{n(n+1)}{2}$.
+  \item Dimostrare che per ogni $q \in \R$ e ogni $n \in \N$ vale
+  \[
+    \sum_{k=0}^{n} q^k = \begin{cases} n + 1 & \text{se } q = 1, \\ \dfrac{1 - q^{n+1}}{1 - q} & \text{se } q \neq 1. \end{cases}
+  \]
+\end{enumerate}
+
+\esercizio{1.2}{Dimostrazioni per induzione: identità e disuguaglianze}{P}{Slot D1.2}{Punto 2}
+Utilizzando il principio di induzione, dimostrare che:
+\begin{enumerate}[label=\alph*)]
+  \item per ogni $n \in \N^*$, $\displaystyle \sum_{k=1}^{n} (3k^2 - 3k + 1) = n^3$;
+  \item per ogni $n \in \N$, $3^n \ge 1 + 2n$.
+\end{enumerate}
+
+\esercizio{1.3}{Disuguaglianza di Bernoulli}{T}{Slot D1.2}{Punto 2, Lista 2 \#1}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare e dimostrare la disuguaglianza di Bernoulli.
+  \item Spiegare con precisione in quale passaggio della dimostrazione è essenziale l'ipotesi $x \ge -1$, esibendo un valore numerico di $x < -1$ e $n \in \N$ per cui la disuguaglianza risulta falsa.
+\end{enumerate}
+
+\esercizio{1.4}{Teorema del binomio e identità combinatorie}{P}{Slot E2.3}{Punto 6}
+\begin{enumerate}[label=\alph*)]
+  \item Determinare il coefficiente del termine $x^3$ nello sviluppo di $\left(x^2 - \dfrac{2}{x}\right)^6$ ($x \neq 0$).
+  \item Calcolare, per ogni $n \in \N$, il valore delle somme $\displaystyle \sum_{k=0}^{n} (-1)^k \binom{n}{k}$ e $\displaystyle \sum_{k=0}^{n} 2^k \binom{n}{k}$.
+\end{enumerate}
+
+\esercizio{1.5}{Assioma di completezza di $\R$ e proprietà di Archimede}{T}{Slot D1.4}{Punto 4}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare le tre forme equivalenti dell'assioma di completezza in $\R$ e la proprietà di Archimede (in entrambe le formulazioni).
+  \item Indicare un sottoinsieme non vuoto e limitato superiormente di $\Q$ privo di estremo superiore in $\Q$, spiegando brevemente perché ciò dimostra che $\Q$ non è completo.
+\end{enumerate}
+
+\esercizio{1.6}{Estremi di una successione razionale monotona}{P}{Slot E2.3}{Punti 3, 7}
+Dato l'insieme
+\[
+  A = \left\{\frac{3n + 2}{n + 1} \;\middle|\; n \in \N\right\},
+\]
+indicare quale delle seguenti affermazioni è vera, fornendo adeguata giustificazione:
+\begin{enumerate}[label=\alph*)]
+  \item $\min A = 2$ e $\max A = 3$;
+  \item $\min A = 2$ e $\sup A = 3$ (senza massimo);
+  \item $\inf A = 2$ (senza minimo) e $\max A = 3$;
+  \item $\inf A = 0$ e $\sup A = 3$.
+\end{enumerate}
+
+\esercizio{1.7}{Funzioni monotone, composizione e invertibilità}{T}{Slot D1.3}{Punto 8}
+Sia $f : A \subset \R \to \R$.
+\begin{enumerate}[label=\alph*)]
+  \item Dare le definizioni di funzione crescente, decrescente, strettamente crescente e strettamente decrescente.
+  \item Enunciare il risultato sulla monotonia della composizione $g \circ f$ di due funzioni monotone.
+  \item Dimostrare che se $f : A \to \R$ è strettamente decrescente, allora $f$ è iniettiva e la sua inversa $f^{-1} : f(A) \to \R$ è strettamente decrescente.
+\end{enumerate}
+
+\esercizio{1.8}{Dominio massimale con logaritmo di base minore di $1$}{P}{Slot E2.3}{Punto 10}
+Determinare il dominio massimale $A \subset \R$ della funzione reale
+\[
+  f(x) = \sqrt{\log_{1/2}(2x - 3)}
+\]
+e stabilire se $A$ sia dotato di minimo e/o massimo.
+
+\esercizio{1.9}{Funzioni elementari: potenze reali, esponenziali, logaritmi e iperboliche}{T}{Slot D1.4}{Punto 10}
+\begin{enumerate}[label=\alph*)]
+  \item Precisare dominio, immagine e monotonia della funzione potenza $p_\alpha(x) = x^\alpha$ al variare di $\alpha \in \R \setminus \Z$ (distinguendo $\alpha > 0$ e $\alpha < 0$) e della funzione $\log_a x$ ($a > 0$, $a \neq 1$).
+  \item Scrivere le definizioni delle funzioni iperboliche $\cosh x$, $\senh x$ e $\tgh x$, l'identità fondamentale che lega $\cosh x$ e $\senh x$, nonché domini, immagini ed espressioni logaritmiche esplicite di $\settsenh x$ e $\settcosh x$.
+\end{enumerate}
+
+\esercizio{1.10}{Equazioni iperboliche e identità trigonometriche inverse}{P}{Slot E2.3}{Punto 10}
+\begin{enumerate}[label=\alph*)]
+  \item Risolvere in $\R$ l'equazione $\cosh x - 2\senh x = 1$.
+  \item Calcolare il valore esatto di $\tg\!\left(\arcsen\!\left(-\dfrac{3}{5}\right)\right)$ e di $\cos\!\left(\arctg(2)\right)$.
+\end{enumerate}
+
+\esercizio{1.11}{Funzioni trigonometriche inverse e restrizioni di invertibilità}{T}{Slot D1.3}{Punto 10}
+\begin{enumerate}[label=\alph*)]
+  \item Precisare dominio, codominio (immagine), monotonia ed eventuale simmetria delle funzioni $\arcsen$, $\arccos$ e $\arctg$.
+  \item Stabilire se le identità $\sen(\arcsen x) = x$ e $\arcsen(\sen x) = x$ valgono per ogni $x$ nei rispettivi domini; in caso negativo, determinare esattamente l'insieme su cui valgono e calcolare $\arcsen\!\left(\sen\dfrac{5\pi}{6}\right)$.
+\end{enumerate}
+
+\esercizio{1.12}{Dominio massimale con arcoseno di funzione razionale}{P}{Slot E2.3}{Punto 10}
+Determinare il dominio massimale $A \subset \R$ della funzione
+\[
+  f(x) = \arcsen\!\left(\frac{x - 1}{2x + 1}\right).
+\]
+
+\esercizio{1.13}{Insiemi separati ed elementi separatori in $\R$}{T}{Slot D1.4}{Punto 5}
+Siano $A, B \subset \R$ due sottoinsiemi non vuoti.
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di insiemi separati ($A \le B$) e di elemento separatore tra $A$ e $B$.
+  \item Dimostrare che se $A \le B$, allora esistono finiti $\sup A$ e $\inf B$, risulta $\sup A \le \inf B$, e l'insieme di tutti gli elementi separatori tra $A$ e $B$ coincide con l'intervallo chiuso $\cc{\sup A}{\inf B}$.
+  \item Due insiemi separati devono necessariamente essere disgiunti? Giustificare con un esempio.
+\end{enumerate}
+
+\esercizio{1.14}{Estremi di una funzione fratta su una semiretta}{P}{Slot E2.3}{Punti 7, 8}
+Sia $f : \oo{0}{+\infty} \to \R$ definita da $f(x) = \dfrac{4x + 3}{2x + 5}$. Indicare quale delle seguenti affermazioni è vera, giustificando rigorosamente la risposta:
+\begin{enumerate}[label=\arabic*)]
+  \item $\inf f = \dfrac{3}{5}$ e $\sup f = 2$ (nessuno dei due è assunto);
+  \item $\min f = \dfrac{3}{5}$ e $\sup f = 2$;
+  \item $\inf f = 0$ e $\sup f = 2$;
+  \item $\inf f = \dfrac{3}{5}$ e $\sup f = +\infty$.
+\end{enumerate}
+
+% ============================================================================
+% LIVELLO 2 (14 esercizi: 7 Teoria, 7 Pratica, 0 Opzionali)
+% ============================================================================
+\levelheader{2}{Topologia di $\R$, Limiti Diretti, Rapporto Incrementale e Tangenti}{7}{7}{0}
+
+\begin{concettobox}
+\textbf{\textcolor{navy}{Concetto.}} Il livello introduce la topologia della retta reale ampliata $\Rbar$ (intorni, accumulazione, aderenza, chiusura), la definizione generale di limite con il teorema di unicità, i limiti di successioni e sottosuccessioni (successione convergente $\Rightarrow$ limitata), le forme indeterminate, il calcolo diretto della derivata tramite rapporto incrementale, le regole di derivazione (incluse composta e inversa) e le rette tangenti.
+\end{concettobox}
+
+\esercizio{2.1}{Punti di accumulazione, punti isolati, aderenza e insiemi chiusi}{T}{Slot D1.4}{Punto 11}
+Sia $A \subset \R$.
+\begin{enumerate}[label=\alph*)]
+  \item Definire la nozione di intorno di un punto $x_0 \in \Rbar$ (distinguendo i tre casi $x_0 \in \R$, $x_0 = +\infty$, $x_0 = -\infty$).
+  \item Dare le definizioni di punto di accumulazione per $A$ (in $\Rbar$), punto isolato di $A$, punto aderente ad $A$, chiusura $\overline{A}$ e insieme chiuso in $\R$.
+  \item Precisare la relazione tra $\overline{A}$, $A$ e l'insieme derivato $\Dr(A)$, spiegando quali punti possono appartenere ad $\overline{A}$ ma non a $\Dr(A)$.
+\end{enumerate}
+
+\esercizio{2.2}{Calcolo di derivato, punti isolati e chiusura}{P}{Slot E2.3}{Punto 11}
+Sia dato il sottoinsieme di $\R$:
+\[
+  A = \big(\cc{-1}{2} \setminus \{0\}\big) \cup \left\{3 + \frac{(-1)^n}{n} \;\middle|\; n \in \N^*\right\}.
+\]
+Determinare l'insieme dei punti di accumulazione $\Dr(A)$, l'insieme dei punti isolati di $A$, la chiusura $\overline{A}$ e stabilire se $A$ sia chiuso in $\R$.
+
+\esercizio{2.3}{Definizione generale di limite e teorema di unicità del limite}{T}{Slot D1.2}{Punto 12, Lista 2 \#3}
+\begin{enumerate}[label=\alph*)]
+  \item Siano $A \subset \R$, $f : A \to \R$, $x_0 \in \Rbar$ punto di accumulazione per $A$ e $\ell \in \Rbar$. Dare la definizione generale di $\lim_{x \to x_0} f(x) = \ell$ mediante gli intorni e riscriverla esplicitamente nei due casi particolari: ($x_0 \in \R$, $\ell = +\infty$) e ($x_0 = -\infty$, $\ell \in \R$).
+  \item Enunciare e dimostrare il teorema di unicità del limite, chiarendo dove si utilizza l'ipotesi che $x_0$ sia punto di accumulazione per $A$.
+\end{enumerate}
+
+\esercizio{2.4}{Verifica diretta di limiti mediante la definizione}{P}{Slot E2.1}{Punti 12, 13}
+Verificare direttamente mediante la definizione di limite che:
+\begin{enumerate}[label=\alph*)]
+  \item $\displaystyle \lim_{x \to 2} (3x - 1) = 5$;
+  \item $\displaystyle \lim_{n \to +\infty} \frac{2n + 1}{n + 3} = 2$.
+\end{enumerate}
+
+\esercizio{2.5}{Restrizioni, limiti unilaterali e criterio di non esistenza}{T}{Slot D1.3}{Punto 12}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare il risultato sul limite della restrizione di una funzione $f|_B$ e il conseguente criterio per dimostrare che un limite non esiste.
+  \item Dare la definizione di limite destro $\lim_{x \to x_0^+} f(x)$ e di limite sinistro $\lim_{x \to x_0^-} f(x)$, enunciando la relazione tra esistenza del limite bilatero ed esistenza dei limiti unilaterali.
+\end{enumerate}
+
+\esercizio{2.6}{Calcolo di limiti algebrici, con radicali e unilaterali}{P}{Slot E2.1}{Punto 14}
+Calcolare i seguenti limiti (giustificando ogni passaggio senza utilizzare la regola di De l'Hôpital):
+\[
+  \text{a)}\;\; \lim_{x \to 2} \frac{x^3 - 8}{x^2 - 4}, \qquad
+  \text{b)}\;\; \lim_{n \to +\infty} \left(\sqrt{n^2 + 5n} - n\right), \qquad
+  \text{c)}\;\; \lim_{x \to 1^+} \frac{x + 2}{x^2 - 1} \;\;\text{e}\;\; \lim_{x \to 1^-} \frac{x + 2}{x^2 - 1}.
+\]
+
+\esercizio{2.7}{Successioni convergenti, sottosuccessioni e limitatezza}{T}{Slot D1.1}{Punto 13, Lista 1 \#2}
+\begin{enumerate}[label=\alph*)]
+  \item Dare la definizione di successione reale convergente, di successione limitata e di sottosuccessione (o successione estratta).
+  \item Enunciare e dimostrare il teorema secondo cui ogni successione numerica convergente è limitata.
+  \item Mostrare con un esempio che una successione limitata può non essere convergente.
+\end{enumerate}
+
+\esercizio{2.8}{Dimostrazione della non esistenza di limiti tramite restrizioni e sottosuccessioni}{P}{Slot E2.1}{Punti 12, 13}
+Dimostrare rigorosamente che i seguenti due limiti non esistono in $\Rbar$:
+\[
+  \text{a)}\;\; \lim_{x \to 0} \cos\!\left(\frac{1}{x}\right), \qquad
+  \text{b)}\;\; \lim_{n \to +\infty} (-1)^n \frac{2n}{n + 1}.
+\]
+
+\esercizio{2.9}{Operazioni con i limiti in $\Rbar$ e forme indeterminate}{T}{Slot D1.3}{Punto 14}
+\begin{enumerate}[label=\alph*)]
+  \item Elencare le sette forme indeterminate nelle operazioni con i limiti in $\Rbar$.
+  \item Siano $(a_n)_{n \in \N}$ e $(b_n)_{n \in \N}$ due successioni reali. Indicare quale delle seguenti implicazioni è \textbf{sempre vera}, dimostrando quella vera e fornendo un controesempio per ciascuna di quelle false:
+  \begin{enumerate}[label=\arabic*)]
+    \item Se $a_n \to +\infty$ e $b_n \to 0$, allora $a_n b_n \to 0$.
+    \item Se $a_n \to 0$ e $(b_n)$ è limitata, allora $a_n b_n \to 0$.
+    \item Se $a_n \to +\infty$ e $b_n \to -\infty$, allora $a_n + b_n \to 0$.
+    \item Se $a_n \to 1$ e $b_n \to +\infty$, allora $(a_n)^{b_n} \to 1$.
+  \end{enumerate}
+\end{enumerate}
+
+\esercizio{2.10}{Calcolo diretto della derivata mediante il rapporto incrementale}{P}{Slot D1.3a}{Punto 26}
+Scrivere il rapporto incrementale e calcolare direttamente la derivata tramite il limite per $h \to 0$ (senza usare le regole di derivazione né De l'Hôpital) per ciascuna delle seguenti funzioni nel punto generico $x$ indicato:
+\[
+  \text{a)}\;\; f(x) = \frac{1}{2x + 1} \quad \left(x \neq -\frac{1}{2}\right), \qquad
+  \text{b)}\;\; g(x) = \sqrt{3x + 1} \quad \left(x > -\frac{1}{3}\right).
+\]
+
+\esercizio{2.11}{Definizione di derivata, continuità e retta tangente}{T}{Slot D1.3a}{Punto 26}
+\begin{enumerate}[label=\alph*)]
+  \item Siano $A \subset \R$, $f : A \to \R$ e $x_0 \in A$ punto di accumulazione per $A$. Dare la definizione di derivabilità di $f$ in $x_0$ e scrivere l'equazione della retta tangente al grafico di $f$ in $(x_0, f(x_0))$.
+  \item Dimostrare che se $f$ è derivabile in $x_0$, allora $f$ è continua in $x_0$.
+  \item Fornire un esempio analitico di funzione continua in $x_0 = 0$ ma non derivabile in $x_0 = 0$, giustificando entrambi i fatti.
+\end{enumerate}
+
+\esercizio{2.12}{Calcolo di rette tangenti}{P}{Slot D1.3b}{Punto 26}
+Scrivere l'equazione della retta tangente al grafico di ciascuna delle seguenti funzioni nel punto di ascissa indicato:
+\begin{enumerate}[label=\alph*)]
+  \item $f(x) = e^{2x - 2} + \log(x^2)$ nel punto $(1, f(1))$;
+  \item $g(x) = x\arctg x$ nel punto $(1, g(1))$.
+\end{enumerate}
+
+\esercizio{2.13}{Regole di derivazione: somma, prodotto, composta e inversa}{T}{Slot D1.3}{Punto 26}
+\begin{enumerate}[label=\alph*)]
+  \item Enunciare le regole di derivazione per somma, prodotto, quoziente e composizione di funzioni derivabili.
+  \item Enunciare il teorema di derivazione della funzione inversa, precisando con cura tutte le ipotesi richieste (in particolare la condizione su $f'(x_0)$), e ricavarne la derivata di $\arctg y$ a partire da $D(\tg x) = 1 + \tg^2 x$.
+\end{enumerate}
+
+\esercizio{2.14}{Derivata della funzione inversa senza inversione esplicita}{P}{Slot D1.3b}{Punto 26}
+Si consideri la funzione $f : \R \to \R$ definita da
+\[
+  f(x) = x^3 + 2x + e^x.
+\]
+\begin{enumerate}[label=\alph*)]
+  \item Dimostrare che $f$ è invertibile su tutto $\R$ e che $f(\R) = \R$.
+  \item Determinare il valore $(f^{-1})'(1)$ e scrivere l'equazione della retta tangente al grafico di $f^{-1}$ nel punto $(1, f^{-1}(1))$.
+\end{enumerate}
